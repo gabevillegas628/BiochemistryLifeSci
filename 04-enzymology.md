@@ -300,9 +300,9 @@ $$V_0 = \frac{V_{max}/\alpha'}{K_m/\alpha' + [\text{S}]}$$
 
 where $\alpha' = 1 + \frac{[\text{I}]}{K_i'}$. Both $V_{max}$ and $K_m$ are decreased by the same factor $\alpha'$. The ratio $V_{max}/K_m$ is unchanged.
 
-On a Lineweaver-Burk plot, uncompetitive inhibition shifts the line parallel upward: same slope, higher y-intercept, x-intercept moves right. Parallel lines on a double-reciprocal plot are the diagnostic signature of uncompetitive inhibition.
+On a Lineweaver-Burk plot, uncompetitive inhibition shifts the line parallel upward: same slope, higher y-intercept, and the x-intercept moves left, away from zero (apparent $K_m$ is smaller so $-1/K_m$ is larger in magnitude). Parallel lines on a double-reciprocal plot are the diagnostic signature of uncompetitive inhibition.
 
-A striking and initially puzzling consequence: uncompetitive inhibition actually decreases the apparent $K_m$ (because the inhibitor traps ES, effectively pulling the equilibrium toward ES and increasing apparent affinity), yet also decreases $V_{max}$. Adding more substrate makes things worse, not better, because more substrate drives more ES formation, which gives the inhibitor more ES to trap. This means, unlike competitive inhibition, uncompetitive inhibition cannot be overcome by adding more substrate.
+A striking and initially puzzling consequence: uncompetitive inhibition actually decreases the apparent $K_m$ (because the inhibitor traps ES, effectively pulling the equilibrium toward ES and increasing apparent affinity), yet also decreases $V_{max}$. Adding more substrate doesn't relieve the inhibition; the fraction of activity lost actually grows, because more substrate drives more ES formation, which gives the inhibitor more ES to trap. The rate still rises with [S], but it levels off at the lowered $V_{max}/\alpha'$ instead of climbing back to the uninhibited $V_{max}$. This means, unlike competitive inhibition, uncompetitive inhibition cannot be overcome by adding more substrate.
 
 ### Noncompetitive (Mixed) Inhibition
 
@@ -451,13 +451,13 @@ The full treatment picture for OP poisoning: atropine to block muscarinic effect
 
 **Problem 1.** An enzyme has a $K_m$ of 2 mM and a $V_{max}$ of 120 nmol/min. You run the reaction at $[\text{S}] = 2$ mM. What is $V_0$? Then you add a competitive inhibitor such that $\alpha = 3$. What is the new apparent $K_m$, and what is $V_0$ under these conditions?
 
-*Part 1 — no inhibitor:*
+*Part 1: no inhibitor*
 
 $$V_0 = \frac{V_{max}[\text{S}]}{K_m + [\text{S}]} = \frac{120 \times 2}{2 + 2} = \frac{240}{4} = 60 \text{ nmol/min}$$
 
 At $[\text{S}] = K_m$, the enzyme is always at half-maximal velocity, so $V_0 = 60$ nmol/min. This is a useful shortcut worth memorizing.
 
-*Part 2 — competitive inhibitor, $\alpha = 3$:*
+*Part 2: competitive inhibitor, $\alpha = 3$*
 
 The apparent $K_m$ becomes $\alpha K_m = 3 \times 2 = 6$ mM. $V_{max}$ is unchanged at 120 nmol/min.
 
@@ -482,7 +482,7 @@ No drug: $V_{max} = 1/0.010 = 100$ units; $K_m = 1/0.50 = 2$ mM.
 
 With drug: $V_{max} = 1/0.020 = 50$ units; $K_m = 1/0.50 = 2$ mM.
 
-The y-intercept doubled (so $V_{max}$ was halved) but the x-intercept is identical (so $K_m$ is unchanged). From the inhibition table: unchanged $K_m$, decreased $V_{max}$ — this is **noncompetitive inhibition**. The drug binds a site other than the active site, reducing the fraction of ES that can proceed to product, but does not interfere with substrate binding.
+The y-intercept doubled (so $V_{max}$ was halved) but the x-intercept is identical (so $K_m$ is unchanged). From the inhibition table: unchanged $K_m$, decreased $V_{max}$: this is **noncompetitive inhibition**. The drug binds a site other than the active site, reducing the fraction of ES that can proceed to product, but does not interfere with substrate binding.
 
 *Clinical implication:* Because $K_m$ is unchanged, adding more substrate will not rescue enzyme activity. This drug's effect cannot be overcome by increased substrate concentration, which may be a pharmacological advantage if you want durable inhibition regardless of local substrate levels.
 
@@ -601,7 +601,7 @@ Transition state analogs are among the most potent enzyme inhibitors known. The 
 
 (b) This enormous affinity difference is not random; it follows directly from the theory of transition state stabilization. Explain why the active site should bind the transition state analog more tightly than the substrate, using the logic of what the active site is physically shaped and charged to complement.
 
-(c) A drug based on this compound would likely exhibit what type of inhibition kinetics (competitive, uncompetitive, or noncompetitive) — and would it be reversible or effectively irreversible at physiological concentrations? Justify your answer using the relationship between $K_d$, $K_i$, and the concentrations of competing substrate that could realistically be achieved in a patient.
+(c) A drug based on this compound would likely exhibit what type of inhibition kinetics (competitive, uncompetitive, or noncompetitive), and would it be reversible or effectively irreversible at physiological concentrations? Justify your answer using the relationship between $K_d$, $K_i$, and the concentrations of competing substrate that could realistically be achieved in a patient.
 
 ---
 
