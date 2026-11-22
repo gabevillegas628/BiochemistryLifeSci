@@ -1,5 +1,7 @@
 # Chapter 5: Carbohydrates
 
+![Chapter 5 banner: Straight and coiled](Assets/Ch05/StraightAndCoiled.png)
+
 ---
 
 ## Opener Questions
