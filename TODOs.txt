@@ -1,0 +1,7 @@
+I'm writing an open source biochemistry textbook chapters 1-11 are complete but here's what we need to work on
+1) I need a team to go through and flag any claims that don't conform to either literature or accepted values
+2) I need a team to go through each of the chapters and start putting together a list of references (scholarly would be best) and add those to the ends of the chapters (no in-text citations are necessary)
+3) We need to have a "Problem set" section in each chapter, these would be different than "worked examples" which we already have. The problem sets should be similar to the worked examples (not identical) they should be relevant to the chapter, not be overly clinical, but about half of them should require synthesis in order to solve them, not simple recall or rote memorization
+4) We also will need answer keys to these problems, this can be it's own "chapter" and does not have to be included in each individual chapter itself
+6) We also need to scan through for ambiguities, any concept/idea that we mention should have either been introduced earlier in that chapter or in a previous chapter. If it hasn't, if the mention is small we should just quickly define what it is, or if bigger in scope we should flag it or add it to a previous section or chapter if appropriate).
+7) We need to have someone check the references to make sure none are hallucinated and that they are all relevant.
