@@ -469,7 +469,7 @@ Both cyanide and carbon monoxide bind to cytochrome c oxidase (Complex IV). Yet 
 
 ### Problem 3: Fatty Acid Oxidation and the Energy Budget
 
-A person fasting for 48 hours relies primarily on fatty acid oxidation. Consider palmitoyl-CoA, the 16-carbon saturated fatty acid as its CoA thioester (already activated). Complete β-oxidation of palmitoyl-CoA yields 8 acetyl-CoA, 7 NADH, and 7 $\text{FADH}_2$ from the 7 rounds of β-oxidation before any acetyl-CoA is metabolized (β-oxidation, covered fully in Chapter 13, cleaves two carbons at a time as acetyl-CoA; each round also produces one NADH and one FADH₂ from the oxidation steps that shorten the chain; a 16-carbon chain goes through exactly 7 rounds before releasing the final 2-carbon unit as the 8th acetyl-CoA).
+A person fasting for 48 hours relies primarily on fatty acid oxidation. Consider palmitoyl-CoA, the 16-carbon saturated fatty acid as its CoA thioester (already activated). Complete β-oxidation of palmitoyl-CoA yields 8 acetyl-CoA, 7 NADH, and 7 $\text{FADH}_2$ from the 7 rounds of β-oxidation before any acetyl-CoA is metabolized (β-oxidation, covered fully in Chapter 15, cleaves two carbons at a time as acetyl-CoA; each round also produces one NADH and one FADH₂ from the oxidation steps that shorten the chain; a 16-carbon chain goes through exactly 7 rounds before releasing the final 2-carbon unit as the 8th acetyl-CoA).
 
 (a) How many additional NADH and $\text{FADH}_2$ are generated when all 8 acetyl-CoA pass through the TCA cycle?
 

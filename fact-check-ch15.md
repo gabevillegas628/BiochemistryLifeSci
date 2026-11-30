@@ -6,6 +6,8 @@ Overall the chapter is accurate. The core pathway chemistry checks out with no e
 
 Line numbers refer to `15-fatty-acid-metabolism.md` as of commit `b74c70d`.
 
+**Status (2026-11-30):** Corrections 1–5 have been applied to the chapter. Two of the cross-reference problems are also fixed: the Chapter 12 chapter-number error, and the oxaloacetate export, which is now explained in Chapter 10's Bypass 1 with Chapter 15 pointing to it. The Worked Problem B hint about Chapter 7 and the nuances in items 6–13 are still open.
+
 ---
 
 ## Corrections Needed

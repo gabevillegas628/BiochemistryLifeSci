@@ -165,7 +165,7 @@ Look at steps 1 through 3 again: an FAD-linked oxidation that forms a C=C double
 
 The cofactors are the same for the same reason in both pathways. Removing two hydrogens from a $\text{CH}_2{-}\text{CH}_2$ unit to make a double bond doesn't release enough free energy to reduce NAD⁺. Oxidizing an alcohol to a ketone does. So the cell uses FAD, which has a less negative reduction potential, for the harder oxidation and saves NAD⁺ for the easier one.
 
-Where those $\text{FADH}_2$ electrons go is a little different from succinate dehydrogenase. Acyl-CoA dehydrogenase isn't part of the inner membrane, so it can't hand electrons straight to ubiquinone. Instead, the electrons pass from the enzyme's FAD to a second flavoprotein called **electron-transferring flavoprotein (ETF)**, then to **ETF:ubiquinone oxidoreductase**, an iron-sulfur flavoprotein embedded in the inner membrane, which reduces ubiquinone to ubiquinol. From there the electrons enter Complex III. Chapter 12 mentioned this route: it skips Complex I, which is why these electrons are worth 1.5 ATP instead of 2.5.
+Where those $\text{FADH}_2$ electrons go is a little different from succinate dehydrogenase. Unlike succinate dehydrogenase, the acyl-CoA dehydrogenases have no binding site for ubiquinone (most of them are soluble enzymes in the matrix), so they can't hand electrons straight to it. Instead, the electrons pass from the enzyme's FAD to a second flavoprotein called **electron-transferring flavoprotein (ETF)**, then to **ETF:ubiquinone oxidoreductase**, an iron-sulfur flavoprotein embedded in the inner membrane, which reduces ubiquinone to ubiquinol. From there the electrons enter Complex III. Chapter 12 mentioned this route: it skips Complex I, which is why these electrons are worth 1.5 ATP instead of 2.5.
 
 Thiolysis is also worth a closer look. Thiolase could have used water to cut the chain, which would have released a free carboxylic acid. It uses CoA instead, so the shortened chain comes out already activated as a thioester and can go straight into the next round. Compare glycogen phosphorylase in Chapter 14. By cutting with phosphate instead of water, it released glucose already phosphorylated and saved the ATP hexokinase would have spent. Thiolase does the same thing with CoA. The fatty acid is activated once, at the outer mitochondrial membrane, no matter how many rounds it goes through.
 
@@ -211,7 +211,7 @@ Succinyl-CoA is a TCA cycle intermediate, so its carbons can be converted to oxa
 
 Fatty acids with more than about 22 carbons are too long for the mitochondrial enzymes to handle efficiently. They are shortened first in **peroxisomes**, small membrane-bound organelles found in almost every eukaryotic cell. Peroxisomal β-oxidation stops at octanoyl-CoA (8 carbons), and the medium-length product is sent to the mitochondria to finish.
 
-The chemistry is mostly the same, with one important difference at the first step. The peroxisomal enzyme that forms the trans-$\Delta^2$ double bond is a flavoprotein, but its $\text{FADH}_2$ has no electron transport chain to hand off to. It passes its electrons directly to $\text{O}_2$, producing **hydrogen peroxide** ($\text{H}_2\text{O}_2$). The energy that would have gone into proton pumping is released as heat. Peroxisomes contain large amounts of **catalase**, which breaks down the $\text{H}_2\text{O}_2$ into water and oxygen before it can damage the cell. Steps 2 through 4 match mitochondrial β-oxidation and are carried out by peroxisome-specific isoforms.
+The chemistry is mostly the same, with one important difference at the first step. The peroxisomal enzyme that forms the trans-$\Delta^2$ double bond is a flavoprotein, but its $\text{FADH}_2$ has no electron transport chain to hand off to. It passes its electrons directly to $\text{O}_2$, producing **hydrogen peroxide** ($\text{H}_2\text{O}_2$). The energy that would have gone into proton pumping is released as heat. Peroxisomes contain large amounts of **catalase**, which breaks down the $\text{H}_2\text{O}_2$ into water and oxygen before it can damage the cell. Steps 2 through 4 use the same chemistry as in mitochondria, but with different enzymes: a single bifunctional enzyme carries out steps 2 and 3, and a peroxisomal thiolase carries out step 4. For very long chains, the main peroxisomal enzyme actually makes and oxidizes the D-3-hydroxy isomer, so the rule from earlier in the chapter (L in breakdown, D in synthesis) applies to the mitochondrial pathway.
 
 Very long-chain fatty acids enter the peroxisome through a membrane transporter encoded by the *ABCD1* gene. Mutations in *ABCD1* cause **X-linked adrenoleukodystrophy**. Very long-chain fatty acids accumulate in the white matter of the brain, the spinal cord, and the adrenal cortex, and in its severe childhood form the disease causes rapidly progressive loss of myelin.
 
@@ -223,7 +223,7 @@ Every acetyl-CoA from β-oxidation that is going to be fully oxidized has to ent
 
 In most tissues most of the time, fat and carbohydrate breakdown stay in balance and the arrangement works fine. The liver during fasting is different. There, two things happen at once:
 
-- Glucagon has switched the liver to gluconeogenesis, and gluconeogenesis starts by drawing oxaloacetate out of the mitochondria (Chapter 10). The oxaloacetate that would have accepted acetyl-CoA is being turned into glucose.
+- Glucagon has switched the liver to gluconeogenesis, and gluconeogenesis starts by drawing oxaloacetate out of the mitochondria, exported as malate (Chapter 10). The oxaloacetate that would have accepted acetyl-CoA is being turned into glucose.
 - β-Oxidation is running at full speed, and all the NADH it produces pushes the malate dehydrogenase equilibrium toward malate, lowering the free oxaloacetate even further.
 
 The liver ends up producing acetyl-CoA faster than citrate synthase can use it. It doesn't just let acetyl-CoA pile up. Instead, it packages acetyl-CoA into **ketone bodies** and exports them.
@@ -262,7 +262,7 @@ Ketogenesis also does something useful inside the liver. β-Oxidation needs free
 
 ### Who Uses Them
 
-Ketone bodies are made in the liver and used elsewhere: in heart muscle and the renal cortex, which use acetoacetate readily, and in skeletal muscle. During a prolonged fast, the brain gradually adapts too. After several days without food, ketone bodies supply most of the brain's energy, which greatly reduces how much glucose the liver has to make. That matters, because the main carbon source for gluconeogenesis in prolonged starvation is amino acids from muscle protein. Every gram of glucose the brain doesn't need is protein the body doesn't have to break down. Red blood cells have no mitochondria and can't use ketone bodies at all, so they stay dependent on glucose no matter how long the fast lasts.
+Ketone bodies are made in the liver and used elsewhere: in heart muscle and the renal cortex, which use acetoacetate readily, and in skeletal muscle. During a prolonged fast, the brain gradually adapts too. After about three days without food, ketone bodies supply roughly a third of the brain's energy, and after several weeks they supply about two-thirds. The switch greatly reduces how much glucose the liver has to make. That matters, because the main carbon source for gluconeogenesis in prolonged starvation is amino acids from muscle protein. Every gram of glucose the brain doesn't need is protein the body doesn't have to break down. Red blood cells have no mitochondria and can't use ketone bodies at all, so they stay dependent on glucose no matter how long the fast lasts.
 
 Turning ketone bodies back into acetyl-CoA takes three reactions:
 
@@ -288,7 +288,7 @@ Keep this in mind whenever you reason about fasting. "Fasting" is a hormonal sta
 
 ### Normal Ketosis and Its Limits
 
-Ketone bodies are not a sign that something is wrong. After an overnight fast, blood ketone levels rise modestly. After several days of starvation, they rise to around 5 to 8 mM and level off there. They level off because the system has feedback: rising ketone bodies trigger a small amount of insulin release from the pancreas, and even a small amount of insulin slows lipolysis in adipose tissue, which cuts off the supply of fatty acids to the liver. Ketogenic diets work within that same controlled range.
+Ketone bodies are not a sign that something is wrong. After an overnight fast, blood ketone levels rise modestly. Over the first several days of starvation they climb steadily, and after two to three weeks they level off at around 5 to 8 mM. They level off because the system has feedback: rising ketone bodies trigger a small amount of insulin release from the pancreas, and even a small amount of insulin slows lipolysis in adipose tissue, which cuts off the supply of fatty acids to the liver. Ketogenic diets work within that same controlled range.
 
 That feedback depends on insulin. Without it, nothing limits ketone production, and that is the situation in the diabetic patient in the second opener.
 
@@ -338,7 +338,7 @@ The consequences follow from the chemistry. Acetoacetic acid and β-hydroxybutyr
 
 Treatment is IV fluids, insulin, and careful potassium replacement. Insulin stops ketogenesis from two sides: it shuts off lipolysis in adipose tissue, cutting off the supply of fatty acids, and it restores malonyl-CoA in the liver, closing CAT I. The potassium management is covered in Worked Problem B.
 
-Patients with type 2 diabetes rarely develop DKA, and the reason is quantitative. Suppressing lipolysis in adipose tissue takes far less insulin than moving glucose into muscle. A type 2 patient who is insulin resistant may not have enough insulin effect to control blood glucose but still has enough to keep lipolysis, and therefore ketogenesis, in check.
+Patients with type 2 diabetes are much less likely to develop DKA, and the reason is quantitative. Suppressing lipolysis in adipose tissue takes far less insulin than moving glucose into muscle. A type 2 patient who is insulin resistant may not have enough insulin effect to control blood glucose but still has enough to keep lipolysis, and therefore ketogenesis, in check. When a type 2 patient does develop DKA, it usually takes an additional stress that lowers insulin or raises glucagon, as in Problem 8.
 
 ---
 
