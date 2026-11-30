@@ -12,6 +12,7 @@ Open-source biochemistry course companion for Biochemistry for Life Sciences (69
 ## Conventions
 
 - Chapter template, voice, MathJax and figure formatting are documented in `Docs/biochem_companion_handoff.md`. Read it before editing chapter prose or adding figures.
+- **No em dashes (—).** Don't use them in anything you write or edit. Use a comma, colon, parentheses or a new sentence instead. Some older chapters still contain em dashes. Leave those alone unless the user asks: a single cleanup pass on `master` is planned for after the semester ends.
 - Review work goes in per-chapter report files: `fact-check-chNN.md`, `reference-verification-chNN.md`, `ambiguity-chNN.md`, `problem-sets-chNN.md`, `answer-key-chNN.md`. Write the report first, and apply fixes to chapter files only when the user asks.
 
 ## References
