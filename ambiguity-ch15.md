@@ -8,6 +8,8 @@ Scanned 2026-11-30, against chapters 01–14 and the chapter itself, including i
 
 Line numbers refer to `15-fatty-acid-metabolism.md` as of commit `6bfa4e8`, after the fact-check corrections.
 
+**Status (2026-11-30):** All 13 items have been applied to Chapter 15. For item 10, the hint was reworded; Chapter 7 was left unchanged. The "Other Chapters" notes at the end are still open.
+
 ---
 
 ## Summary

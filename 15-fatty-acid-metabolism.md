@@ -14,7 +14,7 @@ Think about these before you read. Come back at the end and see if your answer c
 
 ## The Big Picture
 
-Chapter 14 ended with a limitation. Glycogen is a fast, flexible fuel store, but there isn't much of it. The liver holds roughly 100 g, and it runs low within a day of fasting. When you are on the second day of a fast, or three hours into a long bike ride, or asleep at 4 a.m., most of the energy you are using is coming from fat.
+Chapter 14 showed a limitation. Glycogen is a fast, flexible fuel store, but there isn't much of it. The liver holds roughly 100 g, and it runs low within a day of fasting. When you are on the second day of a fast, or three hours into a long bike ride, or asleep at 4 a.m., most of the energy you are using is coming from fat.
 
 Fat is the better long-term fuel for two reasons. The first is chemistry. A fatty acid is mostly a long run of $\text{CH}_2$ groups, carbons that are about as reduced as carbon gets in biology. Glucose already has an oxygen attached to almost every carbon. Oxidizing a carbon releases its electrons to NADH and $\text{FADH}_2$, and a more reduced carbon has more electrons to give. Complete oxidation of fatty acids releases about 38 kJ/g, while carbohydrates and proteins release about 17 kJ/g. You already saw this per carbon in Chapter 12, where palmitate came out well ahead of glucose.
 
@@ -104,9 +104,11 @@ The shuttle works in three moves:
 2. **Acylcarnitine translocase**, in the inner membrane, carries acylcarnitine into the matrix while carrying a free carnitine back out. It is an antiporter: one in, one out.
 3. **Carnitine acyltransferase II** (CAT II, or CPT2), on the matrix side of the inner membrane, runs the reverse of the first reaction and transfers the acyl group from carnitine back onto a matrix CoA.
 
-Why can the acyl group move from CoA to carnitine and back without any energy input? The ester bond linking the acyl group to carnitine's hydroxyl has an unusually high group-transfer potential, close to that of the thioester in acyl-CoA. The two forms are near equilibrium with each other, so the transfer runs whichever way concentrations push it.
+Why can the acyl group move from CoA to carnitine and back without any energy input? The ester bond linking the acyl group to carnitine's hydroxyl is a "high-energy" bond in the Chapter 9 sense: it has an unusually high **group-transfer potential**, meaning it gives up its acyl group about as readily as the thioester in acyl-CoA does. The two forms are near equilibrium with each other, so the transfer runs whichever way concentrations push it.
 
 The shuttle also keeps two separate pools of CoA. The cytosol has its CoA and the matrix has its own, and neither crosses the membrane. Only the acyl group makes the trip.
+
+Carnitine itself comes partly from the diet (especially meat) and partly from synthesis in the liver and kidney. Heart and skeletal muscle can't make it, so they import it from the blood through a plasma membrane **carnitine transporter**, and the kidney uses the same transporter to recover filtered carnitine before it is lost in the urine. In **primary carnitine deficiency**, that transporter is defective: the kidney wastes carnitine, blood levels fall very low, and tissues run short of the carrier they need to move long-chain fatty acids into their mitochondria.
 
 Short- and medium-chain fatty acids, up to roughly 10 carbons, don't need any of this. They cross the inner membrane on their own and are activated to acyl-CoA inside the matrix. That detail will turn out to matter a great deal when we get to MCAD deficiency.
 
@@ -187,7 +189,7 @@ The fix is a single enzyme, **enoyl-CoA isomerase**, which shifts the double bon
 
 Linoleate, 18:2($\Delta^{9,12}$), has a second double bond at an even-numbered position, and that one takes more work. The $\Delta^9$ bond is handled just like oleate's, with the isomerase. By the time β-oxidation reaches the second double bond, the chain is 10 carbons long and the leftover cis double bond sits at $\Delta^4$.
 
-Acyl-CoA dehydrogenase *can* act on this molecule, but when it installs its trans-$\Delta^2$ double bond, the result is two double bonds next to each other: a trans-$\Delta^2$, cis-$\Delta^4$-dienoyl-CoA. Hydratase can't handle this conjugated diene. Two more enzymes are needed. **2,4-Dienoyl-CoA reductase** uses **NADPH** to reduce the pair of double bonds to a single trans-$\Delta^3$ double bond. Then enoyl-CoA isomerase moves that bond to trans-$\Delta^2$, and the standard pathway resumes.
+Acyl-CoA dehydrogenase *can* act on this molecule, but when it installs its trans-$\Delta^2$ double bond, the result is two double bonds separated by a single bond (a **conjugated diene**): a trans-$\Delta^2$, cis-$\Delta^4$-dienoyl-CoA. Hydratase can't handle this arrangement. Two more enzymes are needed. **2,4-Dienoyl-CoA reductase** uses **NADPH** to reduce the pair of double bonds to a single trans-$\Delta^3$ double bond. Then enoyl-CoA isomerase moves that bond to trans-$\Delta^2$, and the standard pathway resumes.
 
 Notice the reductant. This is one of the few places where a *catabolic* pathway spends NADPH, the biosynthetic electron carrier from Chapter 13. Burning a polyunsaturated fat means putting some electrons back in before you can take them out.
 
@@ -197,13 +199,13 @@ How much less ATP do oleate and linoleate yield than stearate, the saturated fat
 
 Fatty acids with an odd number of carbons are uncommon, but they come from some plants and dairy fat, and they are produced by rumen bacteria in cows, so they end up in beef and milk. β-Oxidation handles them normally until the last round, which starts with a five-carbon acyl-CoA and splits it into an acetyl-CoA and a three-carbon **propionyl-CoA**.
 
-Propionyl-CoA can't enter the TCA cycle directly. Chapter 11 briefly described the three-step conversion to succinyl-CoA, and here it is in more detail:
+Propionyl-CoA can't enter the TCA cycle directly. Chapter 11 briefly described the conversion to succinyl-CoA. Here it is in full, and there are actually three steps:
 
-1. **Propionyl-CoA carboxylase**, a biotin-dependent enzyme, adds a carbon from bicarbonate, using ATP, to make D-methylmalonyl-CoA. The mechanism is the same as pyruvate carboxylase (Chapter 10): biotin is carboxylated using ATP, then hands the carboxyl group to the substrate.
+1. **Propionyl-CoA carboxylase**, a biotin-dependent enzyme, adds a carbon from bicarbonate, using ATP, to make D-methylmalonyl-CoA. Pyruvate carboxylase (Chapter 10) works the same way. Biotin is first carboxylated using ATP, and then hands the carboxyl group to the substrate.
 2. **Methylmalonyl-CoA epimerase** converts D-methylmalonyl-CoA to its L form.
 3. **Methylmalonyl-CoA mutase** rearranges the carbon skeleton to make succinyl-CoA. This enzyme needs a derivative of **vitamin B12** (cobalamin) as its coenzyme.
 
-When B12 is deficient, the mutase slows, and methylmalonyl-CoA builds up and is hydrolyzed to **methylmalonic acid**, which is detectable in blood and urine. That is a useful clinical test. B12 deficiency and folate deficiency both cause the same megaloblastic anemia, and both raise homocysteine, but only B12 deficiency raises methylmalonic acid.
+When B12 is deficient, the mutase slows, and methylmalonyl-CoA builds up and is hydrolyzed to **methylmalonic acid**, which is detectable in blood and urine. That is a useful clinical test. Folate and B12 work together in two other jobs: making the DNA building blocks that dividing cells need, and recycling homocysteine back to methionine. A shortage of either vitamin stalls cell division in the bone marrow, which releases large, immature red cells (**megaloblastic anemia**), and lets homocysteine build up. So B12 deficiency and folate deficiency both cause the same anemia, and both raise homocysteine, but only B12 deficiency raises methylmalonic acid.
 
 Succinyl-CoA is a TCA cycle intermediate, so its carbons can be converted to oxaloacetate and then to glucose. This is an important exception. The three carbons at the end of an odd-chain fatty acid can make *new* glucose. The acetyl-CoA from even-chain fatty acids can't. When acetyl-CoA enters the TCA cycle, its two carbons combine with oxaloacetate, and two carbons leave as $\text{CO}_2$ before the cycle gets back to oxaloacetate. There's no net gain of oxaloacetate to draw off for gluconeogenesis, and PDH is irreversible, so acetyl-CoA can't be turned back into pyruvate either. In humans, the even-chain fatty acids from fat can pay the ATP cost of gluconeogenesis but can't supply its carbons.
 
@@ -314,7 +316,7 @@ Now follow what happens during a fast:
 
 **The cell tries to get rid of the backlog.** Medium-chain acyl groups are transferred back onto carnitine and exported as acylcarnitines, especially **octanoylcarnitine (C8)**. They are conjugated to glycine and excreted in urine as acylglycines. And a normally minor ER pathway called ω-oxidation oxidizes the far end of the chain, producing dicarboxylic acids that also show up in urine. Using up carnitine this way can leave the child with a secondary carnitine deficiency.
 
-Before newborn screening, a first metabolic crisis was fatal in roughly 20 to 25% of children, and some of those deaths were initially recorded as sudden infant death. Today, expanded newborn screening by tandem mass spectrometry picks up the elevated C8 acylcarnitine in a dried blood spot within the first days of life, before the child has ever had a long fast.
+Before newborn screening, a first metabolic crisis was fatal in roughly 20 to 25% of children, and some of those deaths were initially recorded as sudden infant death. Today, expanded newborn screening by tandem mass spectrometry (a method that sorts molecules by mass and can measure dozens of acylcarnitines in one drop of blood) picks up the elevated C8 acylcarnitine in a dried blood spot within the first days of life, before the child has ever had a long fast.
 
 Management follows from the mechanism. Avoid fasting, with age-appropriate limits on how long a child goes without food. During any illness that interferes with eating, give glucose early, by IV if necessary, without waiting for hypoglycemia to develop. Medium-chain triglyceride (MCT) oil is contraindicated. MCT oil is a real therapy for *long-chain* fatty acid oxidation disorders, because medium-chain fatty acids skip the carnitine shuttle and the long-chain enzymes. In MCAD deficiency, MCT oil would deliver its fatty acids directly to the enzyme that's missing.
 
@@ -334,7 +336,7 @@ Walk through the pathways you have built so far and each step follows:
 
 **The normal feedback loop is gone.** In a fasting person, rising ketones prompt a little insulin release, and that slows lipolysis. In type 1 diabetes, there is no insulin to release. Ketone levels keep rising, often well past 10 mM, far above the plateau seen in starvation.
 
-The consequences follow from the chemistry. Acetoacetic acid and β-hydroxybutyric acid have $\text{p}K_\text{a}$ values of about 3.6 and 4.7. At blood pH (around 7.4), both are almost completely dissociated (recall Henderson-Hasselbalch from Chapter 1). Every ketone body produced therefore releases a proton, and bicarbonate takes up that proton and is used up in the process. That's how the patient's bicarbonate got to 8 mM. The ketoacid anions left behind aren't measured on routine blood tests, which creates an **anion gap metabolic acidosis**. The deep, rapid breathing is **Kussmaul respiration**, the respiratory compensation from Chapter 1: breathing off $\text{CO}_2$ pulls the bicarbonate buffer equilibrium in the direction that removes protons. The sweet smell is acetone. The weeks of thirst and urination came from glucose spilling into urine and taking water with it (osmotic diuresis), which leaves patients in DKA badly dehydrated.
+The consequences follow from the chemistry. Acetoacetic acid and β-hydroxybutyric acid have $\text{p}K_\text{a}$ values of about 3.6 and 4.7. At blood pH (around 7.4), both are almost completely dissociated (recall Henderson-Hasselbalch from Chapter 1). Every ketone body produced therefore releases a proton, and bicarbonate takes up that proton and is used up in the process. That's how the patient's bicarbonate got to 8 mM. The ketoacid anions left behind aren't measured on routine blood tests. Labs estimate unmeasured anions as the **anion gap**, $[\text{Na}^+] - [\text{Cl}^-] - [\text{HCO}_3^-]$ (normally about 8 to 12 mM). When ketoacid anions replace bicarbonate, the gap widens, which is why DKA is an **anion gap metabolic acidosis**. The deep, rapid breathing is **Kussmaul respiration**, the respiratory compensation from Chapter 1: breathing off $\text{CO}_2$ pulls the bicarbonate buffer equilibrium in the direction that removes protons. The sweet smell is acetone. The weeks of thirst and urination came from glucose spilling into urine and taking water with it (osmotic diuresis), which leaves patients in DKA badly dehydrated.
 
 Treatment is IV fluids, insulin, and careful potassium replacement. Insulin stops ketogenesis from two sides: it shuts off lipolysis in adipose tissue, cutting off the supply of fatty acids, and it restores malonyl-CoA in the liver, closing CAT I. The potassium management is covered in Worked Problem B.
 
@@ -359,7 +361,7 @@ At first glance, fatty acid synthesis looks like β-oxidation run backward: add 
 | Two-carbon unit | Released as acetyl-CoA | Added from malonyl-ACP |
 | Enzyme organization | Separate enzymes (and trifunctional protein) | One multifunctional polypeptide, fatty acid synthase |
 
-The two pathways run in separate compartments, use different electron carriers and carrier proteins, and even make different stereoisomers of the same intermediate. An enzyme from one pathway can't act on an intermediate of the other.
+The two pathways run in separate compartments, use different electron carriers and carrier proteins, and even make different stereoisomers of the same intermediate. An enzyme from one pathway can't act on an intermediate of the other. The rest of this section explains each row on the synthesis side.
 
 ### Step Zero: Getting Acetyl-CoA Out of the Mitochondria
 
@@ -369,7 +371,7 @@ Inside the matrix, citrate synthase condenses acetyl-CoA with oxaloacetate as us
 
 $$\text{citrate} + \text{ATP} + \text{CoA-SH} + \text{H}_2\text{O} \rightarrow \text{acetyl-CoA} + \text{ADP} + \text{P}_\text{i} + \text{oxaloacetate}$$
 
-That leaves oxaloacetate in the cytosol, and the mitochondria need it back. Oxaloacetate can't cross the inner membrane either, so it takes a roundabout route. Cytosolic malate dehydrogenase reduces it to malate, using NADH. Then **malic enzyme** oxidatively decarboxylates malate to pyruvate, and the electrons go to $\text{NADP}^+$, producing **NADPH**. Pyruvate goes back into the mitochondrion, where pyruvate carboxylase turns it into oxaloacetate again.
+That leaves oxaloacetate in the cytosol, and the mitochondria need it back. Oxaloacetate can't cross the inner membrane either, so it takes a roundabout route. Cytosolic malate dehydrogenase reduces it to malate, using NADH. Then **malic enzyme** oxidatively decarboxylates malate to pyruvate, and the electrons go to $\text{NADP}^+$, producing **NADPH**. Pyruvate goes back into the mitochondrion, where pyruvate carboxylase turns it into oxaloacetate again. This loop is called the **citrate-malate-pyruvate cycle**.
 
 Follow the electrons around that loop. Each acetyl group that leaves the mitochondria converts one cytosolic NADH into one NADPH, and NADPH is exactly what fatty acid synthesis needs. The rest of the NADPH comes from the pentose phosphate pathway (Chapter 13).
 
@@ -385,7 +387,7 @@ What's strange is that the carbon ACC adds is removed again at the very next ste
 
 ### The Carrier: Acyl Carrier Protein
 
-During synthesis, the growing chain is attached to **acyl carrier protein (ACP)**, not to CoA. In bacteria, ACP is a separate small protein. In mammals, it is one domain of fatty acid synthase. Either way, ACP carries a **phosphopantetheine** group attached to a serine. Phosphopantetheine is the same flexible arm that ends in a thiol in coenzyme A, so the acyl groups are still attached as thioesters. Attached to a protein, though, this arm can swing the growing chain from one active site to the next.
+During synthesis, the growing chain is attached to **acyl carrier protein (ACP)**, not to CoA. In bacteria, ACP is a separate small protein. In mammals, it is one domain of fatty acid synthase. Either way, ACP carries a **phosphopantetheine** group attached to a serine. Phosphopantetheine is the part of coenzyme A made from pantothenate (vitamin B5, Chapter 11): a long, flexible arm that ends in CoA's reactive thiol (Chapter 9). So on ACP, too, the acyl groups are attached as thioesters. Attached to a protein, though, this arm can swing the growing chain from one active site to the next.
 
 To start, the acetyl group is transferred from CoA to the enzyme and the malonyl group from CoA onto ACP. The same transacylase activity handles both, making **acetyl-ACP** and **malonyl-ACP**. (An odd-chain fatty acid is made by starting with propionyl-ACP instead of acetyl-ACP.)
 
@@ -485,7 +487,7 @@ The 13-year-old girl from the second opener is diagnosed with new-onset type 1 d
 
 (a) Insulin stops ketone production through two separate mechanisms in two different tissues. Describe both.
 
-(b) Her serum potassium on arrival is 5.6 mM (slightly high). Two hours after insulin is started, without any potassium supplementation, it is 3.1 mM (low). Explain both values. (Hint: think about Chapter 7 and what insulin does to the $\text{Na}^+/\text{K}^+$-ATPase.)
+(b) Her serum potassium on arrival is 5.6 mM (slightly high). Two hours after insulin is started, without any potassium supplementation, it is 3.1 mM (low). Explain both values. (Hint: recall the $\text{Na}^+/\text{K}^+$-ATPase from Chapter 7. Insulin stimulates it.)
 
 (c) Six hours into treatment, her blood β-hydroxybutyrate has fallen by half and her pH is improving. But a urine ketone dipstick, which uses a nitroprusside reaction that detects acetoacetate and acetone but not β-hydroxybutyrate, reads *more* strongly positive than it did on arrival. Is she getting worse? Explain.
 
