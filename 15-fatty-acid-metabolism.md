@@ -185,11 +185,41 @@ Acyl-CoA dehydrogenase can't use this molecule. Its job is to put a double bond 
 
 The fix is a single enzyme, **enoyl-CoA isomerase**, which shifts the double bond over one position and flips its geometry, converting cis-$\Delta^3$ to trans-$\Delta^2$. That is exactly the product step 1 would normally have made, so hydratase takes over and β-oxidation continues as usual. In that round, the cell skips step 1 because the double bond was already present in the diet.
 
+Here is the whole sequence, with the key carbons numbered from the thioester:
+
+$$
+\begin{array}{cl}
+\text{CH}_3(\text{CH}_2)_7{-}\text{CH}{\overset{\text{cis}}{=}}\text{CH}{-}(\text{CH}_2)_7{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{oleoyl-CoA, 18:1(cis-}\Delta^9) \\[6pt]
+\Big\downarrow & \text{three rounds of }\beta\text{-oxidation} \\[6pt]
+\text{CH}_3(\text{CH}_2)_7{-}\underset{\text{C}4}{\text{CH}}{\overset{\text{cis}}{=}}\underset{\text{C}3}{\text{CH}}{-}\underset{\text{C}2}{\text{CH}_2}{-}\underset{\text{C}1}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\text{S-CoA} & \text{cis-}\Delta^3\text{-dodecenoyl-CoA} \\[6pt]
+\Big\downarrow & \text{enoyl-CoA isomerase} \\[6pt]
+\text{CH}_3(\text{CH}_2)_7{-}\underset{\text{C}4}{\text{CH}_2}{-}\underset{\text{C}3}{\text{CH}}{\overset{\text{trans}}{=}}\underset{\text{C}2}{\text{CH}}{-}\underset{\text{C}1}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\text{S-CoA} & \text{trans-}\Delta^2\text{-dodecenoyl-CoA} \\[6pt]
+\Big\downarrow & \text{hydratase (step 2), and so on}
+\end{array}
+$$
+
 ### Unsaturated Fatty Acids: Double Bonds at Even-Numbered Positions
 
 Linoleate, 18:2($\Delta^{9,12}$), has a second double bond at an even-numbered position, and that one takes more work. The $\Delta^9$ bond is handled just like oleate's, with the isomerase. By the time β-oxidation reaches the second double bond, the chain is 10 carbons long and the leftover cis double bond sits at $\Delta^4$.
 
 Acyl-CoA dehydrogenase *can* act on this molecule, but when it installs its trans-$\Delta^2$ double bond, the result is two double bonds separated by a single bond (a **conjugated diene**): a trans-$\Delta^2$, cis-$\Delta^4$-dienoyl-CoA. Hydratase can't handle this arrangement. Two more enzymes are needed. **2,4-Dienoyl-CoA reductase** uses **NADPH** to reduce the pair of double bonds to a single trans-$\Delta^3$ double bond. Then enoyl-CoA isomerase moves that bond to trans-$\Delta^2$, and the standard pathway resumes.
+
+Here is the sequence. The first arrow covers the part that works just like oleate:
+
+$$
+\begin{array}{cl}
+\text{CH}_3(\text{CH}_2)_4{-}\text{CH}{\overset{\text{cis}}{=}}\text{CH}{-}\text{CH}_2{-}\text{CH}{\overset{\text{cis}}{=}}\text{CH}{-}(\text{CH}_2)_7{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{linoleoyl-CoA, 18:2(cis-}\Delta^{9,12}) \\[6pt]
+\Big\downarrow & \text{three rounds, isomerase, one more round} \\[6pt]
+\text{CH}_3(\text{CH}_2)_4{-}\underset{\text{C}5}{\text{CH}}{\overset{\text{cis}}{=}}\underset{\text{C}4}{\text{CH}}{-}\underset{\text{C}3}{\text{CH}_2}{-}\underset{\text{C}2}{\text{CH}_2}{-}\underset{\text{C}1}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\text{S-CoA} & \text{cis-}\Delta^4\text{-decenoyl-CoA} \\[6pt]
+\Big\downarrow & \text{acyl-CoA dehydrogenase } (\text{FAD} \rightarrow \text{FADH}_2) \\[6pt]
+\text{CH}_3(\text{CH}_2)_4{-}\underset{\text{C}5}{\text{CH}}{\overset{\text{cis}}{=}}\underset{\text{C}4}{\text{CH}}{-}\underset{\text{C}3}{\text{CH}}{\overset{\text{trans}}{=}}\underset{\text{C}2}{\text{CH}}{-}\underset{\text{C}1}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\text{S-CoA} & \text{trans-}\Delta^2\text{, cis-}\Delta^4\text{-dienoyl-CoA} \\[6pt]
+\Big\downarrow & \text{2,4-dienoyl-CoA reductase } (\text{NADPH} \rightarrow \text{NADP}^+) \\[6pt]
+\text{CH}_3(\text{CH}_2)_4{-}\underset{\text{C}5}{\text{CH}_2}{-}\underset{\text{C}4}{\text{CH}}{\overset{\text{trans}}{=}}\underset{\text{C}3}{\text{CH}}{-}\underset{\text{C}2}{\text{CH}_2}{-}\underset{\text{C}1}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\text{S-CoA} & \text{trans-}\Delta^3\text{-decenoyl-CoA} \\[6pt]
+\Big\downarrow & \text{enoyl-CoA isomerase} \\[6pt]
+\text{CH}_3(\text{CH}_2)_4{-}\underset{\text{C}5}{\text{CH}_2}{-}\underset{\text{C}4}{\text{CH}_2}{-}\underset{\text{C}3}{\text{CH}}{\overset{\text{trans}}{=}}\underset{\text{C}2}{\text{CH}}{-}\underset{\text{C}1}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\text{S-CoA} & \text{trans-}\Delta^2\text{-decenoyl-CoA} \\[6pt]
+\Big\downarrow & \text{hydratase (step 2), and so on}
+\end{array}
+$$
 
 Notice the reductant. This is one of the few places where a *catabolic* pathway spends NADPH, the biosynthetic electron carrier from Chapter 13. Burning a polyunsaturated fat means putting some electrons back in before you can take them out.
 
@@ -197,7 +227,17 @@ How much less ATP do oleate and linoleate yield than stearate, the saturated fat
 
 ### Odd-Chain Fatty Acids
 
-Fatty acids with an odd number of carbons are uncommon, but they come from some plants and dairy fat, and they are produced by rumen bacteria in cows, so they end up in beef and milk. β-Oxidation handles them normally until the last round, which starts with a five-carbon acyl-CoA and splits it into an acetyl-CoA and a three-carbon **propionyl-CoA**.
+Fatty acids with an odd number of carbons are uncommon, but they come from some plants and dairy fat, and they are produced by rumen bacteria in cows, so they end up in beef and milk. β-Oxidation handles them normally until the last round, which starts with a five-carbon acyl-CoA and splits it into an acetyl-CoA and a three-carbon **propionyl-CoA**. Thiolase cuts between the α and β carbons as always, so the two carbons nearest the thioester leave as acetyl-CoA, and the three at the far (methyl) end become propionyl-CoA:
+
+$$
+\begin{array}{cl}
+\text{CH}_3{-}\text{CH}_2{-}\underset{\beta}{\text{CH}_2}{-}\underset{\alpha}{\text{CH}_2}{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{pentanoyl-CoA (5 carbons)} \\[6pt]
+\Big\downarrow & \text{steps 1 to 3 } (\text{FAD} \rightarrow \text{FADH}_2,\ \text{NAD}^+ \rightarrow \text{NADH}) \\[6pt]
+\text{CH}_3{-}\text{CH}_2{-}\underset{\beta}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\underset{\alpha}{\text{CH}_2}{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{3-ketopentanoyl-CoA} \\[6pt]
+\Big\downarrow & \text{thiolase } (+\ \text{CoA-SH}) \\[6pt]
+\underbrace{\text{CH}_3{-}\text{CH}_2{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA}}_{\text{propionyl-CoA}} \;+\; \underbrace{\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA}}_{\text{acetyl-CoA}} &
+\end{array}
+$$
 
 Propionyl-CoA can't enter the TCA cycle directly. Chapter 11 briefly described the conversion to succinyl-CoA. Here it is in full, and there are actually three steps:
 
@@ -205,7 +245,23 @@ Propionyl-CoA can't enter the TCA cycle directly. Chapter 11 briefly described t
 2. **Methylmalonyl-CoA epimerase** converts D-methylmalonyl-CoA to its L form.
 3. **Methylmalonyl-CoA mutase** rearranges the carbon skeleton to make succinyl-CoA. This enzyme needs a derivative of **vitamin B12** (cobalamin) as its coenzyme.
 
-When B12 is deficient, the mutase slows, and methylmalonyl-CoA builds up and is hydrolyzed to **methylmalonic acid**, which is detectable in blood and urine. That is a useful clinical test. Folate and B12 work together in two other jobs: making the DNA building blocks that dividing cells need, and recycling homocysteine back to methionine. A shortage of either vitamin stalls cell division in the bone marrow, which releases large, immature red cells (**megaloblastic anemia**), and lets homocysteine build up. So B12 deficiency and folate deficiency both cause the same anemia, and both raise homocysteine, but only B12 deficiency raises methylmalonic acid.
+$$
+\begin{array}{cl}
+\text{CH}_3{-}\text{CH}_2{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{propionyl-CoA} \\[6pt]
+\Big\downarrow & \text{propionyl-CoA carboxylase (biotin; ATP, HCO}_3^-) \\[6pt]
+{}^{-}\text{OOC}{-}\!\underset{\underset{\displaystyle\text{CH}_3}{|}}{\text{CH}}\!{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{D-methylmalonyl-CoA} \\[6pt]
+\Big\downarrow & \text{methylmalonyl-CoA epimerase} \\[6pt]
+{}^{-}\text{OOC}{-}\!\underset{\underset{\displaystyle\text{CH}_3}{|}}{\text{CH}}\!{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{L-methylmalonyl-CoA} \\[6pt]
+\Big\downarrow & \text{methylmalonyl-CoA mutase (vitamin B}_{12}) \\[6pt]
+{}^{-}\text{OOC}{-}\text{CH}_2{-}\text{CH}_2{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{succinyl-CoA}
+\end{array}
+$$
+
+The D and L forms look identical when drawn flat, because the epimerase doesn't change which atoms are bonded to which. It only flips the three-dimensional arrangement around the central carbon. The mutase is the dramatic step: the thioester group moves from the central carbon onto the methyl carbon, trading places with a hydrogen, which straightens the branched chain into the unbranched four-carbon chain of succinyl-CoA.
+
+This pathway is where vitamin B12 deficiency shows up in the lab. Without enough B12, the mutase slows, methylmalonyl-CoA builds up, and some of it is hydrolyzed to free **methylmalonic acid (MMA)**, which spills into the blood and urine. A high MMA level is therefore a marker of B12 deficiency.
+
+That marker matters because B12 deficiency is easy to confuse with folate deficiency. B12 has a second job, which it shares with folate: the two vitamins work together to make the DNA building blocks that dividing cells need, and to recycle homocysteine back to methionine. A shortage of either vitamin stalls cell division in the bone marrow, so the marrow releases large, immature red cells (**megaloblastic anemia**), and homocysteine builds up. On a blood smear and a homocysteine test, the two deficiencies look the same. Only B12 deficiency raises MMA, because only B12 is needed by the mutase. Telling them apart is important: giving folate alone to a B12-deficient patient can correct the anemia while the nerve damage that B12 deficiency also causes keeps getting worse.
 
 Succinyl-CoA is a TCA cycle intermediate, so its carbons can be converted to oxaloacetate and then to glucose. This is an important exception. The three carbons at the end of an odd-chain fatty acid can make *new* glucose. The acetyl-CoA from even-chain fatty acids can't. When acetyl-CoA enters the TCA cycle, its two carbons combine with oxaloacetate, and two carbons leave as $\text{CO}_2$ before the cycle gets back to oxaloacetate. There's no net gain of oxaloacetate to draw off for gluconeogenesis, and PDH is irreversible, so acetyl-CoA can't be turned back into pyruvate either. In humans, the even-chain fatty acids from fat can pay the ATP cost of gluconeogenesis but can't supply its carbons.
 
@@ -223,10 +279,11 @@ Very long-chain fatty acids enter the peroxisome through a membrane transporter 
 
 Every acetyl-CoA from β-oxidation that is going to be fully oxidized has to enter the TCA cycle, and the only way in is by condensing with **oxaloacetate** at citrate synthase. The rate of fat oxidation therefore depends on oxaloacetate, which has to be restocked by anaplerotic reactions, primarily pyruvate carboxylase acting on pyruvate. Pyruvate mostly comes from carbohydrate. That dependence is the source of the old saying that fat burns in the flame of carbohydrates.
 
-In most tissues most of the time, fat and carbohydrate breakdown stay in balance and the arrangement works fine. The liver during fasting is different. There, two things happen at once:
+In most tissues most of the time, fat and carbohydrate breakdown stay in balance and the arrangement works fine. The liver during fasting is different. There, three things work against oxaloacetate at once:
 
 - Glucagon has switched the liver to gluconeogenesis, and gluconeogenesis starts by drawing oxaloacetate out of the mitochondria, exported as malate (Chapter 10). The oxaloacetate that would have accepted acetyl-CoA is being turned into glucose.
 - β-Oxidation is running at full speed, and all the NADH it produces pushes the malate dehydrogenase equilibrium toward malate, lowering the free oxaloacetate even further.
+- The one piece of fat that could have helped goes the other way. Recall from Stage 1 that adipocytes release glycerol along with fatty acids, and the liver turns that glycerol into DHAP and then glyceraldehyde 3-phosphate. If the liver's glycolysis were running, glyceraldehyde 3-phosphate could continue down to pyruvate, and pyruvate carboxylase could turn that pyruvate into oxaloacetate to restock the TCA cycle. But blood glucose is low, so glucagon has turned the liver's glycolysis down and gluconeogenesis up (Chapter 10). The glycerol carbons climb toward glucose instead, and none of them are left to replenish oxaloacetate.
 
 The liver ends up producing acetyl-CoA faster than citrate synthase can use it. It doesn't just let acetyl-CoA pile up. Instead, it packages acetyl-CoA into **ketone bodies** and exports them.
 
@@ -238,11 +295,34 @@ The liver ends up producing acetyl-CoA faster than citrate synthase can use it. 
 
 There are three ketone bodies: **acetoacetate**, **D-3-hydroxybutyrate** (usually called β-hydroxybutyrate), and **acetone**. The first two are the useful ones. They are small, water-soluble, and carried in the blood without albumin or lipoproteins. You can think of them as a transportable form of acetyl-CoA that other tissues can use. Acetone is a byproduct.
 
+$$
+\begin{array}{ccc}
+\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_2{-}\text{COO}^- & \qquad\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{OH}}{|}}{\text{CH}}{-}\text{CH}_2{-}\text{COO}^-\qquad & \text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_3 \\[4pt]
+\text{acetoacetate} & \text{D-3-hydroxybutyrate} & \text{acetone}
+\end{array}
+$$
+
+Notice that β-hydroxybutyrate isn't actually a ketone: its C3 carries a hydroxyl group, not a carbonyl. It counts as a ketone body because it is made from acetoacetate and is turned back into acetoacetate when it is used.
+
 Ketogenesis happens in liver mitochondria. The first three steps make acetoacetate:
 
 1. **Thiolase** condenses two acetyl-CoA molecules into acetoacetyl-CoA. This is the thiolysis step of β-oxidation running in reverse.
 2. **HMG-CoA synthase** adds a third acetyl-CoA to make 3-hydroxy-3-methylglutaryl-CoA (**HMG-CoA**). This is the committed step. The mitochondrial form of this enzyme is used for ketogenesis. A separate cytosolic form makes HMG-CoA for cholesterol synthesis.
 3. **HMG-CoA lyase** (also called the HMG-CoA cleavage enzyme) removes one acetyl-CoA from HMG-CoA, leaving **acetoacetate**.
+
+$$
+\begin{array}{cl}
+2\;\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & 2\ \text{acetyl-CoA} \\[6pt]
+\Big\downarrow & \text{thiolase (releases CoA-SH)} \\[6pt]
+\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_2{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{acetoacetyl-CoA} \\[6pt]
+\Big\downarrow & \text{HMG-CoA synthase } (+\ \text{acetyl-CoA},\ \text{H}_2\text{O};\ \text{releases CoA-SH}) \\[6pt]
+{}^{-}\text{OOC}{-}\text{CH}_2{-}\!\!\!\overset{\overset{\displaystyle\mathrm{OH}}{|}}{\underset{\underset{\displaystyle\text{CH}_3}{|}}{\text{C}}}\!\!\!{-}\text{CH}_2{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-CoA} & \text{HMG-CoA} \\[6pt]
+\Big\downarrow & \text{HMG-CoA lyase (releases acetyl-CoA)} \\[6pt]
+\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_2{-}\text{COO}^- & \text{acetoacetate}
+\end{array}
+$$
+
+And the balance sheet:
 
 $$
 \begin{array}{rcl}
@@ -258,7 +338,13 @@ HMG-CoA takes in three acetyl-CoA, and the lyase releases one of them again. The
 
 4. **D-3-Hydroxybutyrate dehydrogenase** reduces some of the acetoacetate to β-hydroxybutyrate, using NADH. How much gets converted depends on the mitochondrial NADH/NAD⁺ ratio. In a fasting liver that ratio is high, so β-hydroxybutyrate usually outnumbers acetoacetate.
 
+$$\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_2{-}\text{COO}^- + \text{NADH} + \text{H}^+ \rightleftharpoons \text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{OH}}{|}}{\text{CH}}{-}\text{CH}_2{-}\text{COO}^- + \text{NAD}^+$$
+
+When the liver makes ketone bodies faster than other tissues burn them, their concentration in the blood rises. That state is called **ketosis**. A fasting person is in mild ketosis, and that is normal (more on this below). In uncontrolled diabetes, like the patient in the second opener, ketone production loses its brake, and ketone bodies can build up until they acidify the blood. That is **diabetic ketoacidosis (DKA)**, which gets its own section in When It Breaks. In both cases, β-hydroxybutyrate is the main ketone body in the blood. Hold on to that point; it matters in Worked Problem B.
+
 Acetoacetate is unstable, and a small fraction loses its carboxyl group spontaneously, without any enzyme, to become **acetone**. Acetone is volatile and leaves the body through the lungs. When ketone levels are very high, it can be smelled on the breath.
+
+$$\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_2{-}\text{COO}^- + \text{H}^+ \rightarrow \text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_3 + \text{CO}_2$$
 
 Ketogenesis also does something useful inside the liver. β-Oxidation needs free CoA at step 4 of every round, and a liver running flat out on fatty acids would quickly tie up all of its CoA as acetyl-CoA. Making acetoacetate frees that CoA so β-oxidation can keep going.
 
@@ -350,11 +436,12 @@ Patients with type 2 diabetes are much less likely to develop DKA, and the reaso
 
 When you eat more carbohydrate than you can store as glycogen, the extra carbon doesn't disappear. The liver and, to a lesser extent, adipose tissue convert it into fatty acids, which are assembled into triacylglycerols and stored. Fatty acid synthesis is also especially active in the lactating mammary gland, which puts large amounts of fat into milk, and during embryonic development, when cells need fatty acids to build new membranes.
 
-At first glance, fatty acid synthesis looks like β-oxidation run backward: add two carbons, reduce, dehydrate, reduce again. The basic chemistry really is the reverse. But nearly every detail differs, and each difference separates the two pathways so they can be controlled independently.
+Most of that fat is made in the liver but stored in adipose tissue, so it has to be shipped. The liver packages its new triacylglycerols, along with cholesterol and proteins, into **very-low-density lipoproteins (VLDL)**, the liver's version of the chylomicrons you met at the start of this chapter, and secretes them into the blood. From there the route is the same one dietary fat takes. Lipoprotein lipase on the capillary walls of adipose tissue hydrolyzes the triacylglycerols, and the adipocytes take up the fatty acids and re-esterify them. Insulin, which is high after a meal, increases lipoprotein lipase activity in adipose tissue, so the fat is steered into storage when fuel is plentiful. To re-esterify the fatty acids, the adipocyte needs a glycerol backbone, and it can't make one from free glycerol because it has so little glycerol kinase (Stage 1). Instead, it makes glycerol 3-phosphate from glucose, by reducing the glycolytic intermediate DHAP.
 
-| | β-Oxidation | Fatty acid synthesis |
+At first glance, fatty acid synthesis looks like β-oxidation run backward: add two carbons, reduce, dehydrate, reduce again. The basic chemistry really is the reverse. But nearly every detail differs, starting with where they happen. Inside the cell, fatty acid synthesis runs in the **cytosol**, and β-oxidation runs in the **mitochondrial matrix**. Each difference separates the two pathways so they can be controlled independently.
+
+| | β-Oxidation (mitochondrial matrix) | Fatty acid synthesis (cytosol) |
 |---|---|---|
-| Location | Mitochondrial matrix | Cytosol |
 | Acyl group carrier | Coenzyme A | Acyl carrier protein (ACP) |
 | Redox cofactors | FAD and $\text{NAD}^+$ (oxidation) | NADPH (reduction) |
 | Hydroxyl intermediate | L-3-hydroxyacyl-CoA | D-3-hydroxyacyl-ACP |
@@ -373,7 +460,9 @@ $$\text{citrate} + \text{ATP} + \text{CoA-SH} + \text{H}_2\text{O} \rightarrow \
 
 That leaves oxaloacetate in the cytosol, and the mitochondria need it back. Oxaloacetate can't cross the inner membrane either, so it takes a roundabout route. Cytosolic malate dehydrogenase reduces it to malate, using NADH. Then **malic enzyme** oxidatively decarboxylates malate to pyruvate, and the electrons go to $\text{NADP}^+$, producing **NADPH**. Pyruvate goes back into the mitochondrion, where pyruvate carboxylase turns it into oxaloacetate again. This loop is called the **citrate-malate-pyruvate cycle**.
 
-Follow the electrons around that loop. Each acetyl group that leaves the mitochondria converts one cytosolic NADH into one NADPH, and NADPH is exactly what fatty acid synthesis needs. The rest of the NADPH comes from the pentose phosphate pathway (Chapter 13).
+Why not just send the malate straight back into the mitochondrion? Transporters for malate do exist. Chapter 10 used one to move oxaloacetate *out* of the mitochondria as malate during gluconeogenesis, and some malate does return this way. In fact, the citrate carrier itself works as an exchanger, swapping each citrate going out for a malate coming in. But the malic enzyme detour is where the loop earns its keep. In gluconeogenesis, the point of exporting malate was to deliver NADH to the cytosol, because that is the reductant gluconeogenesis needs. Fatty acid synthesis needs NADPH instead, and converting malate to pyruvate with malic enzyme is how this loop makes it.
+
+Follow the electrons around that loop. Each acetyl group whose oxaloacetate goes back by the malic enzyme route converts one cytosolic NADH into one NADPH, and NADPH is exactly what fatty acid synthesis needs. The rest of the NADPH comes from the pentose phosphate pathway (Chapter 13).
 
 ### The Committed Step: Acetyl-CoA Carboxylase
 
@@ -393,12 +482,29 @@ To start, the acetyl group is transferred from CoA to the enzyme and the malonyl
 
 ### One Round of Elongation
 
-The first round turns an acetyl group into a four-carbon butyryl group in four steps:
+The first round turns an acetyl group into a four-carbon butyryl group in four steps. As in β-oxidation, watch the β carbon (C3).
 
-1. **Condensation.** **β-Ketoacyl synthase** joins the acetyl group to malonyl-ACP, releasing $\text{CO}_2$, to form **acetoacetyl-ACP**.
-2. **Reduction.** **β-Ketoacyl reductase** uses NADPH to reduce the ketone at C3 to a hydroxyl, forming **D-3-hydroxybutyryl-ACP**.
-3. **Dehydration.** **3-Hydroxyacyl dehydratase** removes water to form a trans-$\Delta^2$ double bond, giving **crotonyl-ACP**.
-4. **Reduction.** **Enoyl reductase** uses a second NADPH to reduce the double bond, giving **butyryl-ACP**.
+**Step 1: Condensation.** **β-Ketoacyl synthase** joins the acetyl group, now held on a cysteine of the synthase, to malonyl-ACP, releasing $\text{CO}_2$, to form **acetoacetyl-ACP**.
+
+$$
+\begin{array}{c}
+\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-Enz} \;+\; {}^{-}\text{OOC}{-}\text{CH}_2{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-ACP} \\[4pt]
+\Big\downarrow \\[4pt]
+\text{CH}_3{-}\underset{\beta}{\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}}{-}\underset{\alpha}{\text{CH}_2}{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-ACP} \;+\; \text{CO}_2 \;+\; \text{Enz-SH}
+\end{array}
+$$
+
+**Step 2: Reduction.** **β-Ketoacyl reductase** uses NADPH to reduce the ketone at C3 to a hydroxyl, forming **D-3-hydroxybutyryl-ACP**.
+
+$$\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{OH}}{|}}{\underset{\beta}{\text{CH}}}{-}\underset{\alpha}{\text{CH}_2}{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-ACP}$$
+
+**Step 3: Dehydration.** **3-Hydroxyacyl dehydratase** removes water to form a trans-$\Delta^2$ double bond, giving **crotonyl-ACP**.
+
+$$\text{CH}_3{-}\underset{\beta}{\text{CH}}{\overset{\text{trans}}{=}}\underset{\alpha}{\text{CH}}{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-ACP}$$
+
+**Step 4: Reduction.** **Enoyl reductase** uses a second NADPH to reduce the double bond, giving **butyryl-ACP**.
+
+$$\text{CH}_3{-}\underset{\beta}{\text{CH}_2}{-}\underset{\alpha}{\text{CH}_2}{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{S-ACP}$$
 
 Compare this with β-oxidation step by step. β-Oxidation goes: oxidize, hydrate, oxidize, cleave. Synthesis goes: condense, reduce, dehydrate, reduce. It's the same set of reactions in reverse order, with different enzymes and different cofactors.
 
