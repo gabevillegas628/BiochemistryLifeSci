@@ -18,3 +18,4 @@ answer-key-ch05-08: Answer Key: Chs 05–08
 answer-key-ch09-11: Answer Key: Chs 09–11
 answer-key-ch12: Answer Key Ch 12: ETC and Oxidative Phosphorylation
 answer-key-ch13: Answer Key Ch 13: The Pentose Phosphate Pathway
+answer-key-ch15: Answer Key Ch 15: Fatty Acid Metabolism
