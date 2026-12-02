@@ -23,11 +23,15 @@ Chapters use the techniques of a mystery novel to keep readers engaged. Students
 - **Plant clues early.** Introduce facts before they pay off, and flag the important ones lightly ("remember this for later", "hold on to this point") without giving away why they matter.
 - **Play fair.** Every fact needed to solve the openers, Worked Problems and Problem Set must appear in that chapter, or an earlier one, before it's needed. This is the detective-fiction "fair play" rule, and it's what the ambiguity scans check: a missing clue makes the solution feel arbitrary, not inevitable.
 - **Orient, don't solve.** The Big Picture can set the stakes and name the pieces, but leave the payoff to the end.
+- **Don't solve the cases in the body.** Explain mechanisms and diseases in general terms, and don't tie them to the opener patients ("the patient in the second opener") before the reveal. Flag clues without saying why they matter. Making the link between case and mechanism is the reader's job until Opener Questions Revisited.
+- **Every detail in an opener pays off.** Each detail in a case should either be explained by the reveal or be a deliberate red herring that the reveal addresses. Don't leave details unexplained.
 - **Call back.** When a later section depends on an earlier clue, point back to it explicitly ("Now look back at DKA...").
 - **Challenge the reader.** Right before Opener Questions Revisited, stop and tell readers they now have every clue they need. This is Ellery Queen's "Challenge to the Reader", for example: *"You now have every clue you need to solve both cases. Try before you read on."* It builds the active second read into the chapter.
 - **Reveal, and point back.** Opener Questions Revisited is the Holmes monologue. Walk through the solution and name where each clue first appeared ("the carnitine shuttle from Stage 2...", "the L you were told to remember..."), so the answer feels inevitable rather than new. Don't just re-explain the reasoning.
 
-Chapter 15 was the first chapter reviewed with this approach and is the model. The challenge and point-back rules haven't been applied to it yet: wait until the user finishes their close read. Chapters 1–14 haven't been revised against it yet; do that only when the user asks.
+**Chapter order.** Opener Questions → The Big Picture → mechanism and When It Breaks sections (in whatever order the story needs) → The MCAT Angle → the challenge to the reader (a blockquote) → Opener Questions Revisited → Worked Problems (these can continue the cases, as an epilogue) → teaser for the next chapter → license footer → Problem Set → References. This supersedes the order in the Chapter Structure Template in `Docs/biochem_companion_handoff.md`.
+
+Chapter 15 was the first chapter revised with this approach and is the model to copy. Chapters 1–14 haven't been revised against it yet; do that only when the user asks.
 
 ## References
 

@@ -58,7 +58,7 @@ The first is **perilipin**, a protein that coats the surface of the fat droplet.
 
 The second PKA target is **hormone-sensitive lipase (HSL)**. Once phosphorylated, HSL moves to the droplet and removes a second fatty acid, turning the diacylglycerol into a monoacylglycerol. A third enzyme, monoacylglycerol lipase, removes the last fatty acid and releases free glycerol.
 
-Insulin shuts this off. In the fed state, insulin signaling through Akt activates a phosphodiesterase that breaks down cAMP. PKA activity falls, perilipin and HSL are dephosphorylated, and lipolysis slows. Hold on to this point, because it matters for the diabetic patient in the second opener: in the absence of insulin, nothing is putting the brakes on adipose lipolysis.
+Insulin shuts this off. In the fed state, insulin signaling through Akt activates a phosphodiesterase that breaks down cAMP. PKA activity falls, perilipin and HSL are dephosphorylated, and lipolysis slows. Hold on to this point.
 
 The released fatty acids travel in the blood bound to **serum albumin**. Why do fatty acids need an escort? Look at the structure:
 
@@ -112,7 +112,7 @@ Carnitine itself comes partly from the diet (especially meat) and partly from sy
 
 Short- and medium-chain fatty acids, up to roughly 10 carbons, don't need any of this. They cross the inner membrane on their own and are activated to acyl-CoA inside the matrix. That detail will turn out to matter a great deal when we get to MCAD deficiency.
 
-CAT I is the main control point for fatty acid oxidation. It is inhibited by **malonyl-CoA**, the first committed intermediate of fatty acid *synthesis*. When a cell is making fat, malonyl-CoA levels are high and the carnitine shuttle is shut, so newly made fatty acids aren't carried straight into the mitochondria and burned. We'll come back to this at the end of the chapter, because it is also central to why ketones run out of control in diabetic ketoacidosis.
+CAT I is the main control point for fatty acid oxidation. It is inhibited by **malonyl-CoA**, the first committed intermediate of fatty acid *synthesis*. When a cell is making fat, malonyl-CoA levels are high and the carnitine shuttle is shut, so newly made fatty acids aren't carried straight into the mitochondria and burned. We'll come back to this at the end of the chapter.
 
 ---
 
@@ -340,7 +340,7 @@ HMG-CoA takes in three acetyl-CoA, and the lyase releases one of them again. The
 
 $$\text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{O}}{\|}}{\text{C}}{-}\text{CH}_2{-}\text{COO}^- + \text{NADH} + \text{H}^+ \rightleftharpoons \text{CH}_3{-}\overset{\overset{\displaystyle\mathrm{OH}}{|}}{\text{CH}}{-}\text{CH}_2{-}\text{COO}^- + \text{NAD}^+$$
 
-When the liver makes ketone bodies faster than other tissues burn them, their concentration in the blood rises. That state is called **ketosis**. A fasting person is in mild ketosis, and that is normal (more on this below). In uncontrolled diabetes, like the patient in the second opener, ketone production loses its brake, and ketone bodies can build up until they acidify the blood. That is **diabetic ketoacidosis (DKA)**, which gets its own section in When It Breaks. In both cases, β-hydroxybutyrate is the main ketone body in the blood. Hold on to that point; it matters in Worked Problem B.
+When the liver makes ketone bodies faster than other tissues burn them, their concentration in the blood rises. That state is called **ketosis**. A fasting person is in mild ketosis, and that is normal (more on this below). In uncontrolled diabetes, ketone production loses its brake, and ketone bodies can build up until they acidify the blood. That is **diabetic ketoacidosis (DKA)**, which gets its own section in When It Breaks. In both cases, β-hydroxybutyrate is the main ketone body in the blood. Hold on to that point; it matters in Worked Problem B.
 
 Acetoacetate is unstable, and a small fraction loses its carboxyl group spontaneously, without any enzyme, to become **acetone**. Acetone is volatile and leaves the body through the lungs. When ketone levels are very high, it can be smelled on the breath.
 
@@ -378,7 +378,7 @@ Keep this in mind whenever you reason about fasting. "Fasting" is a hormonal sta
 
 Ketone bodies are not a sign that something is wrong. After an overnight fast, blood ketone levels rise modestly. Over the first several days of starvation they climb steadily, and after two to three weeks they level off at around 5 to 8 mM. They level off because the system has feedback: rising ketone bodies trigger a small amount of insulin release from the pancreas, and even a small amount of insulin slows lipolysis in adipose tissue, which cuts off the supply of fatty acids to the liver. Ketogenic diets work within that same controlled range.
 
-That feedback depends on insulin. Without it, nothing limits ketone production, and that is the situation in the diabetic patient in the second opener.
+That feedback depends on insulin. Take insulin away, and nothing limits ketone production.
 
 ---
 
@@ -410,7 +410,7 @@ Management follows from the mechanism. Avoid fasting, with age-appropriate limit
 
 Chapter 1 mentioned ketone bodies when it listed causes of metabolic acidosis. This is the full story.
 
-In type 1 diabetes, the pancreatic β cells have been destroyed and the body makes essentially no insulin. The paradox in the second opener, huge amounts of glucose in the blood alongside a starvation-level fat burn, comes from this: tissues respond to insulin as the signal that glucose is available, not to glucose itself. Without insulin, every insulin-responsive tissue acts as though the body is fasting, however much glucose is in the blood. Glucagon, no longer opposed by insulin, pushes the liver further in the same direction.
+In type 1 diabetes, the pancreatic β cells have been destroyed and the body makes essentially no insulin. That produces the central paradox of DKA: huge amounts of glucose in the blood alongside a starvation-level fat burn. The explanation is that tissues respond to insulin as the signal that glucose is available, not to glucose itself. Without insulin, every insulin-responsive tissue acts as though the body is fasting, however much glucose is in the blood. Glucagon, no longer opposed by insulin, pushes the liver further in the same direction.
 
 Walk through the pathways you have built so far and each step follows:
 
@@ -422,7 +422,9 @@ Walk through the pathways you have built so far and each step follows:
 
 **The normal feedback loop is gone.** In a fasting person, rising ketones prompt a little insulin release, and that slows lipolysis. In type 1 diabetes, there is no insulin to release. Ketone levels keep rising, often well past 10 mM, far above the plateau seen in starvation.
 
-The consequences follow from the chemistry. Acetoacetic acid and β-hydroxybutyric acid have $\text{p}K_\text{a}$ values of about 3.6 and 4.7. At blood pH (around 7.4), both are almost completely dissociated (recall Henderson-Hasselbalch from Chapter 1). Every ketone body produced therefore releases a proton, and bicarbonate takes up that proton and is used up in the process. That's how the patient's bicarbonate got to 8 mM. The ketoacid anions left behind aren't measured on routine blood tests. Labs estimate unmeasured anions as the **anion gap**, $[\text{Na}^+] - [\text{Cl}^-] - [\text{HCO}_3^-]$ (normally about 8 to 12 mM). When ketoacid anions replace bicarbonate, the gap widens, which is why DKA is an **anion gap metabolic acidosis**. The deep, rapid breathing is **Kussmaul respiration**, the respiratory compensation from Chapter 1: breathing off $\text{CO}_2$ pulls the bicarbonate buffer equilibrium in the direction that removes protons. The sweet smell is acetone. The weeks of thirst and urination came from glucose spilling into urine and taking water with it (osmotic diuresis), which leaves patients in DKA badly dehydrated.
+The consequences follow from the chemistry. Acetoacetic acid and β-hydroxybutyric acid have $\text{p}K_\text{a}$ values of about 3.6 and 4.7. At blood pH (around 7.4), both are almost completely dissociated (recall Henderson-Hasselbalch from Chapter 1). Every ketone body produced therefore releases a proton, and bicarbonate takes up that proton and is used up in the process. That's why serum bicarbonate falls, in severe cases below 10 mM. The ketoacid anions left behind aren't measured on routine blood tests. Labs estimate unmeasured anions as the **anion gap**, $[\text{Na}^+] - [\text{Cl}^-] - [\text{HCO}_3^-]$ (normally about 8 to 12 mM). When ketoacid anions replace bicarbonate, the gap widens, which is why DKA is an **anion gap metabolic acidosis**. Patients breathe deeply and rapidly. This is **Kussmaul respiration**, the respiratory compensation from Chapter 1: breathing off $\text{CO}_2$ pulls the bicarbonate buffer equilibrium in the direction that removes protons. Their breath may smell sweet or fruity, from acetone.
+
+Before the crisis there are usually weeks of thirst and frequent urination, as glucose spills into the urine and takes water with it (osmotic diuresis). Many patients also lose weight without trying. With no insulin, stored fat and muscle protein are being broken down, and the glucose lost in the urine carries away calories the body never gets to use. Nausea and vomiting are common too, and they make the dehydration from osmotic diuresis even worse.
 
 Treatment is IV fluids, insulin, and careful potassium replacement. Insulin stops ketogenesis from two sides: it shuts off lipolysis in adipose tissue, cutting off the supply of fatty acids, and it restores malonyl-CoA in the liver, closing CAT I. The potassium management is covered in Worked Problem B.
 
@@ -562,6 +564,33 @@ Fatty acid metabolism questions tend to test a few reasoning patterns rather tha
 
 ---
 
+> **A challenge to the reader.** You now have every clue you need to solve both cases. Before you read on, go back to the two openers and explain each one, step by step. Then read the solutions below and see how close you came.
+
+## Opener Questions Revisited
+
+**1. Toddler with hypoglycemia, an enlarged liver, and no ketones after a day without eating.**
+
+The most important clue in this case is something that wasn't there. A child who has gone 20 hours without food and has a blood glucose of 36 mg/dL should be making ketone bodies as fast as his liver can, because that is what a fasting liver does (Ketone Bodies). His urine had none. Like the dog that didn't bark in the Sherlock Holmes story "Silver Blaze," the missing ketones point straight at the culprit. Ketogenesis runs on acetyl-CoA from β-oxidation, so a hypoglycemic child with no ketones is a child whose liver can't oxidize fat. That is hypoketotic hypoglycemia, and it means a fatty acid oxidation disorder.
+
+The rest of the case falls into place around that clue. Gluconeogenesis depends on β-oxidation twice over: for its ATP, and for the acetyl-CoA that activates pyruvate carboxylase (Chapter 10). Without β-oxidation, his liver couldn't make glucose fast enough, while his other tissues, unable to burn fat or ketones, leaned harder on the glucose that was left. The liver edge his doctor could feel was a liver full of fat it couldn't oxidize. The seizure came from the hypoglycemia, probably with help from accumulating medium-chain fatty acids.
+
+Why was he fine until now? As the MCAD section explained, a well-fed child barely uses fatty acid oxidation. Meals and glycogen covered his needs, and the defect stayed invisible until a stomach virus forced a long fast and his body had to turn to fat. Which disorder is it? MCAD deficiency is by far the most common, and two more details fit. He is 14 months old, squarely in the usual window for a first crisis. And he was born where there was no newborn screen: tandem mass spectrometry would have caught his elevated C8 acylcarnitine in the first days of life. A blood acylcarnitine profile will confirm it now. He needs IV glucose immediately, and from now on, no long fasts and early glucose during any illness. Not MCT oil, though. Remember the detail from Stage 2 that was going to "matter a great deal": medium-chain fatty acids skip the carnitine shuttle and go straight to the enzyme he's missing.
+
+**2. Teenager with a blood glucose of 540 mg/dL who is producing ketones like a starving person.**
+
+This case is built around a paradox: blood loaded with glucose, and a liver burning fat as if she were starving. As in the first case, the key is something missing, this time insulin. A 13-year-old with three weeks of thirst, frequent urination, and unexplained weight loss has new-onset type 1 diabetes until proven otherwise, and the DKA section resolved the paradox: tissues respond to insulin as the signal that glucose is available, not to glucose itself. With no insulin, every insulin-responsive tissue in her body is in the fasting state, whatever her blood glucose says.
+
+Now collect the clues the chapter planted along the way:
+
+- **Stage 1** told you to hold on to one point: insulin stops lipolysis by activating the phosphodiesterase that breaks down cAMP. With no insulin, her adipocytes are pouring fatty acids into her blood.
+- **Stage 2 and the Regulation section:** malonyl-CoA blocks CAT I, and insulin keeps malonyl-CoA high by activating ACC. With no insulin, her carnitine shuttle is wide open, and every fatty acid that reaches her liver is oxidized.
+- **Fat Burns in the Flame of Carbohydrates:** a fasting liver runs short of oxaloacetate, because gluconeogenesis drains it and the NADH from β-oxidation pushes the rest to malate. Her liver is still making glucose with her blood glucose at 540 mg/dL, so her acetyl-CoA is diverted into ketone bodies.
+- **Normal Ketosis and Its Limits:** the brake on ketosis is a little insulin. She has none, so her ketones keep climbing past the starvation plateau.
+
+Everything else in her presentation is the chemistry of ketoacids. With $\text{p}K_\text{a}$ values of 3.6 and 4.7, they hand their protons to her blood, using up bicarbonate (down to 8 mM) and leaving an anion gap metabolic acidosis (pH 7.10). Her deep, rapid breathing is Kussmaul respiration, blowing off $\text{CO}_2$ to compensate. The faint smell of nail polish remover is acetone, from acetoacetate losing its carboxyl group on its own. Her weight loss is fat and muscle broken down without insulin's brake, plus calories lost as glucose in her urine, and her vomiting is adding to the dehydration that osmotic diuresis started. Insulin fixes the underlying problem from both sides at once: it shuts off lipolysis in adipose tissue and restores malonyl-CoA in the liver. Worked Problem B follows her into treatment.
+
+---
+
 ## Worked Problems
 
 ### Problem A
@@ -628,22 +657,6 @@ A researcher studies isolated rat hepatocytes under three conditions and measure
 **Condition 3 (CAT I inhibitor):** The drug acts downstream of malonyl-CoA and has no direct effect on ACC, so **malonyl-CoA is essentially unchanged**. Long-chain fatty acids can't enter the matrix, so **fatty acid oxidation falls**. **Fatty acid synthesis is largely unchanged**, because ACC and fatty acid synthase aren't affected. (In a real cell, acyl-CoA building up in the cytosol might cause secondary effects, such as palmitoyl-CoA inhibiting ACC, but that is not the drug's primary action.)
 
 (b) Ketone bodies are made from acetyl-CoA produced by hepatic β-oxidation. Blocking CAT I keeps long-chain fatty acids out of the matrix, so the liver's mitochondria no longer have a flood of acetyl-CoA to convert. This is the same reasoning as in the DKA section, working in the opposite direction: an open CAT I is necessary for high-rate ketogenesis, and closing it shuts ketogenesis down.
-
----
-
-## Opener Questions Revisited
-
-**1. Toddler with hypoglycemia, an enlarged liver, and no ketones after a day without eating.**
-
-The pattern of hypoketotic hypoglycemia triggered by fasting during an illness in a previously well toddler points to a fatty acid oxidation disorder, and MCAD deficiency is by far the most likely. Blocked at medium chain length, his liver couldn't turn fatty acids into acetyl-CoA, so it had nothing to make ketone bodies from, which explains the negative dipstick. Without β-oxidation, gluconeogenesis lacked both its ATP supply and its acetyl-CoA activator, and his other tissues, unable to burn fat, used up glucose even faster. Once his liver glycogen was gone, his blood glucose dropped sharply. His liver enlarged with fat it couldn't oxidize, and accumulating medium-chain fatty acids probably added to his altered consciousness and seizure.
-
-The defect stayed hidden because a well-fed child hardly uses fatty acid oxidation at all. Glucose from regular meals and glycogen between them met his needs, and the missing enzyme only mattered once a long fast forced his body to rely on fat. A blood acylcarnitine profile showing high C8 would confirm the diagnosis. The immediate treatment is IV glucose, and long-term management is avoiding fasting, with early glucose during any future illness.
-
-**2. Teenager with a blood glucose of 540 mg/dL who is producing ketones like a starving person.**
-
-She has diabetic ketoacidosis from new-onset type 1 diabetes. Tissues respond to insulin as the signal that glucose is available, not to glucose itself, and she has essentially no insulin. Her adipose tissue is releasing fatty acids without restraint because nothing is breaking down cAMP. Her liver has low malonyl-CoA, so CAT I is fully open and fatty acids are oxidized as fast as they arrive. Oxaloacetate is being pulled into gluconeogenesis, which is running even though her blood glucose is already very high, so acetyl-CoA is routed into ketone bodies. Without insulin, the feedback that normally limits ketosis in a fasting person doesn't exist.
-
-The ketoacids used up her bicarbonate and caused an anion gap metabolic acidosis. Her deep, rapid breathing is respiratory compensation, and the fruity smell is acetone. Insulin is the treatment that fixes the underlying problem, because it shuts off lipolysis and restores malonyl-CoA at the same time.
 
 ---
 
