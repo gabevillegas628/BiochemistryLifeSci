@@ -732,13 +732,17 @@ Ackee fruit poisoning (also called toxic hypoglycemic syndrome, and historically
 **Problem 7.** *(Synthesis)*
 A liver cell has just received a large carbohydrate meal and is converting excess glucose into palmitate.
 
-(a) Trace one carbon from glucose to palmitate. Name the pathway or transport step at each stage, including how acetyl-CoA reaches the cytosol.
+(a) Two of glucose's six carbons can never end up in palmitate. Which two, and where are they lost? Then trace glucose C1 all the way to palmitate, naming each pathway or transport step along the way, including how its acetyl group reaches the cytosol.
 
-(b) Calculate the total ATP and NADPH needed to make one palmitate from 8 acetyl-CoA in the cytosol. Then add the ATP cost of moving those 8 acetyl groups out of the mitochondria as citrate.
+(b) Calculate the total ATP and NADPH needed to make one palmitate from 8 acetyl-CoA in the cytosol. Then add the ATP cost of moving those 8 acetyl groups out of the mitochondria as citrate, including the ATP that pyruvate carboxylase spends regenerating the oxaloacetate in the matrix.
 
 (c) Each turn of the citrate-malate-pyruvate cycle produces one NADPH through malic enzyme. If all 8 acetyl groups are exported this way, how many NADPH must come from the pentose phosphate pathway?
 
-(d) A drug that inhibits ATP-citrate lyase is given to this cell. Predict the effects on cytosolic malonyl-CoA, fatty acid synthesis, and fatty acid oxidation.
+(d) Put (a) through (c) together into one net equation for converting glucose to palmitic acid in this cell. Assume that the NADH from glycolysis is used by cytosolic malate dehydrogenase, that NADPH comes from malic enzyme with the rest from the pentose phosphate pathway, and that all other NADH is reoxidized by the electron transport chain with an average P/O ratio of about 2 (Chapter 12), so each NADH yields about 2 ATP. Show that ATP and NADH very nearly cancel, and write a final equation that contains only glucose, $\text{O}_2$, palmitic acid, $\text{CO}_2$, and $\text{H}_2\text{O}$.
+
+(e) The **respiratory quotient (RQ)** is the ratio of $\text{CO}_2$ produced to $\text{O}_2$ consumed. Complete oxidation of glucose has an RQ of 1.0, and complete oxidation of fat has an RQ of about 0.7. Use your equation from (d) to calculate the RQ for converting glucose into fat. Why might a person who has been eating far more carbohydrate than they burn have a whole-body RQ above 1.0?
+
+(f) A drug that inhibits ATP-citrate lyase is given to this cell. Predict the effects on cytosolic malonyl-CoA, fatty acid synthesis, and fatty acid oxidation.
 
 ---
 
