@@ -717,7 +717,7 @@ Ketone bodies are made in the liver and used by peripheral tissues.
 ---
 
 **Problem 6.** *(Synthesis)*
-Jamaican vomiting sickness is caused by eating unripe ackee fruit, which contains a compound called hypoglycin A. Hypoglycin A is metabolized to a CoA derivative that irreversibly inhibits several acyl-CoA dehydrogenases, including the short- and medium-chain enzymes. Affected patients, often malnourished children, develop vomiting, profound hypoglycemia, and in severe cases seizures, coma, and death.
+Ackee fruit poisoning (also called toxic hypoglycemic syndrome, and historically "Jamaican vomiting sickness") is caused by eating unripe ackee fruit, which contains a compound called hypoglycin A. Litchi (lychee) fruit contains hypoglycin A and a closely related toxin, and it has caused outbreaks of the same illness among young children in India, particularly children who had skipped their evening meal. Hypoglycin A is metabolized to a CoA derivative that irreversibly inhibits several acyl-CoA dehydrogenases, including the short- and medium-chain enzymes. Affected patients, often malnourished children, develop vomiting, profound hypoglycemia, and in severe cases seizures, coma, and death.
 
 (a) Predict the patient's blood ketone levels and explain your reasoning.
 
