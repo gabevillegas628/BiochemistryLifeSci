@@ -424,6 +424,17 @@ $$\text{Pyruvate} + \text{CO}_2 + \text{ATP} \rightarrow \text{Oxaloacetate} + \
 
 Pyruvate carboxylase is allosterically activated by acetyl-CoA. When acetyl-CoA accumulates, signaling that the cell has more carbon fuel arriving than it currently needs to burn, the liver is cued to make glucose rather than oxidize more carbon. This is a sensible logic: excess fuel should be stored as glucose, not wasted.
 
+**Getting oxaloacetate out of the mitochondria.** Reaction A happens in the mitochondrial matrix, but PEPCK and the rest of gluconeogenesis are in the cytosol. The inner mitochondrial membrane has no transporter for oxaloacetate, so the cell exports it in a different form:
+
+1. In the matrix, mitochondrial **malate dehydrogenase** reduces OAA to **malate**, using NADH.
+2. Malate crosses the inner membrane on a transporter.
+3. In the cytosol, cytosolic malate dehydrogenase oxidizes malate back to OAA, producing NADH.
+4. Cytosolic PEPCK converts OAA to PEP (Reaction B below).
+
+$$\text{Pyruvate} \xrightarrow{\text{matrix}} \text{OAA} \rightarrow \text{Malate} \xrightarrow{\text{exported}} \text{Malate} \xrightarrow{\text{cytosol}} \text{OAA} \rightarrow \text{PEP}$$
+
+The detour does a second job. Each malate carries a pair of electrons out of the mitochondrion along with its carbon, so each one exported delivers one NADH to the cytosol. Gluconeogenesis needs that NADH: GAPDH running in reverse consumes one NADH per three-carbon unit (see the cost equation below), and the cytosol of a fasting liver has little NADH to spare. (Liver also has a mitochondrial form of PEPCK that can make PEP directly in the matrix. That route is used mainly when lactate is the starting material, because converting lactate to pyruvate in the cytosol already produces the NADH that GAPDH needs.)
+
 **Reaction B:**
 
 $$\text{Oxaloacetate} + \text{GTP} \rightarrow \text{PEP} + \text{CO}_2 + \text{GDP} \quad \Delta G^{\circ'}\approx +0.8 \text{ kJ/mol}$$
