@@ -221,7 +221,7 @@ $$
 \end{array}
 $$
 
-Notice the reductant. This is one of the few places where a *catabolic* pathway spends NADPH, the biosynthetic electron carrier from Chapter 13. Burning a polyunsaturated fat means putting some electrons back in before you can take them out.
+Notice the reductant. This is one of the few places where a *catabolic* pathway spends NADPH, the biosynthetic electron carrier from Chapter 13. Burning a polyunsaturated fat means putting some electrons back in before you can take them out. What does spending an NADPH cost, in ATP terms? Hold on to that question.
 
 How much less ATP do oleate and linoleate yield than stearate, the saturated fatty acid of the same length? The answer is not the same for the two, and working out why is Problem 3.
 
@@ -684,9 +684,11 @@ Oleate is 18:1($\Delta^9$) and linoleate is 18:2($\Delta^{9,12}$). Both are 18-c
 
 (a) How much less ATP does complete oxidation of oleate yield than stearate? Identify the step that is skipped and the enzyme that makes skipping it possible.
 
-(b) How much less ATP does linoleate yield than stearate? Treat each NADPH consumed as costing the equivalent of one NADH (2.5 ATP).
+(b) Linoleate's oxidation spends an NADPH. To compare that with ATP, you need an exchange rate. Chapter 13 showed that fully oxidizing one glucose 6-phosphate through the pentose phosphate pathway yields 12 NADPH, and Chapter 12 showed that fully oxidizing glucose yields 30 to 32 ATP. Use these to estimate the ATP value of one NADPH. Then give one reason, from Chapter 9 or this chapter, why it makes sense that NADPH is worth about the same as NADH.
 
-(c) The penalty for linoleate's second double bond is not the same as the penalty for its first. Explain why in terms of which enzymes are used and which cofactors are consumed or not produced.
+(c) Using your value from (b), how much less ATP does linoleate yield than stearate?
+
+(d) The penalty for linoleate's second double bond is not the same as the penalty for its first. Explain why in terms of which enzymes are used and which cofactors are consumed or not produced.
 
 ---
 
