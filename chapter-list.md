@@ -1,4 +1,3 @@
-00-how-to-read: How to Read This Book
 01-thermodynamics: 1: Thermodynamic Principles & Why We Exist
 02-protein-structure: 2: Protein Composition & Structure
 03-binding-hemoglobin: 3: Molecular Binding and Hemoglobin
