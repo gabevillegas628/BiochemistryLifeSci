@@ -18,7 +18,7 @@ Each gram of glycogen carries about 2 g of water, so each gram of stored glycoge
 
 $$26.8\ \text{kg} \times 3 \approx 80.5\ \text{kg of hydrated glycogen}$$
 
-That replaces 12 kg of fat, so the person would be about $80.5 - 12 \approx \mathbf{68\ kg}$ heavier, roughly doubling the body weight of a lean adult. Per gram, stored fat holds about $38 / (17/3) \approx 6.7$ times the energy of hydrated glycogen, which is the ratio quoted in The Big Picture.
+That replaces 12 kg of fat, so the person would be about $80.5 - 12 \approx \mathbf{68\ kg}$ heavier, roughly doubling the body weight of a lean adult. Per gram, stored fat holds about $38 / (17/3) \approx 6.7$ times the energy of hydrated glycogen, in line with the "roughly 6.75" quoted in The Big Picture.
 
 **(b) Why glycogen is hydrated and triacylglycerol is not:**
 
