@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{{HASH}}'; style-src 'unsafe-inline'; img-src https: data: blob:; font-src data:; connect-src https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Chapter editor</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header id="bar">
+  <div class="row">
+    <select id="chapters" aria-label="Chapter"></select>
+    <select id="outline" aria-label="Jump to section"><option value="">Jump to section</option></select>
+    <span id="status" role="status"></span>
+    <select id="more" aria-label="More actions">
+      <option value="">More</option>
+      <option value="connect">Connect GitHub</option>
+      <option value="download">Download this chapter</option>
+      <option value="discard">Discard draft</option>
+    </select>
+    <button id="publish" class="primary" disabled>Publish</button>
+  </div>
+  <div class="row tools" role="toolbar" aria-label="Formatting">
+    <button data-cmd="undo" title="Undo (Ctrl+Z)">Undo</button>
+    <button data-cmd="redo" title="Redo (Ctrl+Y)">Redo</button>
+    <select id="style" aria-label="Paragraph style">
+      <option value="0">Paragraph</option><option value="1">Chapter title</option><option value="2">Section</option><option value="3">Subsection</option><option value="4">Minor heading</option>
+    </select>
+    <button data-cmd="bold" title="Bold (Ctrl+B)"><b>B</b></button>
+    <button data-cmd="italic" title="Italic (Ctrl+I)"><i>I</i></button>
+    <button data-cmd="link" title="Link (Ctrl+K)">Link</button>
+    <button data-cmd="bullets">Bullets</button>
+    <button data-cmd="numbers">Numbers</button>
+    <button data-cmd="quote">Callout</button>
+    <button data-cmd="math" title="Insert equation (Ctrl+M)">Equation</button>
+    <button data-cmd="rule">Divider</button>
+    <button id="source" title="Edit the current block's Markdown">Markdown</button>
+  </div>
+</header>
+<main id="page"></main>
+<script>{{JS}}</script>
+</body>
+</html>
