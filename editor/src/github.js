@@ -5,7 +5,8 @@ const TOKEN_KEY = 'chapter-editor:token'
 
 export const config = {
   repo: 'gabevillegas628/BiochemistryLifeSci',
-  branch: 'master',
+  branch: 'working', // where chapters are edited
+  liveBranch: 'master', // what Pulse shows students
   draftBranch: 'editor-drafts',
   ...JSON.parse(localStorage.getItem('chapter-editor:config') ?? '{}'), // for testing
 }
@@ -79,6 +80,15 @@ export async function ensureDraftBranch() {
     await call('/git/refs', { method: 'POST', body: { ref: `refs/heads/${config.draftBranch}`, sha: head.object.sha } })
   }
 }
+
+/** The file as it was when the two branches last met: how to tell if students' copy moved on its own. */
+export async function getShared(path) {
+  const { merge_base_commit: { sha } } = await call(`/compare/${config.branch}...${config.liveBranch}?per_page=1`)
+  return getFile(path, sha)
+}
+
+/** Merge the live branch back into the working one, so neither falls behind the other. */
+export const mergeBack = () => call('/merges', { method: 'POST', body: { base: config.branch, head: config.liveBranch, commit_message: `Merge ${config.liveBranch} into ${config.branch}` } })
 
 /** Prove a token can write, without leaving anything behind: an unreferenced blob. */
 export const testToken = auth => call('/git/blobs', { method: 'POST', auth, body: { content: 'ok', encoding: 'utf-8' } })

@@ -1,10 +1,11 @@
 // Opening, drafting and publishing chapters.
 //
-// A chapter being edited has three versions: the published one it started from (base), the
-// words on screen (text), and the draft last copied to GitHub (synced). Drafts live on
-// their own branch, so students never see one; publishing is a commit to the branch Pulse
-// reads. Whenever another device or another tool has moved something, the two are merged
-// paragraph by paragraph and the author is asked only where both changed the same one.
+// A chapter being edited has four versions: the one on the working branch it started from
+// (base), the words on screen (text), the draft last copied to GitHub (synced), and the one
+// students see (live). Drafts live on their own branch. Save commits the text to the working
+// branch; Publish copies that one chapter from there to the branch Pulse reads. Whenever
+// another device or another tool has moved something, the two are merged paragraph by
+// paragraph and the author is asked only where both changed the same one.
 import { diffLines, diffWordsWithSpace } from 'diff'
 import * as gh from './github.js'
 import * as store from './store.js'
@@ -16,9 +17,9 @@ const $ = id => document.getElementById(id)
 const { config } = gh
 const LAST = 'chapter-editor:last'
 
-let chapter = null // { path, baseSha, base, text, synced, draftSha, draftAt, md }
+let chapter = null // { path, baseSha, base, text, synced, draftSha, draftAt, live: { sha, text } | null, md }
 let saveTimer, syncTimer
-let published = {} // path -> the sha we just replaced, because GitHub can serve it a little longer
+const written = {} // branch:path -> what we just replaced, because GitHub can serve it a little longer
 
 // ─── Status line ─────────────────────────────────────────────────────────────
 
@@ -28,13 +29,18 @@ function showStatus(busy) {
   let s = ''
   if (busy) s = busy
   else if (problem) s = problem
-  else if (c && c.text === c.base) s = 'No unpublished changes'
-  else if (c && gh.token.get()) s = c.synced === c.text ? 'Draft saved to GitHub' : 'Draft saved here, syncing soon'
+  else if (c && c.text === c.base) s = !canPublish(c) ? `Saved to ${config.branch}` : c.live?.text === c.base ? 'Published' : `Saved to ${config.branch}, not published`
+  else if (c && gh.token.get()) s = c.synced === c.text ? 'Draft backed up to GitHub' : 'Draft saved here, backing up soon'
   else if (c) s = 'Draft saved on this device only'
   $('status').textContent = s
   $('status').classList.toggle('problem', !busy && !!problem)
-  $('publish').disabled = !c || c.text === c.base
+  $('save').disabled = !c || c.text === c.base
+  $('publish').disabled = !c || c.text !== c.base || c.live?.text === c.base || !canPublish(c)
 }
+
+// Pulse lists every .md file at the top of the live branch as a chapter, so working notes and
+// reports must not be publishable by accident.
+const canPublish = c => !!c.live || /^(\d|answer-key-)/.test(c.path)
 
 async function guard(work, busy) {
   if (busy) showStatus(busy)
@@ -62,8 +68,8 @@ const draftPath = path => `drafts/${path}.json`
 const hasDraft = c => c.text !== c.base
 
 async function keepLocal(c = chapter) {
-  const { path, baseSha, base, text, synced, draftSha, draftAt } = c
-  if (hasDraft(c) || draftSha) await store.save(path, { baseSha, base, text, synced, draftSha, draftAt })
+  const { path, baseSha, base, text, synced, draftSha, draftAt, live } = c
+  if (hasDraft(c) || draftSha) await store.save(path, { baseSha, base, text, synced, draftSha, draftAt, live })
   else await store.drop(path)
 }
 
@@ -96,18 +102,18 @@ async function resolveMerge(mine, base, theirs, what) {
 
 const cancelled = () => new gh.GitHubError(-1, 'Two versions still need combining. Reopen the chapter to choose.')
 
-async function getPublished(path) {
-  const f = await gh.getFile(path, config.branch)
-  const p = published[path]
+async function getCurrent(path, branch) {
+  const f = await gh.getFile(path, branch)
+  const p = written[`${branch}:${path}`]
   if (f && p && f.sha === p.oldSha && Date.now() - p.at < 120000) return { sha: p.sha, text: p.text }
   return f
 }
 
-/** Work out the current state of a chapter from this device, the draft branch and master. */
+/** Work out the current state of a chapter from this device and the three branches. */
 async function reconcile(path, local) {
-  const master = await getPublished(path)
-  if (!master) throw new gh.GitHubError(404, `${path} is not in the repository.`)
-  let c = local ? { ...local } : { baseSha: master.sha, base: master.text, text: master.text, synced: null, draftSha: null, draftAt: 0 }
+  const [saved, live] = await Promise.all([getCurrent(path, config.branch), getCurrent(path, config.liveBranch)])
+  if (!saved) throw new gh.GitHubError(404, `${path} is not in the repository.`)
+  let c = local ? { ...local } : { baseSha: saved.sha, base: saved.text, text: saved.text, synced: null, draftSha: null, draftAt: 0 }
 
   if (gh.token.get()) {
     const file = await gh.getFile(draftPath(path), config.draftBranch)
@@ -118,18 +124,18 @@ async function reconcile(path, local) {
       if (text === null) throw cancelled()
       c = { baseSha: remote.baseSha, base: remote.base, text, synced: remote.text, draftSha: remote.draftSha, draftAt: remote.at }
     } else if (!remote && c.draftSha) {
-      // Published or discarded on another device.
+      // Saved or discarded on another device.
       if (!unsynced) c.text = c.base
       c = { ...c, synced: null, draftSha: null, draftAt: 0 }
     }
   }
 
-  if (c.baseSha !== master.sha) {
-    const text = hasDraft(c) ? await resolveMerge(c.text, c.base, master.text, 'in the published chapter') : master.text
+  if (c.baseSha !== saved.sha) {
+    const text = hasDraft(c) ? await resolveMerge(c.text, c.base, saved.text, `on the ${config.branch} branch`) : saved.text
     if (text === null) throw cancelled()
-    c = { ...c, text, baseSha: master.sha, base: master.text }
+    c = { ...c, text, baseSha: saved.sha, base: saved.text }
   }
-  return { ...c, path }
+  return { ...c, path, live }
 }
 
 function show(c) {
@@ -175,7 +181,7 @@ const sync = () => exclusive(async () => {
       await keepLocal()
       syncTimer = setTimeout(sync, 1000)
     }
-  }, 'Saving draft to GitHub')
+  }, 'Backing up draft')
 })
 
 // ─── Opening ─────────────────────────────────────────────────────────────────
@@ -257,44 +263,79 @@ function changeList(before, after) {
   return { box, count }
 }
 
-async function publish() {
+const heading = path => title(path).replace(/^(\d+)\. .*/, 'Chapter $1')
+
+/** Commit to a branch, remembering the version replaced. */
+async function commit(path, branch, { text, sha, message }) {
+  const now = await gh.putFile(path, branch, { text, sha, message }).catch(e => {
+    if (gh.isConflict(e)) throw new gh.GitHubError(409, 'The chapter changed on GitHub just now. Try again to pick up the change.')
+    throw e
+  })
+  written[`${branch}:${path}`] = { oldSha: sha, sha: now, text, at: Date.now() }
+  return now
+}
+
+/** Draft to working branch. One press, no questions: nothing here reaches students. */
+async function save() {
   await capture()
+  if (!chapter || !hasDraft(chapter)) return
   if (!gh.token.get() && !(await connect())) return
   await exclusive(async () => {
     const fresh = await guard(() => reconcile(chapter.path, chapter), 'Checking for changes')
     if (!fresh) return
     show(fresh)
     await keepLocal()
-    if (!hasDraft(chapter)) return showStatus()
+    const c = chapter
+    if (!hasDraft(c)) return showStatus()
+    await guard(async () => {
+      const { text } = c
+      c.baseSha = await commit(c.path, config.branch, { text, sha: c.baseSha, message: `${title(c.path).replace(/^(\d+)\. /, 'Chapter $1: ')}: edits` })
+      c.base = text
+      await keepLocal(c)
+      if (c.draftSha) {
+        // A leftover draft file is harmless (it equals what was saved), so do not fail on it.
+        await gh.deleteFile(draftPath(c.path), config.draftBranch, { sha: c.draftSha, message: `Saved: ${c.path}` }).catch(() => {})
+        Object.assign(c, { draftSha: null, synced: null, draftAt: 0 })
+        await keepLocal(c)
+      }
+    }, `Saving to ${config.branch}`)
+  })
+}
+
+/** Working branch to students, for this chapter alone. */
+async function publish() {
+  await capture()
+  if (!gh.token.get() && !(await connect())) return
+  await exclusive(async () => {
+    const checked = await guard(async () => {
+      const fresh = await reconcile(chapter.path, chapter)
+      const shared = fresh.live && (await gh.getShared(fresh.path))
+      return { fresh, moved: !!fresh.live && fresh.live.text !== shared?.text && fresh.live.text !== fresh.base }
+    }, 'Checking for changes')
+    if (!checked) return
+    show(checked.fresh)
+    await keepLocal()
     showStatus()
     const c = chapter
-    const { box, count } = changeList(c.base, c.text)
+    if (hasDraft(c) || c.live?.text === c.base) return // something new arrived; the buttons now say so
+    const { box, count } = changeList(c.live?.text ?? '', c.base)
     const r = await form({
-      title: `Publish ${title(c.path).replace(/^(\d+)\. .*/, 'Chapter $1')}`,
-      text: `${count === 1 ? 'One change' : `${count} changes`} will go live to students. Pulse can take up to an hour to show it.`,
+      title: `Publish ${heading(c.path)} to students`,
+      text: c.live
+        ? `${count === 1 ? 'One change' : `${count} changes`} will go live. Pulse can take up to an hour to show it.${checked.moved ? ` Careful: ${config.liveBranch} was also edited on its own, and publishing replaces that. Anything marked red that you did not remove yourself will be lost.` : ''}`
+        : 'Students do not have this one yet. Publishing adds it to Pulse, which can take up to an hour.',
       fields: [box, { name: 'message', label: 'Note for the history', value: `${title(c.path).replace(/^(\d+)\. /, 'Chapter $1: ')}: edits` }],
       actions: [{ id: 'ok', label: 'Publish', primary: true }],
       wide: true,
     })
     if (!r) return
     await guard(async () => {
-      const oldSha = c.baseSha
-      let sha
-      try {
-        sha = await gh.putFile(c.path, config.branch, { text: c.text, sha: oldSha, message: r.values.message.trim() || `Edit ${c.path}` })
-      } catch (e) {
-        if (gh.isConflict(e)) throw new gh.GitHubError(409, 'The chapter changed on GitHub just now. Press Publish again to combine the two.')
-        throw e
-      }
-      published[c.path] = { oldSha, sha, text: c.text, at: Date.now() }
-      Object.assign(c, { baseSha: sha, base: c.text })
-      await keepLocal(c)
-      if (c.draftSha) {
-        // A leftover draft file is harmless (it equals what was published), so do not fail on it.
-        await gh.deleteFile(draftPath(c.path), config.draftBranch, { sha: c.draftSha, message: `Published: ${c.path}` }).catch(() => {})
-        Object.assign(c, { draftSha: null, synced: null, draftAt: 0 })
-        await keepLocal(c)
-      }
+      const text = c.base
+      const sha = await commit(c.path, config.liveBranch, { text, sha: c.live?.sha, message: r.values.message.trim() || `Publish ${c.path}` })
+      c.live = { sha, text }
+      // Both branches now hold the same chapter, so this merges cleanly. If something else in
+      // the repository conflicts, the publish still stands and git can sort it out later.
+      await gh.mergeBack().catch(() => {})
     }, 'Publishing')
   })
 }
@@ -304,7 +345,7 @@ async function discard() {
   if (!hasDraft(chapter)) return
   const r = await form({
     title: 'Discard this draft?',
-    text: `${title(chapter.path)} goes back to the published version on all your devices.`,
+    text: `${title(chapter.path)} goes back to the version on ${config.branch}, on all your devices.`,
     actions: [{ id: 'ok', label: 'Discard draft', danger: true }],
   })
   if (!r) return
@@ -390,6 +431,7 @@ $('outline').addEventListener('change', e => {
   if (dom) scrollTo({ top: dom.getBoundingClientRect().top + scrollY - $('bar').offsetHeight - 16 })
   e.target.value = ''
 })
+$('save').addEventListener('click', save)
 $('publish').addEventListener('click', publish)
 $('more').addEventListener('change', async e => {
   const action = e.target.value
@@ -419,9 +461,9 @@ document.addEventListener('visibilitychange', () => {
 })
 addEventListener('scroll', () => { if (chapter) localStorage.setItem(`chapter-editor:scroll:${chapter.path}`, Math.round(scrollY)) }, { passive: true })
 addEventListener('online', sync)
-addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); sync() } })
+addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); if (!document.querySelector('dialog')) save() } })
 
 const names = await fillChapters()
 const last = localStorage.getItem(LAST)
-const first = names.includes(last) ? last : names.find(n => /^\d/.test(n))
+const first = names.includes(last) ? last : names.find(n => /^0*[1-9]/.test(n))
 if (first) await openChapter(first)

@@ -1,7 +1,8 @@
 # Chapter editor
 
 A writing page for the chapters in this repository: what you see is the chapter, and
-Publish commits it to `master`, which is what Pulse shows students.
+there are two steps out: Save commits it to `working`, and Publish copies it to `master`,
+which is what Pulse shows students.
 
 Address, once GitHub Pages is on: https://gabevillegas628.github.io/BiochemistryLifeSci/editor/
 
@@ -9,7 +10,7 @@ Address, once GitHub Pages is on: https://gabevillegas628.github.io/Biochemistry
 
 ## Turning it on
 
-1. Repository Settings > Pages > Deploy from a branch > `master`, `/ (root)` > Save.
+1. Repository Settings > Pages > Deploy from a branch > `working`, `/ (root)` > Save.
 2. In the editor, More > Connect GitHub, once per device. It walks through making an access
    token limited to this repository (Contents: read and write).
 
@@ -18,7 +19,11 @@ Address, once GitHub Pages is on: https://gabevillegas628.github.io/Biochemistry
 - **Every pause in typing** saves a draft on the device.
 - **Every 15 seconds or so, and when you leave the page,** the draft is copied to the
   `editor-drafts` branch, so another device can pick it up. Pulse never reads that branch.
-- **Publish** shows the changes word by word, then makes one commit to `master`.
+- **Save** (Ctrl+S) makes one commit to `working`. Students see nothing.
+- **Publish** shows the changes word by word against what students have now, then commits that
+  one chapter to `master` and merges `master` back into `working`. Other files on `working`,
+  such as reports and problem sets, stay there: Pulse lists every top-level `.md` on `master`
+  as a chapter, so the editor only publishes chapters, answer keys and files already there.
 - If the same chapter changed elsewhere (another device, VS Code), the two are combined by
   paragraph. You are asked only when both changed the same paragraph.
 

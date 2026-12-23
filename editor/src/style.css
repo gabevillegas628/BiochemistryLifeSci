@@ -85,10 +85,10 @@ del { background: #fee2e2; color: #991b1b; }
 
 @media (max-width: 640px) {
   .row { padding-inline: 10px; }
-  .row:first-child { flex-wrap: wrap; }
+  .row:first-child { flex-wrap: wrap; row-gap: 8px; }
   #chapters { flex: 3 1 0; }
-  #outline { flex: 2 1 0; min-width: 0; }
-  #status { order: 5; flex-basis: 100%; text-align: left; font-size: 13px; }
+  #outline { flex: 1 1 35%; min-width: 0; order: 6; }
+  #status { order: 5; flex: 1 1 50%; text-align: left; font-size: 13px; }
   #more { flex: 0 0 72px !important; }
   button, select { height: 40px; }
   .ProseMirror table { display: block; overflow-x: auto; }
