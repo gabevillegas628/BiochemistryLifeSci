@@ -36,9 +36,9 @@ We'll return to this repeatedly throughout the course. For now, hold onto the fr
 
 ### Entropy: Universal, Not Local
 
-Entropy is often defined as "disorder," which is intuitive but imprecise. More rigorously, entropy is a measure of the number of microstates available to a system: the number of ways energy and matter can be distributed. The more ways, the higher the entropy. A gas expanding into a vacuum increases entropy because there are vastly more positions available to the molecules. A protein unfolding increases entropy because there are vastly more conformations available to the chain than there are for the folded structure.
+Entropy is often defined as "disorder," which is intuitive but imprecise. More rigorously, entropy is a measure of the number of microstates available to a system: the number of ways energy and matter can be distributed. The more ways, the higher the entropy. A gas expanding into a vacuum increases entropy because there are vastly more positions available to the molecules. A protein unfolding increases entropy because there are vastly more conformations available to the chain than there are for the folded structure (that's actually an interesting idea to keep in mind for ch. 2).
 
-The second law says that in any spontaneous process, the total entropy of the universe increases. That's the key word: **universe**. Not system. The universe.
+The second law says that in any spontaneous process, the total entropy of the **universe** increases.
 
 A subsystem can absolutely decrease its own entropy, as long as it dumps even more entropy onto its surroundings. A refrigerator decreases entropy inside its compartment by increasing entropy outside (the heat pump). A cell decreases entropy inside itself by increasing entropy in the environment (heat, $\text{CO}_2$, water). Neither violates the second law because neither operates as an isolated system.
 
