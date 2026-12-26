@@ -188,7 +188,7 @@ The equilibrium constant for this is (it has been measured):
 
 $$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ at 25°C}$$
 
-That means that in pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7}$ M. That's a useful baseline, but the notation is awkward: negative exponents everywhere. pH cleans this up:
+That means that in pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7}$ M. That's a useful baseline, but the notation is awkward: negative exponents everywhere so we use pH to clean it up:
 
 $$\text{pH} = -\log[\text{H}^+]$$
 
