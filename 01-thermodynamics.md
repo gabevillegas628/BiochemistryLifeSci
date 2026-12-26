@@ -88,7 +88,7 @@ The sign of $\Delta G$ tells you everything about spontaneity:
 
 *Note: the equivalence between the sign of $\Delta G$ and the sign of $\Delta S_{univ}$ holds without qualification because $\Delta G = -T\Delta S_{univ}$, and $T$ in Kelvin is always positive. Multiplying or dividing by a positive number never reverses an inequality, so $\Delta G < 0$ is exactly equivalent to $\Delta S_{univ} > 0$, always, at any temperature.*
 
-A reaction is spontaneous when the combined effect on the universe's entropy is positive. An exothermic reaction helps by increasing $\Delta S_{surr}$. A reaction that increases disorder helps by increasing $\Delta S_{sys}$. Either can compensate for an unfavorable contribution from the other. High temperature amplifies the $T\Delta S_{sys}$ term, which is why some endothermic reactions become spontaneous at high temperatures: the system's entropy gain eventually outweighs the heat drain on the surroundings.
+An interesting side effect of this is that notice it's perfectly valid for the $\Delta S_{sys}$ can be negative while $\Delta G$ remains negative as well. That's where we started, a local environment can become more ordered as long as it makes the universe more disordered than the order the system gained! That's a how a cell can both be highly ordered and not break the rules.
 
 **Critical distinction: spontaneity is not speed.** A negative $\Delta G$ means a reaction is spontaneous: it *must* proceed in the forward direction. This is not optional. If $\Delta G < 0$, the system is not at equilibrium and is thermodynamically compelled toward products, in the same way that water is compelled downhill by gravity. The question is not *whether*; it is only *how fast*.
 
