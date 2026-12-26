@@ -130,7 +130,7 @@ The classic example is the phosphorylation of glucose to glucose-6-phosphate, th
 
 $$\text{Glucose} + \text{P}_\text{i} \rightarrow \text{Glucose-6-phosphate} + \text{H}_2\text{O} \qquad \Delta G^{\circ'} = +13.8 \text{ kJ/mol}$$
 
-This doesn't go. Thermodynamically prohibited on its own. But cells don't run it alone. They couple it to ATP hydrolysis:
+This doesn't go. Thermodynamically prohibited on its own. But cells don't do this reaction alone they couple it to ATP hydrolysis:
 
 $$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_\text{i} \qquad \Delta G^{\circ'} = -30.5 \text{ kJ/mol}$$
 
