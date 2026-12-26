@@ -54,17 +54,15 @@ Whether a chemical reaction proceeds spontaneously depends on two factors pullin
 
 $$\Delta S_{univ} = \Delta S_{sys} + \Delta S_{surr} \geq 0$$
 
-The catch is $\Delta S_{surr}$ is not something we measure directly inside a cell because simply we can't. But we can get at it through enthalpy.
+The catch is $\Delta S_{surr}$ is not something we really measure directly. But we can get at it through enthalpy.
 
-**Enthalpy ($\Delta H_{sys}$)** measures heat flow at constant pressure. A negative $\Delta H_{sys}$ (exothermic) means the reaction releases heat to the surroundings; bonds form, energy is released. A positive $\Delta H_{sys}$ (endothermic) means the reaction absorbs heat from the surroundings.
+**Enthalpy ($\Delta H_{sys}$)** measures heat flow at constant pressure. A negative $\Delta H_{sys}$ (exothermic) means the reaction releases heat to the surroundings. A positive $\Delta H_{sys}$ (endothermic) means the reaction absorbs heat from the surroundings.
 
-That heat exchange is exactly what changes the entropy of the surroundings. When the system releases heat $q$ into the surroundings at temperature $T$, the surroundings absorb that heat and their entropy increases:
+That heat exchange is exactly what changes the entropy of the surroundings. When the system releases heat $q$ into the surroundings at temperature $T$, the surroundings absorb that heat and their entropy increases so entropy of the surroundings is just the opposite of the heat dumped into it from the system. It's inversely related to $T$ since sumoing heat into a cold surroundings has more of an effect than dumping heat into an already hot surrounding:
 
 $$\Delta S_{surr} = \frac{q_{surr}}{T} = \frac{-\Delta H_{sys}}{T}$$
 
-The negative sign is because heat leaving the system ($-\Delta H_{sys}$) is heat entering the surroundings ($+q_{surr}$). An exothermic reaction ($\Delta H_{sys} < 0$) increases $\Delta S_{surr}$; an endothermic reaction decreases it. The surroundings function like a heat reservoir: add energy to them and their microstates increase; remove energy and they decrease.
-
-**Entropy ($\Delta S_{sys}$)** measures the change in dispersal within the reaction itself. A positive $\Delta S_{sys}$ means the products are more disordered than the reactants, meaning more microstates are available. This is generally favored. A negative $\Delta S_{sys}$ means the reaction increases order, which costs something thermodynamically.
+**Entropy ($\Delta S_{sys}$)** describes the change in entropy (possible microstates remember) of the system itself as we've defined it. A positive $\Delta S_{sys}$ means the products are more disordered than the reactants, meaning more microstates are available after as compared to before the process took place. This is generally favored. A negative $\Delta S_{sys}$ means the reaction increases order, which usually costs something thermodynamically.
 
 **Putting it together.** Substituting $\Delta S_{surr} = -\Delta H_{sys}/T$ into the second law:
 
@@ -78,7 +76,7 @@ The left side of this expression is defined as **Gibbs Free Energy** $\Delta G$:
 
 $$\Delta G = \Delta H_{sys} - T\Delta S_{sys}$$
 
-So $\Delta G \leq 0$ for a spontaneous process, which is exactly what the second law requires. This is the key insight: **$\Delta G$ is not a new law of nature. It is the second law, rewritten using only system properties.** Instead of tracking entropy changes in the surroundings directly, $\Delta G$ folds the surroundings' response (via $\Delta H_{sys}$) into a single quantity. When $\Delta G < 0$, the total entropy of the universe is increasing. When $\Delta G > 0$, it would decrease, so the reaction doesn't go spontaneously. Effectively $\Delta G$ is a convinient way we "made up" to answer the question: Does this process increase the entropy of the universe given the starting conditions?
+So $\Delta G \leq 0$ for a spontaneous process. I'm sure we all remember from genchem "if $\Delta G\le 0$ the process is spontaneous" and we can see why that is above. Whe $\Delta G\le 0$ that by definition means $\Delta S_{univ}$ increases which means that the process **must** happen.  Effectively $\Delta G$ is a convinient way we "made up" to answer the question: Does this process increase the entropy of the universe given the starting conditions? Without having to actually measure the whole universe, which is if course a very silly thing to try and do.
 
 The sign of $\Delta G$ tells you everything about spontaneity:
 
