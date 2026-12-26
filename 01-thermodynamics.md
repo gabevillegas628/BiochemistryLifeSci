@@ -16,7 +16,7 @@ Think about these before you read. Come back to them at the end and see if your 
 
 ## The Big Picture
 
-Here's a paradox that most biochemistry textbooks resolve too quickly.
+Here's a paradox that most biochemistry textbooks resolve too quickly I feel.
 
 The second law of thermodynamics says that entropy, the universe's tendency toward dispersal and disorder, spontaneously increases. Fine. But a cell is one of the most organized structures in the known universe: proteins folded into precise three-dimensional shapes, ion gradients maintained across membranes, thousands of chemical reactions running simultaneously in coordinated fashion. How does life exist without violating the second law?
 
