@@ -90,7 +90,7 @@ The sign of $\Delta G$ tells you everything about spontaneity:
 
 An interesting side effect of this is that notice it's perfectly valid for the $\Delta S_{sys}$ can be negative while $\Delta G$ remains negative as well. That's where we started, a local environment can become more ordered as long as it makes the universe more disordered than the order the system gained! That's a how a cell can both be highly ordered and not break the rules.
 
-**Critical distinction: spontaneity is not speed.** A negative $\Delta G$ means a reaction is spontaneous: it *must* proceed in the forward direction. This is not optional. If $\Delta G < 0$, the system is not at equilibrium and is thermodynamically compelled toward products, in the same way that water is compelled downhill by gravity. The question is not *whether*; it is only *how fast*.
+**Critical distinction: spontaneity is not speed.** A negative $\Delta G$ means a reaction is spontaneous: it ***must*** proceed in the forward direction. It's is not optional. If $\Delta G < 0$, the system is not at equilibrium and is thermodynamically compelled toward products, in the same way that water is compelled downhill by gravity. The question is not *whether*; it is only *how fast*.
 
 That distinction creates a cognitive trap. We judge whether a reaction "happens" by whether we can *observe* it happening. If the rate is imperceptibly slow, we see nothing and conclude the reaction doesn't occur. Thermodynamics disagrees. Diamond is thermodynamically unstable relative to graphite ($\Delta G < 0$ for the conversion at room temperature and pressure). My wife's wedding ring is unbeknownst to her converting to graphite right now (though I'll be long gone and forgetten before I get in trouble for it). The activation energy barrier is so large that this conversion takes longer than the current age of the universe, and no human will ever observe it, thankfully for me, but it is occurring, because the thermodynamics **requires** it.
 
@@ -100,15 +100,13 @@ The right way to frame the two questions: thermodynamics asks "in which directio
 
 When you look up the free energy of a reaction in a table, you find $\Delta G^{\circ'}$, the **standard free energy change**, under biochemical standard conditions: 25°C, 1 atm, pH 7.0, all solutes at 1 M concentration, water at 55.5 M (treated as 1 by convention).
 
-The problem: none of these conditions exist inside a cell. Metabolite concentrations are in the micromolar to millimolar range, not 1 M. Temperature is 37°C. Reactant and product ratios are nowhere near 1:1.
+The problem: none of these conditions exist inside a cell. Metabolite concentrations are in the micromolar to millimolar range, not 1 M. Temperature is 37°C. Reactant and product ratios are nowhere near 1:1. So $\Delta G^{\circ'}$ is next to useless here, instead we need to calculate the actual $\Delta G$ as an offset from the standard taking into account concentrations and temperature.
 
 The actual free energy change in a cell is:
 
 $$\Delta G = \Delta G^{\circ'} + RT\ln\frac{[\text{products}]}{[\text{reactants}]}$$
 
-where $R$ is the gas constant (0.0083145 kJ/mol·K) and $T$ is temperature in Kelvin. The second term is a correction factor that shifts $\Delta G$ based on actual concentrations, telling you whether a reaction must proceed under the conditions that actually exist, not the conditions in a table.
-
-It is worth pausing on why "standard conditions" are what they are. The answer is exceedingly human: 25°C was the temperature in the lab when the measurements were first made, and 1 atm is the pressure we happen to live under. Standards exist because scientists needed to compare results across different labs, not because those conditions are biologically meaningful. The cell does not care about your textbook's reference state.
+where $R$ is the gas constant (0.0083145 kJ/mol·K) and $T$ is temperature in Kelvin. The second term is that correction factor that shifts $\Delta G$ based on actual concentrations, telling you whether a reaction must proceed under the conditions that actually exist, not the conditions in a table.
 
 So the $\Delta G^{\circ'}$ value we look up is true only under those benchmark conditions: 25°C, 1 M concentrations, 1 atm. What we actually need to know is whether a reaction will proceed at 37°C, under the millimolar substrate concentrations inside a real cell. The second term in the equation provides exactly that correction.
 
