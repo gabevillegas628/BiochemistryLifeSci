@@ -54,7 +54,7 @@ Whether a chemical reaction proceeds spontaneously depends on two factors pullin
 
 $$\Delta S_{univ} = \Delta S_{sys} + \Delta S_{surr} \geq 0$$
 
-The catch: $\Delta S_{surr}$ is not something we measure directly inside a cell. But we can get at it through enthalpy.
+The catch is $\Delta S_{surr}$ is not something we measure directly inside a cell because simply we can't. But we can get at it through enthalpy.
 
 **Enthalpy ($\Delta H_{sys}$)** measures heat flow at constant pressure. A negative $\Delta H_{sys}$ (exothermic) means the reaction releases heat to the surroundings; bonds form, energy is released. A positive $\Delta H_{sys}$ (endothermic) means the reaction absorbs heat from the surroundings.
 
