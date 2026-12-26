@@ -36,21 +36,21 @@ We'll return to this repeatedly throughout the course. For now, hold onto the fr
 
 ### Entropy: Universal, Not Local
 
-Entropy is often defined as "disorder," which is intuitive but imprecise. More rigorously, entropy is a measure of the number of microstates available to a system: the number of ways energy and matter can be distributed. The more ways, the higher the entropy. A gas expanding into a vacuum increases entropy because there are vastly more positions available to the molecules. A protein unfolding increases entropy because there are vastly more conformations available to the chain than there are for the folded structure (that's actually an interesting idea to keep in mind for ch. 2).
+Entropy is often defined as "disorder," which is intuitive but imprecise. More specifically, entropy is a measure of the number of microstates available to a system: the number of ways energy and matter can be distributed. The more ways, the higher the entropy. A gas expanding into a vacuum increases entropy because there are vastly more positions available to the molecules. A protein unfolding increases entropy because there are vastly more conformations available to the chain than there are for the folded structure (that's actually an interesting idea to keep in mind for ch. 2).
 
 The second law says that in any spontaneous process, the total entropy of the **universe** increases.
 
-A subsystem can absolutely decrease its own entropy, as long as it dumps even more entropy onto its surroundings. A refrigerator decreases entropy inside its compartment by increasing entropy outside (the heat pump). A cell decreases entropy inside itself by increasing entropy in the environment (heat, $\text{CO}_2$, water). Neither violates the second law because neither operates as an isolated system.
+A subsystem can absolutely decrease its own entropy though, as long as it dumps even more entropy onto its surroundings. A refrigerator decreases entropy inside its compartment by increasing entropy outside (the heat pump). A cell decreases entropy inside itself by increasing entropy in the environment (heat, $\text{CO}_2$, water). Neither violates the second law because neither operates as an isolated system.
 
-Living organisms are open systems: they exchange both energy and matter with their environment. Open systems can locally decrease entropy indefinitely, as long as they're continuously supplied with an energy source to pay for it. The sun is the original energy source for almost everything alive. We eat the sun's output, directly (through photosynthesis, the conversion of sunlight into chemical energy by plants and microorganisms) or indirectly (eating things that photosynthesize). The moment the energy supply stops: organism dies, order collapses, entropy wins.
+Living organisms are open systems: they exchange both energy and matter with their environment. Open systems can locally decrease entropy indefinitely, as long as they're continuously supplied with an energy source to pay for it. The sun is the original energy source for almost everything alive. We eat the sun's output, directly (through photosynthesis, the conversion of sunlight into chemical energy by plants and microorganisms) or indirectly (eating things that photosynthesize). If the energy inout stops the reactions of life stop since there's nothing oaying for the increase in universal entropy any more.
 
-This is why you have to eat every day, not just once. The loan has to be continuously repaid.
+This is why you have to eat every day, not just once, the energy debt has to be continuously repaid.
 
 ### Enthalpy, Entropy, and Gibbs Free Energy
 
-Whether a chemical reaction proceeds spontaneously depends on two factors pulling in different directions: the energy change in bonds ($\Delta H$, enthalpy) and the change in disorder ($\Delta S$, entropy). Neither one alone determines the outcome. To see why, we need to be precise about what "the system" and "the surroundings" each contribute to the second law.
+Whether a chemical reaction proceeds spontaneously depends on two factors pulling in different directions: the energy change in bonds ($\Delta H$, enthalpy) and the change in disorder ($\Delta S$, entropy). Neither one alone determines the outcome, to see why let's divide the universe in two parts.
 
-**The universe = system + surroundings.** When a reaction runs in a cell, the *system* is the reaction itself (the molecules, the bonds breaking and forming). Everything else (the rest of the cell, the body, the room) is the *surroundings*. The second law says total entropy of the universe must increase for a spontaneous process:
+**The universe = system + surroundings.** When a reaction runs in a cell, the *system* is the reaction itself (the molecules, the bonds breaking and forming). Everything else (the rest of the cell, the body, the room) is the *surroundings*. The second law says that if a process ends up increasing the entropy of the universe , then that process ***must*** happen.
 
 $$\Delta S_{univ} = \Delta S_{sys} + \Delta S_{surr} \geq 0$$
 
