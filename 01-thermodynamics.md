@@ -118,13 +118,13 @@ That's the value in a table. Inside a cell, the actual $\Delta G$ of ATP hydroly
 
 To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force and since the "end" of the process looks the same as the "start" of it the change in energy is 0. If the concentration of ATP, ADP and Pi ever reached equilibrium, they would no longer be able to power reactions for reasons we'll see later in this chapter.
 
-The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its logarithm is negative, and the correction term drives $\Delta G$ further below zero. The further from equilibrium, the more negative $\Delta G$ is, and the harder ATP hydrolysis pulls on whatever reaction it's coupled to.
+The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to be a non-spontaneous process at STP be spontaneous under non-STP conditions.
 
 This is why the cell's energy economy depends so critically on maintaining metabolic flux. It isn't just that ATP hydrolysis has a favorable $\Delta G^{\circ'}$. The cell actively maintains conditions that make the actual $\Delta G$ even more favorable. The moment you stop replenishing ATP (stop eating, stop breathing), those ratios collapse toward equilibrium, and the thermodynamic driving force for cellular work vanishes.
 
 ### Coupled Reactions
 
-Many biosynthetic reactions have a positive $\Delta G$; they're thermodynamically unfavorable on their own. Cells get around this by **coupling** unfavorable reactions to favorable ones so that the net $\Delta G$ is negative.
+Back to it, why is it good that ATP has a negative $\Delta G$? Unfortunately many biosynthetic reactions have a positive $\Delta G$ so you can wait literally forever, those processes won't happen. Cells get around this by **coupling** unfavorable reactions to favorable ones so that the net $\Delta G$ is negative.
 
 The classic example is the phosphorylation of glucose to glucose-6-phosphate, the first step of glycolysis (the ten-step pathway that breaks glucose down to pyruvate, covered in full in a later chapter):
 
