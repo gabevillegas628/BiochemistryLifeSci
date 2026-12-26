@@ -116,7 +116,7 @@ $$\text{ATP}^{4-} + \text{H}_2\text{O} \rightarrow \text{ADP}^{3-} + \text{P}_\t
 
 That's the value in a table. Inside a cell, the actual $\Delta G$ of ATP hydrolysis is approximately $-50$ to $-60$ kJ/mol, nearly twice as large in magnitude. The difference comes entirely from the concentration term.
 
-To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force. Forward and reverse rates are equal, no net work is done, and ATP hydrolysis becomes as useful for driving cellular reactions as a ball sitting at the bottom of a valley is for generating power. The cell would be dead. Not metaphorically; thermodynamically.
+To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force and since the "end" of the process looks the same as the "start" of it the change in energy is 0. If the concentration of ATP, ADP and Pi ever reached equilibrium, they would no longer be able to power reactions for reasons we'll see later in this chapter.
 
 The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its logarithm is negative, and the correction term drives $\Delta G$ further below zero. The further from equilibrium, the more negative $\Delta G$ is, and the harder ATP hydrolysis pulls on whatever reaction it's coupled to.
 
