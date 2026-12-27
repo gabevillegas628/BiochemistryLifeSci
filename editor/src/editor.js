@@ -9,28 +9,34 @@ import { liftListItem, sinkListItem, splitListItem, wrapInList } from 'prosemirr
 import { gapCursor } from 'prosemirror-gapcursor'
 import { dropCursor } from 'prosemirror-dropcursor'
 import { Fragment, Slice } from 'prosemirror-model'
-import katex from 'katex'
+import { browserAdaptor } from 'mathjax-full/js/adaptors/browserAdaptor.js'
 import DOMPurify from 'dompurify'
 import { schema, parseFragment } from './markdown.js'
 import { buildFigure, buildImage, nextLabel, parseFigure, parseImage } from './figure.js'
 import { keep, prepare, showImage } from './images.js'
 import { form } from './dialog.js'
+import { drawMath, explain, startMath } from './math.js'
 
 const { nodes: N, marks: M } = schema
 
 let chapterPath = () => '' // set by createEditor
 
-export function renderMath(el, tex, displayMode) {
-  try {
-    katex.render(tex, el, { displayMode, output: 'html', strict: false })
-    el.classList.remove('math-error')
-    return true
-  } catch (e) {
-    el.textContent = tex || 'empty equation'
-    el.title = e.message
-    el.classList.add('math-error')
-    return false
-  }
+document.head.append(startMath(browserAdaptor()))
+
+function renderMath(el, tex, display) {
+  const { node, error } = drawMath(tex, display)
+  el.classList.toggle('math-error', !!error || !tex.trim())
+  el.title = error ? explain(error) : ''
+  if (error || !tex.trim()) el.textContent = tex.trim() || 'empty equation'
+  else el.replaceChildren(node)
+  return error
+}
+
+/** Equations in a chapter that students would see as an error. */
+export function brokenMath(doc) {
+  const out = []
+  doc.descendants(n => { if (n.type === N.math_inline || n.type === N.math_block) { const { error } = drawMath(n.attrs.tex, n.type === N.math_block); if (error) out.push(explain(error)) } })
+  return out
 }
 
 // ─── Dialogs that edit one node ──────────────────────────────────────────────
@@ -39,11 +45,16 @@ async function editMath(view, pos, node) {
   const isNew = !node
   const preview = document.createElement('div')
   preview.className = 'math-preview'
+  const warning = document.createElement('p')
+  warning.className = 'error'
+  warning.setAttribute('role', 'status')
+  const block = node?.type === N.math_block
+  const draw = tex => { const error = renderMath(preview, tex, block); warning.textContent = error ? explain(error) : '' }
   const result = await form({
     title: isNew ? 'Insert equation' : 'Edit equation',
     fields: [
-      { name: 'tex', label: 'LaTeX', type: 'textarea', value: node?.attrs.tex ?? '', mono: true, onInput: v => renderMath(preview, v, true) },
-      preview,
+      { name: 'tex', label: 'LaTeX', type: 'textarea', value: node?.attrs.tex ?? '', mono: true, onInput: draw },
+      preview, warning,
       ...(isNew ? [{ name: 'display', label: 'Center it on its own line', type: 'checkbox' }] : []),
     ],
     actions: [{ id: 'ok', label: isNew ? 'Insert' : 'Save', primary: true }, ...(isNew ? [] : [{ id: 'delete', label: 'Delete', danger: true }])],
@@ -238,7 +249,7 @@ const mathView = (tag, isDisplay) => (node, view, getPos) => {
   const dom = document.createElement(tag)
   const display = isDisplay(node)
   dom.className = display ? 'math math-display' : 'math'
-  const draw = n => renderMath(dom, n.attrs.tex, display)
+  const draw = n => renderMath(dom, n.attrs.tex, node.type === N.math_block)
   draw(node)
   dom.addEventListener('click', () => editMath(view, getPos(), view.state.doc.nodeAt(getPos())))
   return {

@@ -13,7 +13,7 @@ import { form } from './dialog.js'
 import { imagePaths } from './figure.js'
 import { forgetSaved, loadLocal, localImage } from './images.js'
 import { parseChapter, merge3 } from './markdown.js'
-import { blockLevel, commands, createEditor, editCurrentBlock, setBlock } from './editor.js'
+import { blockLevel, brokenMath, commands, createEditor, editCurrentBlock, setBlock } from './editor.js'
 
 const $ = id => document.getElementById(id)
 const { config } = gh
@@ -351,12 +351,16 @@ async function publish() {
     const c = chapter
     if (hasDraft(c) || c.live?.text === c.base) return // something new arrived; the buttons now say so
     const { box, count } = changeList(c.live?.text ?? '', c.base)
+    const broken = brokenMath(editor.view.state.doc)
+    const warning = document.createElement('p')
+    warning.className = 'error'
+    if (broken.length) warning.textContent = `${broken.length === 1 ? 'One equation' : `${broken.length} equations`} will show students an error, marked red in the chapter. ${broken[0]}`
     const r = await form({
       title: `Publish ${heading(c.path)} to students`,
       text: c.live
         ? `${count === 1 ? 'One change' : `${count} changes`} will go live. Pulse can take up to an hour to show it.${checked.images.length ? ` ${checked.images.length === 1 ? 'One new image goes' : `${checked.images.length} new images go`} with it.` : ''}${checked.moved ? ` Careful: ${config.liveBranch} was also edited on its own, and publishing replaces that. Anything marked red that you did not remove yourself will be lost.` : ''}`
         : 'Students do not have this one yet. Publishing adds it to Pulse, which can take up to an hour.',
-      fields: [box, { name: 'message', label: 'Note for the history', value: `${title(c.path).replace(/^(\d+)\. /, 'Chapter $1: ')}: edits` }],
+      fields: [warning, box, { name: 'message', label: 'Note for the history', value: `${title(c.path).replace(/^(\d+)\. /, 'Chapter $1: ')}: edits` }],
       actions: [{ id: 'ok', label: 'Publish', primary: true }],
       wide: true,
     })

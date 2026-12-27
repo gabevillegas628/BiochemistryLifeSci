@@ -54,6 +54,10 @@ npm test        # checks figures, opens and saves every chapter, and makes one e
 npm run build   # rewrites index.html, which must be committed
 ```
 
+`src/math.js` draws equations with the same MathJax version and packages as Pulse, so an
+equation Pulse would reject shows red here, and Publish warns about it. If Pulse's MathJax
+options change, change them here too.
+
 `src/markdown.js` holds the byte-for-byte rule. It parses with the same remark plugins as
 Pulse's `textbook.routes.ts`; keep the two in step. The `.nojekyll` file at the repository root
 stops GitHub Pages from running the chapters' LaTeX through its template engine.
