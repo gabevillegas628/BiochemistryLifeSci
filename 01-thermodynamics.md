@@ -279,7 +279,12 @@ The bicarbonate system dominates in blood plasma. Inside cells, the story is dif
 
 $$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_4^{-}} \xrightleftharpoons{\mathrm{p}K_{a2}\,=\,7.20} \mathrm{HPO_4^{2-}} \xrightleftharpoons{\mathrm{p}K_{a3}\,=\,12.35} \mathrm{PO_4^{3-}}$$
 
-($\text{H}_2\text{PO}_4^- / \text{HPO}_4^{2-}$, $pK_a = 7.2$), is the relevant proton here though since at biological pH, the other protons are either basically completely gone or completely attached. The pKa of the second proton, 7.2, is right at biological neutral (pH=7.4) so is a useful buffer on its own without any of the fancy footwork we had to account for with the bicarbonate buffer system.
+<figure class="fig-right">
+<img src="Assets/Ch01/desmos-graph-6-50168a.png" alt="">
+<figcaption><strong>Figure 1.2.</strong> Starting with a 1M HPO<sub>4</sub> solution, x=0 is 0 moles of HCL added. As you start to increase Mol of HCl added the pH goes down as you would expect, but very slowly around the pH value of 7.2+/-1 corresponding to the pKa of the relevant proton.</figcaption>
+</figure>
+
+($\text{H}_2\text{PO}_4^- / \text{HPO}_4^{2-}$, $pK_a = 7.2$), is the relevant proton here though since at biological pH, the other protons are either basically completely gone or completely attached. The pKa of the second proton, 7.2, is right at biological neutral (pH=7.4) so is a useful buffer on its own without any of the fancy footwork we had to account for with the bicarbonate buffer system. To see how it works we can even model it using the Henderson-Hasselbalch. Let's assume we have a 1M solution of $\text{HPO}_{4}^{2-}$ and we add HCl to it while we monitor the pH. That equation would look like $\text{pH}=\text{pK}_a+\log{\frac{1\text{M}-[\text{HCl}]}{[\text{HCl}]}}$ which I've modeled in figure 1.2. Notice the green box, it's centered at $7.2\pm1$ pH unit. Notice how the pH barely changes in that region meaning the pH remains stable even though we're adding a significant amount of very strong acid!
 
 ---
 
