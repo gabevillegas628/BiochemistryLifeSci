@@ -222,11 +222,11 @@ $$K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$$
 
 Solve for $[\text{H}^+]$:
 
-$$[\text{H}^+] = K_a \cdot \frac{[HA]}{[A^-]}$$
+$$[\text{H}^+] = K_a \frac{[\text{HA}]}{[\text{A}^-]}$$
 
-Take the negative log of both sides. Recall that $\log(a \cdot b) = \log a + \log b$, so the right side splits into two terms:
+Take the negative log of both sides and remember your log rules: $\log(a \cdot b) = \log a + \log b$, so the right side splits into two terms:
 
-$$-\log[\text{H}^+] = -\log K_a + \left(-\log\frac{[HA]}{[A^-]}\right)$$
+$$-\log[\text{H}^+] = -\log K_a + \left(-\log\frac{[\text{HA}]}{[\text{A}^-]}\right)$$
 
 $$-\log[\text{H}^+] = -\log K_a - \log\frac{[HA]}{[A^-]}$$
 
@@ -234,29 +234,11 @@ Substitute $\text{pH} = -\log[\text{H}^+]$ and $pK_a = -\log K_a$, and flip the 
 
 $$\text{pH} = pK_a + \log\frac{[A^-]}{[HA]}$$
 
-That's it. No new assumptions, just algebra on the equilibrium expression you already know. What it tells you: given the $pK_a$ of an acid and the pH of the solution, you can calculate the ratio of deprotonated to protonated form, and vice versa.
+A quick rearrangement let's us answer the question from above: at a given pH is a weak acid protonated or not? We just have to solve for $\frac{[\text{A}^{-}]}{[\text{HA}]}$.
 
-**Working with it intuitively:**
+$$\frac{[\text{A}^{-}]}{[\text{HA}]}=10^{\text{pH-pK}_{a}}$$
 
-- When pH = $pK_a$: $\log\frac{[A^-]}{[HA]} = 0$, so $[A^-] = [HA]$, a 50/50 mixture
-- When pH = $pK_a + 1$: $[A^-]/[HA] = 10$ (90% deprotonated)
-- When pH = $pK_a - 1$: $[A^-]/[HA] = 0.1$ (90% protonated)
-
-Each pH unit away from $pK_a$ shifts the ratio by a factor of 10. Two units away: factor of 100. The equation is a precision tool for what the intuitive rule approximates.
-
-**Even more intuitively.** You don't need to solve the equation to know which form dominates. Start from:
-
-$$\text{pH} = pK_a + \log\frac{[A^-]}{[HA]}$$
-
-Rearrange:
-
-$$\log\frac{[A^-]}{[HA]} = \text{pH} - pK_a$$
-
-Now the sign does all the work. If $\text{pH} > pK_a$, the right side is positive, so $\log([A^-]/[HA]) > 0$, which means $[A^-]/[HA] > 1$, meaning deprotonated form dominates. If $\text{pH} < pK_a$, the right side is negative, so $\log([A^-]/[HA]) < 0$, which means $[A^-]/[HA] < 1$, meaning protonated form dominates. If $\text{pH} = pK_a$, the right side is zero, the log is zero, and $[A^-] = [HA]$ exactly.
-
-The rule you use in your head ("pH above pKa means deprotonated") isn't a shortcut or an approximation. It is exactly what the equation says.
-
-**MCAT application:** You'll be given a molecule with a known $pK_a$ and asked what form it's in at physiological pH, or how much a pH shift changes the protonation ratio. The Henderson-Hasselbalch equation is the tool. More often, you can answer without solving the equation: if pH is more than 2 units above $pK_a$, it's overwhelmingly deprotonated. If pH is more than 2 units below $pK_a$, it's overwhelmingly protonated. The math confirms what the intuition says.
+If $\text{pH}=\text{pK}_{a}$ then $10^{\text{pH-pK}_{a}}=1$ which means by default that $\text{A}^{-}=\text{HA}$, in other words half the acid is protonated, and half is ionized. if $\text{pH}<\text{pK}_{a}$ then there's more $\text{HA}$ than $\text{A}^{-}$ and vice versa.
 
 ### pKa Is Not Fixed: Environmental Effects
 
