@@ -8,8 +8,8 @@ import { parseChapter } from '../src/markdown.js'
 import { drawMath, startMath } from '../src/math.js'
 
 startMath(liteAdaptor())
-assert.match(drawMath('A \\xrightleftharpoons{x} B').error, /Undefined control sequence/)
-for (const ok of ['A \\overset{\\mathrm{p}K_{a1}\\,=\\,2.15}{\\rightleftharpoons} B', '\\cancel{x}', 'A \\xrightarrow{x} B', '\\begin{array}{c} a \\cr b \\end{array}']) assert.equal(drawMath(ok).error, null)
+assert.match(drawMath('\\ce{H2O}').error, /Undefined control sequence/)
+for (const ok of ['A \\xrightleftharpoons{x} B', 'A \\overset{\\mathrm{p}K_{a1}\\,=\\,2.15}{\\rightleftharpoons} B', '\\cancel{x}', 'A \\xrightarrow{x} B', '\\begin{array}{c} a \\cr b \\end{array}']) assert.equal(drawMath(ok).error, null)
 
 const book = path.resolve(import.meta.dirname, '../..')
 let count = 0

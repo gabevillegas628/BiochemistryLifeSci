@@ -7,6 +7,7 @@ import { SVG } from 'mathjax-full/js/output/svg.js'
 import { RegisterHTMLHandler } from 'mathjax-full/js/handlers/html.js'
 import 'mathjax-full/js/input/tex/ams/AmsConfiguration.js'
 import 'mathjax-full/js/input/tex/cancel/CancelConfiguration.js'
+import 'mathjax-full/js/input/tex/mathtools/MathtoolsConfiguration.js'
 
 let adaptor, page
 
@@ -15,7 +16,7 @@ export function startMath(domAdaptor) {
   adaptor = domAdaptor
   RegisterHTMLHandler(adaptor)
   const output = new SVG()
-  page = mathjax.document('', { InputJax: new TeX({ packages: { '[+]': ['cancel', 'ams'] } }), OutputJax: output })
+  page = mathjax.document('', { InputJax: new TeX({ packages: { '[+]': ['cancel', 'ams', 'mathtools'] } }), OutputJax: output })
   return output.styleSheet(page)
 }
 
@@ -28,6 +29,5 @@ export function drawMath(tex, display) {
 
 export function explain(error) {
   const command = /^Undefined control sequence (\S+)/.exec(error)?.[1]
-  if (command === '\\xrightleftharpoons') return 'Pulse does not know \\xrightleftharpoons. For labeled arrows use \\overset{label}{\\rightleftharpoons}.'
   return command ? `Pulse does not know ${command}. Students would see an error here.` : `Pulse cannot show this: ${error}.`
 }
