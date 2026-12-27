@@ -303,15 +303,15 @@ Remember that protein function is sensitive to pH and because pH is a log scale,
 
 ---
 
-## The MCAT Angle
+## The Commonly Tested Angles
 
 The MCAT tests thermodynamics and acid-base chemistry repeatedly. The patterns worth recognizing:
 
-**$\Delta G$ and spontaneity:** You'll be given a $\Delta G^{\circ'}$ value and asked whether a reaction proceeds under cellular conditions. Remember that $\Delta G^{\circ'}$ is not $\Delta G$; the actual free energy depends on concentrations. A reaction with a slightly positive $\Delta G^{\circ'}$ might be spontaneous inside a cell if reactant concentrations are high and product concentrations are low. The question is always about the actual $\Delta G$, not the table value.
+**$\Delta G$ and spontaneity:** You'll be given a $\Delta G^{\circ'}$ value and asked whether a reaction proceeds under cellular conditions. Remember that $\Delta G^{\circ'}$ is **not** $\Delta G$; the actual free energy depends on concentrations. A reaction with a slightly positive $\Delta G^{\circ'}$ might be spontaneous inside a cell if reactant concentrations are high and product concentrations are low. The question is always about the actual $\Delta G$, not the table value.
 
-**The kinetics trap:** Questions will describe a thermodynamically favorable reaction ($\Delta G < 0$) that proceeds slowly or not at all. The answer is almost always: the activation energy barrier is high, and an enzyme (or catalyst) is needed to lower it. Never confuse thermodynamic spontaneity with kinetic feasibility.
+**The kinetics trap:** Questions will describe a thermodynamically favorable reaction ($\Delta G < 0$) that proceeds slowly or not at all. The answer is almost always: the activation energy barrier is high, and an enzyme (or catalyst) is needed to lower it. Never confuse thermodynamic spontaneity with kinetic feasibility. We'll take a closer look at this when we talk about kinetics.
 
-**ATP hydrolysis under cellular conditions:** If asked to calculate $\Delta G$ for ATP hydrolysis in a cell, you need the cellular concentrations of ATP, ADP, and $\text{P}_\text{i}$, not just $\Delta G^{\circ'}$. The cellular $\Delta G$ is approximately $-50$ to $-60$ kJ/mol, roughly twice the standard value.
+**ATP hydrolysis under cellular conditions:** If asked to calculate $\Delta G$ for ATP hydrolysis in a cell, you need the cellular concentrations of ATP, ADP, and $\text{P}_\text{i}$, not just $\Delta G^{\circ'}$. The cellular $\Delta G$ is approximately $-50$ to $-60$ kJ/mol, almost twice the standard value.
 
 **Henderson-Hasselbalch, dominant form at physiological pH:** Given a molecule's $pK_a$ and told the pH is 7.4, the question is usually: what charge does this group carry? The quick answer: if $pK_a < 7.4$, it's deprotonated (negatively charged carboxyl groups, neutral amines). If $pK_a > 7.4$, it's protonated (neutral carboxyl groups, positively charged ammonium groups). The equation gives you the exact ratio if needed.
 
@@ -425,10 +425,6 @@ For ATP hydrolysis, the "products" are ADP and $\text{P}_\text{i}$. Cells keep [
 
 ---
 
-*Chapter 2: Protein Composition & Structure*
-
----
-
 *This chapter is part of a free, openly licensed course companion for Biochemistry for Life Sciences (694:395) at Rutgers University. Licensed under CC BY-NC-SA 4.0.*
 
 ---
@@ -501,7 +497,7 @@ Dinitrophenol (DNP) is a lipid-soluble weak acid with a pKa of approximately 4. 
 
 (b) At the pH of the mitochondrial matrix (approximately 7.9 under normal conditions), is DNP predominantly protonated or deprotonated?
 
-(c) Using your answers to (a) and (b), explain the thermodynamic logic of how DNP acts as a proton shuttle across the inner mitochondrial membrane. In one sentence, state the consequence for ATP synthesis and explain why weight loss results.
+(c) Using your answers to (a) and (b), explain the thermodynamic logic of how DNP can act as a proton shuttle across the inner mitochondrial membrane. In one sentence, state the consequence for ATP synthesis and explain why weight loss results.
 
 ---
 
