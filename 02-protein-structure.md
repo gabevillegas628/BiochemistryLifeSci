@@ -16,7 +16,7 @@ Think about these before you read. Come back to them at the end and see if your 
 
 ## The Big Picture
 
-There is one principle that organizes all of protein biochemistry: **structure determines function**. It sounds obvious until you take it seriously. A protein's amino acid sequence determines its three-dimensional shape, and its three-dimensional shape determines what it can do. Change the shape and you change the function. Change it enough and you destroy the function entirely. Change one amino acid in the wrong place, you die.
+There is one principle that organizes all of biochemistry: **structure determines function**. It sounds obvious until you take it seriously. A protein's amino acid sequence determines its three-dimensional shape, and its three-dimensional shape determines what it can do. Change the shape and you change the function. Change it enough and you destroy the function entirely. Change one amino acid in the wrong place, you die.
 
 Sickle cell disease will be the through-line for this chapter. It is caused by a single NUCLEOTIDE (the individual building block of DNA and RNA) mutation in the gene encoding hemoglobin's beta chain, which changes ONE amino acid out of 147, which changes the surface chemistry of the protein in a small but specific region, which causes hemoglobin molecules to polymerize under low-oxygen conditions, which distorts red blood cells into rigid crescents that clog small vessels and rupture prematurely. One letter in three billion. One amino acid. A cascade of molecular consequences that ends in a painful, life-shortening disease.
 
