@@ -285,42 +285,21 @@ $$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_
 
 ## When It Breaks
 
-### DNP: Uncoupling the Machine
-
-In 1933, researchers discovered that dinitrophenol (DNP) caused dramatic weight loss. By the mid-1930s, it was being sold in diet pills across the United States. Patients lost weight quickly. They also developed cataracts, peripheral neuropathy, agranulocytosis, and some died of hyperthermia.
-
-The mechanism is thermodynamically elegant and physiologically brutal.
-
-DNP is a lipid-soluble weak acid with a $pK_a$ around 4. At physiological pH, it exists mostly in its deprotonated form ($\text{DNP}^-$). But because it's lipid-soluble, it can cross the inner mitochondrial membrane in either protonated or deprotonated form. Here's what it does: it picks up a proton on the acidic side of the mitochondrial membrane (the intermembrane space, where protons accumulate during electron transport), carries the proton across the membrane, drops it on the basic side (the mitochondrial matrix), and then diffuses back to do it again.
-
-DNP is a **proton shuttle**. It short-circuits the proton gradient.
-
-The proton gradient across the inner mitochondrial membrane is the energy source for ATP synthesis. Normally, protons can only re-enter the matrix through ATP synthase, and that flow drives ATP production. DNP bypasses ATP synthase entirely: protons flood back across the membrane through DNP without producing any ATP. The energy of the gradient is dissipated entirely as heat.
-
-So what happens? The mitochondria respond by burning more fuel, faster, trying to maintain the gradient. They can't. No matter how much glucose or fat is oxidized (broken down by losing electrons to oxygen, releasing energy), none of the energy is captured as ATP; it all becomes heat. Metabolic rate increases dramatically. Body temperature rises. At high enough doses, core temperature rises to levels that denature proteins, and the patient dies.
-
-From a thermodynamic perspective: every living organism is already running a controlled uncoupling. We're thermodynamically inefficient by design: not all the energy released by fuel oxidation becomes ATP; a substantial fraction is deliberately released as heat to maintain body temperature. DNP just turns the dial all the way up, eliminating the useful work entirely.
-
-DNP is still used illegally today, purchased online, and deaths continue to occur. The mechanism hasn't changed.
-
 ### Metabolic Acidosis and Alkalosis
 
 Normal blood pH: 7.35-7.45. Outside this range, the body is in trouble.
 
 **Acidosis** (pH < 7.35) can arise from:
-- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, beta-hydroxybutyrate, and acetone, all weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
+- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, 3-hydroxybutyrate, and acetone, all weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
 - Lactic acidosis: excess lactate produced when oxygen-deprived tissues run glycolysis without oxygen (anaerobic glycolysis, covered in a later chapter)
 - Respiratory failure: $\text{CO}_2$ accumulates when lungs can't exhale it, driving blood pH down via the bicarbonate equilibrium
-- DNP toxicity: uncoupling drives futile cycling that generates lactate and disrupts mitochondrial function, causing a mixed metabolic and respiratory acidosis
 
 **Alkalosis** (pH > 7.45) can arise from:
 - Hyperventilation: blowing off too much $\text{CO}_2$, pulling the bicarbonate equilibrium toward $\text{HCO}_3^-$ formation and reducing $[\text{H}^+]$
 - Vomiting: loss of gastric acid removes $\text{H}^+$ from the body
 - Certain diuretics (drugs that increase urine output) that cause loss of $\text{H}^+$
 
-Why does pH matter so much? Protein function. Every enzyme in the body has amino acid side chains in its active site with specific ionization states required for catalysis (we'll see exactly what this looks like in a later chapter). Hemoglobin's affinity for oxygen changes with pH; acidosis shifts the oxygen-dissociation curve, affecting delivery to tissues (covered in a later chapter). Ion channel gating is pH-sensitive. Cytoskeletal dynamics are pH-dependent.
-
-Small pH shifts have large functional consequences because the Henderson-Hasselbalch relationship is steep near physiological pH: a 0.1-unit pH change shifts protonation ratios of molecules with $pK_a$ near 7 by 25% or more. The body does not have much room to drift.
+Remember that protein function is sensitive to pH and because pH is a log scale, even very small changes represent large swings in $[\text{H}^{+}]$ so the range seems narrow, but it's 10 raised to that difference so it can be quite large. When in doubt, Henderson-Hasselbalch shall save you.
 
 ---
 
