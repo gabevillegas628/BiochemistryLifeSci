@@ -12,12 +12,13 @@ import { Fragment, Slice } from 'prosemirror-model'
 import katex from 'katex'
 import DOMPurify from 'dompurify'
 import { schema, parseFragment } from './markdown.js'
-import { config } from './github.js'
+import { buildFigure, buildImage, nextLabel, parseFigure, parseImage } from './figure.js'
+import { keep, prepare, showImage } from './images.js'
 import { form } from './dialog.js'
 
 const { nodes: N, marks: M } = schema
 
-const imageUrl = src => (/^https?:/.test(src) ? src : `https://raw.githubusercontent.com/${config.repo}/${config.branch}/${src}`)
+let chapterPath = () => '' // set by createEditor
 
 export function renderMath(el, tex, displayMode) {
   try {
@@ -87,6 +88,137 @@ export function editCurrentBlock(view, sourceOf) {
   return editSource(view, pos, node, sourceOf(node))
 }
 
+// ─── Figures ─────────────────────────────────────────────────────────────────
+
+/** The part of the figure form that takes an image: choose, paste, drop, or copy from a link. */
+function imagePicker(src, first) {
+  const box = document.createElement('div')
+  box.className = 'picker'
+  const img = document.createElement('img')
+  img.alt = ''
+  const note = document.createElement('p')
+  note.setAttribute('role', 'status')
+  const file = document.createElement('input')
+  Object.assign(file, { type: 'file', accept: 'image/*' })
+  const choose = document.createElement('label')
+  choose.className = 'choose'
+  choose.append(src ? 'Replace image' : 'Choose image', file)
+  const link = document.createElement('input')
+  Object.assign(link, { type: 'url', placeholder: 'or paste an image or its web address here' })
+  link.setAttribute('aria-label', 'Image web address')
+  box.append(img, note, choose, link)
+  const picked = { busy: false, image: null }
+  let turn = 0
+  const take = async input => {
+    const mine = ++turn
+    picked.busy = true
+    note.className = ''
+    note.textContent = 'Preparing the image'
+    try {
+      const image = await prepare(input, chapterPath())
+      if (mine !== turn) return
+      picked.image = image
+      img.src = URL.createObjectURL(image.blob)
+      note.textContent = `${image.path.split('/').pop()}, ${image.blob.size < 1e6 ? `${Math.ceil(image.blob.size / 1000)} KB` : `${(image.blob.size / 1e6).toFixed(1)} MB`}`
+    } catch (e) {
+      if (mine !== turn) return
+      note.className = 'error'
+      note.textContent = e.message
+    }
+    picked.busy = false
+  }
+  file.addEventListener('change', () => file.files[0] && take(file.files[0]))
+  link.addEventListener('input', () => { if (/^https:\/\/\S+\.\S+\/\S+$/.test(link.value.trim())) take(link.value.trim()) })
+  box.addEventListener('paste', e => { const f = imageIn(e.clipboardData); if (f) { e.preventDefault(); take(f) } })
+  box.addEventListener('dragover', e => e.preventDefault())
+  box.addEventListener('drop', e => { e.preventDefault(); const f = imageIn(e.dataTransfer); if (f) take(f) })
+  if (src) showImage(img, src)
+  if (first) take(first)
+  return { box, picked }
+}
+
+const imageIn = data => [...(data?.files ?? [])].find(f => f.type.startsWith('image/'))
+
+const SIZES = [['', 'Full size, up to the page width'], ['560', 'Large'], ['380', 'Medium'], ['240', 'Small']]
+
+async function figureForm({ title, fig, file, actions, plain }) {
+  const { box, picked } = imagePicker(fig.src, file)
+  const sizes = SIZES.some(([v]) => v === fig.width) ? SIZES : [...SIZES, [fig.width, `${fig.width} pixels wide`]]
+  const r = await form({
+    title,
+    fields: [
+      box,
+      ...(plain ? [] : [
+        { name: 'label', label: 'Figure number', value: fig.label, prose: true },
+        { name: 'caption', label: 'Caption', type: 'textarea', value: fig.caption, prose: true, hint: 'You can use *italics*, <sub>2</sub> and [link text](https://address). Equations do not work here. If the image is not yours, credit the author, license and source.' },
+      ]),
+      { name: 'alt', label: 'Description for students who cannot see it', value: fig.alt, prose: true },
+      ...(plain ? [] : [
+        { name: 'place', label: 'Position', value: fig.place, options: [['', 'Centered'], ['fig-left', 'Left, with text beside it'], ['fig-right', 'Right, with text beside it']] },
+        { name: 'width', label: 'Size', value: fig.width, options: sizes },
+      ]),
+    ],
+    actions,
+    validate: action => (action === 'delete' ? null : picked.busy ? 'The image is still being prepared. Try again in a moment.' : !picked.image && !fig.src ? 'Choose an image first.' : null),
+  })
+  if (r && r.action !== 'delete' && picked.image) await keep(picked.image)
+  return r && { action: r.action, fig: { ...fig, ...r.values, src: picked.image?.path ?? fig.src } }
+}
+
+async function insertFigure(view, file) {
+  const sources = []
+  view.state.doc.descendants(n => { if (n.type === N.raw_block) sources.push(n.attrs.src) })
+  const r = await figureForm({
+    title: 'Insert figure', file,
+    fig: { src: '', alt: '', label: nextLabel(chapterPath(), sources), caption: '', place: '', width: '' },
+    actions: [{ id: 'ok', label: 'Insert', primary: true }],
+  })
+  view.focus()
+  if (!r) return
+  const { state } = view
+  const { $from } = state.selection
+  const figure = N.raw_block.create({ src: buildFigure(r.fig) })
+  // A figure goes after the paragraph, list or table the cursor is in, or takes an empty line.
+  const index = Math.min($from.index(0), state.doc.childCount - 1)
+  let pos = 0
+  for (let i = 0; i < index; i++) pos += state.doc.child(i).nodeSize
+  const here = state.doc.child(index)
+  const empty = here.type === N.paragraph && !here.childCount
+  const end = pos + here.nodeSize
+  const tr = empty ? state.tr.replaceWith(pos, end, figure) : state.tr.insert(end, figure)
+  const at = empty ? pos : end
+  // Leave somewhere to go on typing when the figure is the last thing in the chapter.
+  if (at + figure.nodeSize === tr.doc.content.size) tr.insert(tr.doc.content.size, N.paragraph.create())
+  view.dispatch(tr.setSelection(NodeSelection.create(tr.doc, at)).scrollIntoView())
+}
+
+async function editFigure(view, pos, node) {
+  const { src } = node.attrs
+  const fig = node.isInline ? parseImage(src) : parseFigure(src)
+  if (!fig) return editSource(view, pos, node, src)
+  const $pos = view.state.doc.resolve(pos)
+  const r = await figureForm({
+    title: node.isInline ? 'Edit image' : 'Edit figure', fig, plain: node.isInline,
+    actions: [
+      { id: 'ok', label: 'Save', primary: true },
+      ...(node.isInline ? [] : [...($pos.nodeBefore ? [{ id: 'up', label: 'Move up' }] : []), ...($pos.parent.childCount > $pos.index() + 1 ? [{ id: 'down', label: 'Move down' }] : [])]),
+      { id: 'delete', label: 'Delete', danger: true },
+    ],
+  })
+  view.focus()
+  if (!r) return
+  const { tr } = view.state
+  if (r.action === 'delete') return view.dispatch(tr.delete(pos, pos + node.nodeSize))
+  const next = node.isInline ? buildImage(r.fig) : buildFigure(r.fig)
+  const changed = next === (node.isInline ? buildImage(fig) : buildFigure(fig)) ? node : node.type.create({ src: next }, null, node.marks)
+  if (r.action === 'up' || r.action === 'down') {
+    const target = r.action === 'up' ? pos - $pos.nodeBefore.nodeSize : pos + view.state.doc.nodeAt(pos + node.nodeSize).nodeSize
+    tr.delete(pos, pos + node.nodeSize).insert(target, changed)
+    return view.dispatch(tr.setSelection(NodeSelection.create(tr.doc, target)).scrollIntoView())
+  }
+  if (changed !== node) view.dispatch(tr.replaceWith(pos, pos + node.nodeSize, changed))
+}
+
 async function editLink(state, dispatch, view) {
   if (toggleMark(M.link)(state) && state.doc.rangeHasMark(state.selection.from, state.selection.to, M.link)) {
     return toggleMark(M.link)(state, dispatch)
@@ -124,18 +256,18 @@ const mathView = (tag, isDisplay) => (node, view, getPos) => {
 const rawView = tag => (node, view, getPos) => {
   const dom = document.createElement(tag)
   const { src } = node.attrs
-  const image = /^!\[([^\]]*)\]\((\S+?)(?:\s+"[^"]*")?\)$/.exec(src)
+  const image = parseImage(src)
   if (image) {
     dom.className = 'raw raw-image'
     const img = document.createElement('img')
-    img.src = imageUrl(image[2])
-    img.alt = image[1]
+    showImage(img, image.src)
+    img.alt = image.alt
     dom.append(img)
   } else if (tag === 'div' && /^\s*<(figure|img|table|div|p)\b/i.test(src)) {
     const html = DOMPurify.sanitize(src, { FORBID_TAGS: ['style', 'form', 'input'], FORBID_ATTR: ['style', 'id'] })
     dom.innerHTML = html
     // DOMPurify output is inserted once; only image addresses are changed afterwards.
-    dom.querySelectorAll('img').forEach(i => { i.src = imageUrl(i.getAttribute('src') ?? '') })
+    dom.querySelectorAll('img').forEach(i => showImage(i, i.getAttribute('src') ?? ''))
     const fig = dom.querySelector('figure')
     dom.className = `raw raw-html ${['fig-left', 'fig-right'].find(c => fig?.classList.contains(c)) ?? ''}`
   } else {
@@ -145,7 +277,7 @@ const rawView = tag => (node, view, getPos) => {
   dom.title = 'Click to edit'
   dom.addEventListener('click', e => {
     e.preventDefault()
-    editSource(view, getPos(), view.state.doc.nodeAt(getPos()), src)
+    editFigure(view, getPos(), view.state.doc.nodeAt(getPos()))
   })
   return { dom, ignoreMutation: () => true }
 }
@@ -211,9 +343,21 @@ const plugins = onUpdate => [
     props: {
       // Pasting blocks into a table cell would break the table, so only the words go in.
       handlePaste(view, event) {
+        // A copied picture or screenshot. Word and Docs also attach a picture of copied text,
+        // which is told apart by the text that comes with it.
+        const image = imageIn(event.clipboardData)
+        if (image && !event.clipboardData.getData('text/plain').trim()) { insertFigure(view, image); return true }
         if (!inCell(view.state)) return false
         const text = event.clipboardData?.getData('text/plain').replace(/\s+/g, ' ').trim()
         if (text) view.dispatch(view.state.tr.insertText(text).scrollIntoView())
+        return true
+      },
+      handleDrop(view, event) {
+        const image = imageIn(event.dataTransfer)
+        if (!image) return false
+        const at = view.posAtCoords({ left: event.clientX, top: event.clientY })
+        if (at) view.dispatch(view.state.tr.setSelection(TextSelection.near(view.state.doc.resolve(at.pos))))
+        insertFigure(view, image)
         return true
       },
       // Bold on a whole pasted heading is the source app's styling, not the author's.
@@ -229,7 +373,8 @@ const plainHeadings = fragment => {
   return Fragment.from(out)
 }
 
-export function createEditor(mount, onUpdate) {
+export function createEditor(mount, onUpdate, getPath) {
+  chapterPath = getPath
   const state = doc => EditorState.create({ doc, plugins: plugins(onUpdate) })
   const view = new EditorView(mount, {
     state: state(N.doc.createAndFill()),
@@ -264,6 +409,7 @@ export const commands = {
   numbers: { run: toggleList(N.ordered_list), active: s => inAncestor(s, N.ordered_list) },
   quote: { run: (s, d) => (inAncestor(s, N.blockquote) ? lift : wrapIn(N.blockquote))(s, d), active: s => inAncestor(s, N.blockquote) },
   math: { run: (_s, _d, v) => editMath(v), enabled: () => true },
+  figure: { run: (_s, _d, v) => insertFigure(v), enabled: () => true },
   rule: { run: (s, d) => { if (inCell(s)) return false; d?.(s.tr.replaceSelectionWith(N.horizontal_rule.create()).scrollIntoView()); return true } },
 }
 

@@ -20,18 +20,19 @@ export class GitHubError extends Error {
   constructor(status, message) { super(message); this.status = status }
 }
 
-async function call(path, { method = 'GET', body, auth = token.get() } = {}) {
+async function call(path, { method = 'GET', body, auth = token.get(), raw } = {}) {
   let res
   try {
     res = await fetch(`${API}/repos/${config.repo}${path}`, {
       method,
       cache: 'no-store',
-      headers: { Accept: 'application/vnd.github+json', ...(auth && { Authorization: `Bearer ${auth}` }) },
+      headers: { Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', ...(auth && { Authorization: `Bearer ${auth}` }) },
       body: body && JSON.stringify(body),
     })
   } catch {
     throw new GitHubError(0, 'Could not reach GitHub.')
   }
+  if (res.ok && raw) return res.blob()
   if (res.ok) return res.status === 204 ? null : res.json()
   const { message = '' } = await res.json().catch(() => ({}))
   if (res.status === 401) throw new GitHubError(401, 'GitHub did not accept the access token. It may have expired.')
@@ -39,9 +40,9 @@ async function call(path, { method = 'GET', body, auth = token.get() } = {}) {
   throw new GitHubError(res.status, message || `GitHub returned ${res.status}.`)
 }
 
-const encode = text => {
+const encode = bytes => {
   let bin = ''
-  for (const b of new TextEncoder().encode(text)) bin += String.fromCharCode(b)
+  for (const b of bytes) bin += String.fromCharCode(b)
   return btoa(bin)
 }
 const decode = b64 => new TextDecoder('utf-8', { ignoreBOM: true }).decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), c => c.charCodeAt(0)))
@@ -65,8 +66,38 @@ export async function getFile(path, branch) {
 
 /** Commit one file. `sha` is the version being replaced; GitHub refuses if it is not current. */
 export async function putFile(path, branch, { text, sha, message }) {
-  const r = await call(url(path), { method: 'PUT', body: { message, branch, content: encode(text), ...(sha && { sha }) } })
+  const r = await call(url(path), { method: 'PUT', body: { message, branch, content: encode(new TextEncoder().encode(text)), ...(sha && { sha }) } })
   return r.content.sha
+}
+
+/** Names of the files in a folder; empty if there is no such folder on that branch. */
+export async function listFolder(path, branch) {
+  try {
+    return (await call(`${url(path)}?ref=${encodeURIComponent(branch)}`)).map(f => f.name)
+  } catch (e) {
+    if (e.status === 404) return []
+    throw e
+  }
+}
+
+/** An image's bytes, or null. The plain contents call stops at 1 MB; this one does not. */
+export async function getImage(path, branch) {
+  try {
+    return await call(`${url(path)}?ref=${encodeURIComponent(branch)}`, { raw: true })
+  } catch (e) {
+    if (e.status === 404) return null
+    throw e
+  }
+}
+
+/** Add an image. Names carry a hash of the content, so one already there is the same image. */
+export async function addImage(path, branch, blob, message) {
+  const body = { message, branch, content: encode(new Uint8Array(await blob.arrayBuffer())) }
+  try {
+    await call(url(path), { method: 'PUT', body })
+  } catch (e) {
+    if (!(e.status === 422 && /sha/i.test(e.message))) throw e
+  }
 }
 
 export const deleteFile = (path, branch, { sha, message }) => call(url(path), { method: 'DELETE', body: { message, branch, sha } })

@@ -16,4 +16,4 @@ const run = async (mode, fn) => {
 export const load = path => run('readonly', s => s.get(path))
 export const save = (path, draft) => run('readwrite', s => s.put(draft, path))
 export const drop = path => run('readwrite', s => s.delete(path))
-export const drafts = () => run('readonly', s => s.getAllKeys())
+export const keys = () => run('readonly', s => s.getAllKeys())

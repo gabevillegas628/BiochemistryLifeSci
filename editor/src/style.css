@@ -51,6 +51,7 @@ button[aria-pressed="true"] { background: #e2e8f0; border-color: #94a3b8; }
 .math-display .katex-display { margin: .4em 0; }
 .math-error { color: #b91c1c; background: #fef2f2; font-family: ui-monospace, monospace; font-size: .85em; }
 .raw { cursor: pointer; }
+.raw img:not([src]) { display: none; }
 .raw img { display: block; max-width: 100%; height: auto; margin: 0 auto; border-radius: 8px; }
 .raw figure { display: table; margin: 1.5em auto; }
 .raw figcaption { display: table-caption; caption-side: bottom; text-align: center; font-size: .82rem; line-height: 1.5; color: #6b7280; margin-top: .35rem; }
@@ -75,8 +76,22 @@ label input:not([type=checkbox]), textarea { display: block; width: 100%; margin
 textarea { min-height: 90px; resize: vertical; }
 .mono { font-family: ui-monospace, monospace; font-size: 15px; }
 .tall { min-height: 240px; }
+.picker { margin-bottom: 14px; padding: 12px; border: 1px dashed #94a3b8; border-radius: 6px; text-align: center; }
+.picker img { display: block; max-width: 100%; max-height: 220px; margin: 0 auto 8px; }
+.picker img:not([src]) { display: none; }
+.picker p { margin: 0 0 8px; font-size: 14px; color: var(--soft); overflow-wrap: anywhere; }
+.picker p:empty { display: none; }
+.picker .choose { display: inline-block; margin: 0 0 10px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+.picker .choose:hover { background: var(--wash); }
+.picker .choose:focus-within { outline: 2px solid #2563eb; }
+.picker .choose input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.picker > input { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; font-size: 16px; }
+dialog .error { color: #b91c1c; }
+dialog .error:empty { display: none; }
+label small { display: block; margin-top: 4px; font-weight: 400; color: var(--soft); }
+label select { display: block; width: 100%; margin-top: 4px; }
 .math-preview { min-height: 64px; margin-bottom: 14px; padding: 6px; background: var(--wash); border-radius: 6px; overflow-x: auto; }
-.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.actions { position: sticky; bottom: -20px; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 -20px -20px; padding: 12px 20px 20px; background: #fff; }
 .changes { max-height: 45dvh; overflow: auto; margin-bottom: 16px; border-block: 1px solid var(--line); font-size: 15px; }
 .changes p { margin: 0; padding: 12px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .changes p + p { border-top: 1px solid var(--line); }

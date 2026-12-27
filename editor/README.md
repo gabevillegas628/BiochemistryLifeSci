@@ -31,14 +31,26 @@ Text you did not touch is written back byte for byte. Equations, figures and ima
 small box when clicked. The Markdown button edits the source of the block the cursor is in,
 which covers anything the toolbar does not, such as adding a table row.
 
-The editor does not upload image files or create chapters. Add those with git.
+## Figures
+
+The Figure button takes an image from the device, the clipboard, a drop, or a web address. A
+linked image is copied into the repository, because Pulse only shows images served from here;
+some sites forbid the copy, and then the file has to be downloaded first. Files go to
+`Assets/ChNN/`, named with a hash of their content. Photos are re-encoded, which drops the
+location data phones embed, and anything over 2000 pixels is scaled down.
+
+Save puts new images on `working` before the chapter, and Publish does the same for `master`.
+Clicking a figure opens the same form. A figure written by hand in some other shape opens as
+source instead, so nothing in it is lost.
+
+The editor does not create chapters or delete unused images. Do those with git.
 
 ## Changing the editor
 
 ```
 cd editor
 npm install
-npm test        # opens and saves every chapter, and makes one edit in every block
+npm test        # checks figures, opens and saves every chapter, and makes one edit in every block
 npm run build   # rewrites index.html, which must be committed
 ```
 

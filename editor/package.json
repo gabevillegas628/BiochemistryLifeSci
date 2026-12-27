@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
-    "test": "node test/roundtrip.mjs"
+    "test": "node test/figures.mjs && node test/roundtrip.mjs"
   },
   "devDependencies": {
     "diff": "^9.0.0",

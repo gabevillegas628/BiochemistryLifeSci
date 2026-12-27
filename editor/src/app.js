@@ -10,6 +10,8 @@ import { diffLines, diffWordsWithSpace } from 'diff'
 import * as gh from './github.js'
 import * as store from './store.js'
 import { form } from './dialog.js'
+import { imagePaths } from './figure.js'
+import { forgetSaved, loadLocal, localImage } from './images.js'
 import { parseChapter, merge3 } from './markdown.js'
 import { blockLevel, commands, createEditor, editCurrentBlock, setBlock } from './editor.js'
 
@@ -150,6 +152,8 @@ function show(c) {
   }
 }
 
+const backedUp = new Set() // images sent to the draft branch since the page was opened
+
 const sync = () => exclusive(async () => {
   clearTimeout(syncTimer)
   await capture()
@@ -167,6 +171,11 @@ const sync = () => exclusive(async () => {
     const body = { text: JSON.stringify({ at, baseSha: c.baseSha, base: c.base, text }), sha: c.draftSha, message }
     const put = () => gh.putFile(draftPath(c.path), config.draftBranch, body)
     try {
+      for (const p of imagePaths(text).filter(p => localImage(p) && !backedUp.has(p))) {
+        const send = () => gh.addImage(p, config.draftBranch, localImage(p), `Draft image: ${p}`)
+        await send().catch(async e => { if (e.status !== 404) throw e; await gh.ensureDraftBranch(); return send() })
+        backedUp.add(p)
+      }
       c.draftSha = await put().catch(async e => {
         if (e.status !== 404) throw e
         await gh.ensureDraftBranch()
@@ -183,6 +192,27 @@ const sync = () => exclusive(async () => {
     }
   }, 'Backing up draft')
 })
+
+// ─── Images ──────────────────────────────────────────────────────────────────
+
+/** Which of a chapter's images a branch does not have yet. */
+async function missingImages(text, branch) {
+  const paths = imagePaths(text)
+  const folders = [...new Set(paths.map(p => p.slice(0, p.lastIndexOf('/'))))]
+  const have = new Set()
+  for (const f of folders) for (const name of await gh.listFolder(f, branch)) have.add(`${f}/${name}`)
+  return paths.filter(p => !have.has(p) && !have.has(decodeURI(p)))
+}
+
+/** Put a chapter's images on a branch before the chapter itself, so it never shows a gap. */
+async function sendImages(text, branch, sources, { strict } = {}) {
+  for (const path of await missingImages(text, branch)) {
+    let blob = localImage(path)
+    for (const from of sources) blob ??= await gh.getImage(path, from)
+    if (blob) await gh.addImage(path, branch, blob, `Add image ${path}`)
+    else if (strict) throw new gh.GitHubError(-1, `Not published: the image ${path} is not on GitHub. Click that figure and choose the image again.`)
+  }
+}
 
 // ─── Opening ─────────────────────────────────────────────────────────────────
 
@@ -289,9 +319,11 @@ async function save() {
     if (!hasDraft(c)) return showStatus()
     await guard(async () => {
       const { text } = c
+      await sendImages(text, config.branch, [config.draftBranch])
       c.baseSha = await commit(c.path, config.branch, { text, sha: c.baseSha, message: `${title(c.path).replace(/^(\d+)\. /, 'Chapter $1: ')}: edits` })
       c.base = text
       await keepLocal(c)
+      await forgetSaved(imagePaths(text))
       if (c.draftSha) {
         // A leftover draft file is harmless (it equals what was saved), so do not fail on it.
         await gh.deleteFile(draftPath(c.path), config.draftBranch, { sha: c.draftSha, message: `Saved: ${c.path}` }).catch(() => {})
@@ -310,7 +342,7 @@ async function publish() {
     const checked = await guard(async () => {
       const fresh = await reconcile(chapter.path, chapter)
       const shared = fresh.live && (await gh.getShared(fresh.path))
-      return { fresh, moved: !!fresh.live && fresh.live.text !== shared?.text && fresh.live.text !== fresh.base }
+      return { fresh, images: await missingImages(fresh.text, config.liveBranch), moved: !!fresh.live && fresh.live.text !== shared?.text && fresh.live.text !== fresh.base }
     }, 'Checking for changes')
     if (!checked) return
     show(checked.fresh)
@@ -322,7 +354,7 @@ async function publish() {
     const r = await form({
       title: `Publish ${heading(c.path)} to students`,
       text: c.live
-        ? `${count === 1 ? 'One change' : `${count} changes`} will go live. Pulse can take up to an hour to show it.${checked.moved ? ` Careful: ${config.liveBranch} was also edited on its own, and publishing replaces that. Anything marked red that you did not remove yourself will be lost.` : ''}`
+        ? `${count === 1 ? 'One change' : `${count} changes`} will go live. Pulse can take up to an hour to show it.${checked.images.length ? ` ${checked.images.length === 1 ? 'One new image goes' : `${checked.images.length} new images go`} with it.` : ''}${checked.moved ? ` Careful: ${config.liveBranch} was also edited on its own, and publishing replaces that. Anything marked red that you did not remove yourself will be lost.` : ''}`
         : 'Students do not have this one yet. Publishing adds it to Pulse, which can take up to an hour.',
       fields: [box, { name: 'message', label: 'Note for the history', value: `${title(c.path).replace(/^(\d+)\. /, 'Chapter $1: ')}: edits` }],
       actions: [{ id: 'ok', label: 'Publish', primary: true }],
@@ -331,6 +363,7 @@ async function publish() {
     if (!r) return
     await guard(async () => {
       const text = c.base
+      await sendImages(text, config.liveBranch, [config.branch], { strict: true })
       const sha = await commit(c.path, config.liveBranch, { text, sha: c.live?.sha, message: r.values.message.trim() || `Publish ${c.path}` })
       c.live = { sha, text }
       // Both branches now hold the same chapter, so this merges cleanly. If something else in
@@ -411,7 +444,7 @@ const refreshToolbar = view => {
 const editor = createEditor($('page'), (view, docChanged) => {
   refreshToolbar(view)
   if (docChanged) { clearTimeout(saveTimer); saveTimer = setTimeout(capture, 400) }
-})
+}, () => chapter?.path ?? '')
 
 for (const b of document.querySelectorAll('[data-cmd]')) {
   b.addEventListener('mousedown', e => e.preventDefault()) // keep the selection and the phone keyboard
@@ -455,7 +488,7 @@ document.addEventListener('visibilitychange', () => {
     const before = chapter
     const c = await guard(() => reconcile(before.path, before), 'Checking for changes')
     await capture()
-    if (c && chapter === before && c.text !== before.text && before.text === before.md.serialize(editor.view.state.doc)) { show(c); await keepLocal() }
+    if (c && chapter === before && before.text === before.md.serialize(editor.view.state.doc)) { show(c); await keepLocal() }
     showStatus()
   }))
 })
@@ -463,6 +496,7 @@ addEventListener('scroll', () => { if (chapter) localStorage.setItem(`chapter-ed
 addEventListener('online', sync)
 addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); if (!document.querySelector('dialog')) save() } })
 
+await loadLocal().catch(console.error)
 const names = await fillChapters()
 const last = localStorage.getItem(LAST)
 const first = names.includes(last) ? last : names.find(n => /^0*[1-9]/.test(n))
