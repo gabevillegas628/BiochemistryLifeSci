@@ -182,7 +182,7 @@ $$\text{H}_2\text{O} \rightleftharpoons \text{H}^+ + \text{OH}^-$$
 
 The equilibrium constant for this is (it has been measured):
 
-$$K_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ at 25°C}$$
+$$\text{K}_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ at 25°C}$$
 
 That means that in pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7}$ M. That's a useful baseline, but the notation is awkward: negative exponents everywhere so we use pH to clean it up:
 
@@ -190,7 +190,7 @@ $$\text{pH} = -\log[\text{H}^+]$$
 
 Pure water: pH = $-\log[10^{-7.0}]=7.0$ (neutral). Values below 7 are acidic ($[\text{H}^+] > 10^{-7}$ M), above 7 are basic ($[\text{H}^+] < 10^{-7}$ M).
 
-Blood pH is maintained between 7.35 and 7.45, a narrow window. This matters because virtually every protein in the body has ionizable groups (more on that later) whose charge and properties depends on pH. Enzyme active sites are sensitive to pH for the same reason. Even the characteristics of proteins themselves on a macro level are pH dependent for a variety of reasons for example Hemoglobin's oxygen-binding affinity is pH-dependent (the Bohr effect, covered in Chapter 3). Even a shift of 0.1 pH units in blood represents a nearly 30% change in $[\text{H}^+]$.
+Blood pH is maintained between 7.35 and 7.45, a narrow window. Important since virtually every protein in the body has ionizable groups (more on that later) whose charge and properties depends on pH. Enzyme active sites are sensitive to pH for the same reason. Even the characteristics of proteins themselves on a macro level are pH dependent for a variety of reasons for example Hemoglobin's oxygen-binding affinity is pH-dependent (the Bohr effect, covered in Chapter 3). Even a shift of 0.1 pH units in blood represents a nearly 30% change in $[\text{H}^+]$.
 
 The clinical significance: when blood pH falls below 7.35 (acidosis) or rises above 7.45 (alkalosis), protein function is disrupted for one or several of the reasons listed above. Severe acidosis (pH < 7.1) is life-threatening. For this reason, the body has to maintain blood pH within a very narrow range, and so does the cell itself for the same reason, though how blood pH and cytosolic pH regulation differ in the specifics they rely on the same principle: buffers.
 
@@ -202,25 +202,23 @@ $$\text{HA}\rightleftharpoons \text{H}^+ + A^-$$
 
 The equilibrium constant for this dissociation is $K_a$:
 
-$$K_a = \frac{[\text{H}^+][A^-]}{[HA]}$$
+$$K_a = \frac{[\text{H}^+][A^-]}{[\text{HA}]}$$
 
-A large $K_a$ means the acid dissociates readily, a strong acid that sits mostly as $A^-$ at equilibrium. A small $K_a$ means it barely dissociates, a weak acid that mostly stays as $HA$.
+A large $K_a$ means the acid dissociates readily, a strong acid that sits mostly as $\text{A}^-$ at equilibrium. A small $K_a$ means it barely dissociates, a weak acid that mostly stays as $\text{HA}$.
 
 Just like pH, we take the negative log:
 
 $$pK_a = -\log K_a$$
 
-Low $pK_a$ = strong acid. High $pK_a$ = weak acid. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$. The carboxyl groups of amino acids have $pK_a$ values around 2-4; their amino groups around 9-10. These numbers matter when we get to protein structure in a later chapter.
+Small $pK_a$ = strong acid since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason and so it barely dissociated at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (it's $K_{a}=1.08\times 10^{-5}$).
 
-The key question $pK_a$ answers: **at a given pH, is this molecule protonated or not?** Here's the intuition: when pH = $pK_a$, the molecule is exactly 50% protonated (HA) and 50% deprotonated ($A^-$). When pH < $pK_a$, the protonated form dominates. When pH > $pK_a$, the deprotonated form dominates.
-
-This single rule will carry you through most of biochemistry. A carboxyl group with $pK_a = 3.5$ at physiological pH 7.4? pH >> $pK_a$, so it's almost entirely deprotonated ($\text{COO}^-$, negatively charged). An amino group with $pK_a = 9.0$ at pH 7.4? pH < $pK_a$, so it's mostly protonated ($\text{NH}_3^+$, positively charged). Charge state determines reactivity, binding interactions, and solubility.
+The key question $pK_a$ answers really pretty simple: **at a given pH, is this molecule protonated or not?** In order to actually answer it though we need to take a look at the Henderson-Hasselbalch equation.
 
 ### Henderson-Hasselbalch
 
-The Henderson-Hasselbalch equation comes directly from the $K_a$ expression. Start with what we already have:
+The Henderson-Hasselbalch equation comes directly from the $K_a$ expression. Let's start with what we already have:
 
-$$K_a = \frac{[\text{H}^+][A^-]}{[HA]}$$
+$$K_a = \frac{[\text{H}^+][\text{A}^-]}{[\text{HA}]}$$
 
 Solve for $[\text{H}^+]$:
 
