@@ -130,7 +130,7 @@ The classic example is the phosphorylation of glucose to glucose-6-phosphate, th
 
 $$\text{Glucose} + \text{P}_\text{i} \rightarrow \text{Glucose-6-phosphate} + \text{H}_2\text{O} \qquad \Delta G^{\circ'} = +13.8 \text{ kJ/mol}$$
 
-This doesn't go. Thermodynamically prohibited on its own. But cells don't do this reaction alone they couple it to ATP hydrolysis:
+This doesn't go since thermodynamically prohibited on its own. But cells don't do this reaction alone they couple it to ATP hydrolysis:
 
 $$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_\text{i} \qquad \Delta G^{\circ'} = -30.5 \text{ kJ/mol}$$
 
@@ -146,21 +146,19 @@ $$
 $$
 
 
-The net $\Delta G^{\circ'}$ is negative. The reaction proceeds. The favorable hydrolysis of ATP pulls the unfavorable phosphorylation of glucose along with it and that's before adding in the $RT\ln\frac{[\text{products}]}{[\text{reactants}]}$ correction factor to find that actual $\Delta G$ which makes it even more negative than that.
+The net $\Delta G^{\circ\prime}$ is negative. The reaction proceeds. The favorable hydrolysis of ATP pulls the unfavorable phosphorylation of glucose along with it and that's before adding in the $RT\ln\frac{[\text{products}]}{[\text{reactants}]}$ correction factor to find that actual $\Delta G$ which makes it even more negative than that.
 
-The requirement for coupling to work are important since just writing them down on the paper and calling it coupled doesn't do anything: the reactions must be **mechanistically linked**, not just written on the same line. "Mechanistically linked" means they share a chemical intermediate, a molecule that is a product of one reaction and a reactant in the next or coupled via an enzyme. For example Pyruvate carboxylase uses ATP energy to convert Pyruvate to Oxaloacetate even though none of the intermediates from ATP hydrolysis are used in the carboxylation of Pyr to OAA, instead the energy is captured by the enzyme directly and used rather than passing through an intermmediate. Back to the glucose example, that intermediate is the phosphate group itself: ATP donates it directly to glucose in a single enzymatic step catalyzed by hexokinase. The phosphate doesn't float free into solution and then happen to land on glucose; it is physically handed off within the enzyme's active site. That shared intermediate is what makes the math legitimate. Without it, you're just adding two unrelated reactions on paper and pretending the sum means something.
-
-This rules out a lot of combinations that might look attractive on paper. You can't couple glucose phosphorylation to NADH oxidation just because the $\Delta G$ values would add up favorably: there is no shared intermediate, no enzyme that simultaneously does both, no chemical handshake between them so any coupling math like we did in the example above would be fiction.
+The requirement for coupling to work are important since just writing them down on the paper and calling it coupled doesn't do anything: the reactions must be **mechanistically linked**, not just written on the same line. "Mechanistically linked" means they share a chemical intermediate, a molecule that is a product of one reaction and a reactant in the next or coupled via an enzyme. For example Pyruvate carboxylase uses ATP energy to convert Pyruvate to Oxaloacetate even though none of the intermediates from ATP hydrolysis are used in the carboxylation of Pyr to OAA, instead the energy is captured by the enzyme directly and used rather than passing through an intermediate. Back to the glucose example, that intermediate is the phosphate group itself: ATP donates it directly to glucose in a single enzymatic step catalyzed by Hexokinase. The phosphate doesn't float free into solution and then happen to land on glucose; it is physically handed off within the enzyme's active site. That shared intermediate is what makes the math legitimate. Without it, you're just adding two unrelated reactions on paper and pretending the sum means something.
 
 This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force and the result of adding up all the 10 reactions is just one process which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
 
 This is the logic of the entire cellular energy economy. ATP hydrolysis is the favorable reaction that drives almost everything unfavorable: ion transport against gradients, biosynthesis of macromolecules, mechanical work of muscle contraction.
 
-### ATP: The Right Framing
+### What makes ATP so special?
 
-ATP is commonly described as having "high-energy phosphate bonds," implying that energy is stored in the phosphoanhydride bond itself and released when it breaks. This framing is wrong, and it leads to confusion later.
+ATP is commonly described as having "high-energy phosphate bonds," implying that energy is stored in the phosphoanhydride bond itself and released when it breaks. This is lies.
 
-Bond breaking *costs* energy, always. You don't get energy from breaking bonds. You get energy from the fact that the bonds formed in the products are more stable than the bonds broken in the reactants. The thermodynamic favorability of ATP hydrolysis comes from several sources working together:
+Bond breaking *costs* energy, always. The reason there's "energy in the bonds" of ATP is that you **get** energy from the fact that the bonds formed in the products are more stable than the bonds broken in the reactants. The thermodynamic favorability of ATP hydrolysis comes from several sources working together:
 
 **Electrostatic repulsion.** ATP carries 4 negative charges at physiological pH, clustered on the phosphate tail. These charges repel each other. Hydrolysis separates ADP and $\text{P}_\text{i}$, relieving that repulsion.
 
@@ -170,9 +168,7 @@ Bond breaking *costs* energy, always. You don't get energy from breaking bonds. 
 
 **Decreased solvation of reactants.** The hydration shells around ATP are less favorable than those around the separated products.
 
-None of this is about the bond itself being "high energy." The bond is a normal covalent bond. What's high energy is the *context*: the fact that the molecule carrying that bond is in an unstable, charge-repulsive state relative to its hydrolysis products.
-
-Think of ATP not as a battery storing energy in its bonds, but as a **loaded spring**: a molecule held in a metastable state by the cell's continuous metabolic work, ready to release free energy when it relaxes to a more stable configuration. The cell's job is to keep the spring loaded. Metabolism is the act of loading it.
+Think of ATP not as a battery storing energy in its bonds, but as a **loaded spring**: a molecule held in a metastable state by the cell's continuous metabolic work, ready to release free energy when it relaxes to a more stable configuration. The cell's job is to keep the spring loaded and that's really what metabolism boils down to at a high level view of it.
 
 ---
 
@@ -194,15 +190,15 @@ $$\text{pH} = -\log[\text{H}^+]$$
 
 Pure water: pH = $-\log[10^{-7.0}]=7.0$ (neutral). Values below 7 are acidic ($[\text{H}^+] > 10^{-7}$ M), above 7 are basic ($[\text{H}^+] < 10^{-7}$ M).
 
-Blood pH is maintained between 7.35 and 7.45, a narrow window. This matters because virtually every protein in the body has ionizable groups (more on that later) whose charge state depends on pH. Enzyme active sites are sensitive to pH for the same reason. Hemoglobin's oxygen-binding affinity is pH-dependent (the Bohr effect, covered in Chapter 3). Even a shift of 0.1 pH units in blood represents a nearly 30% change in $[\text{H}^+]$; the log scale compresses large concentration changes into small pH changes, which is worth internalizing.
+Blood pH is maintained between 7.35 and 7.45, a narrow window. This matters because virtually every protein in the body has ionizable groups (more on that later) whose charge and properties depends on pH. Enzyme active sites are sensitive to pH for the same reason. Even the characteristics of proteins themselves on a macro level are pH dependent for a variety of reasons for example Hemoglobin's oxygen-binding affinity is pH-dependent (the Bohr effect, covered in Chapter 3). Even a shift of 0.1 pH units in blood represents a nearly 30% change in $[\text{H}^+]$.
 
-The clinical significance: when blood pH falls below 7.35 (acidosis) or rises above 7.45 (alkalosis), protein function is disrupted. Severe acidosis (pH < 7.1) is life-threatening. The body maintains blood pH with extraordinary precision, and we'll see exactly how shortly.
+The clinical significance: when blood pH falls below 7.35 (acidosis) or rises above 7.45 (alkalosis), protein function is disrupted for one or several of the reasons listed above. Severe acidosis (pH < 7.1) is life-threatening. For this reason, the body has to maintain blood pH within a very narrow range, and so does the cell itself for the same reason, though how blood pH and cytosolic pH regulation differ in the specifics they rely on the same principle: buffers.
 
 ### Acids, Bases, and pKa
 
 A **Brønsted-Lowry acid** is a proton donor. A **Brønsted-Lowry base** is a proton acceptor. An acid-base reaction is just a proton transfer:
 
-$$HA \rightleftharpoons \text{H}^+ + A^-$$
+$$\text{HA}\rightleftharpoons \text{H}^+ + A^-$$
 
 The equilibrium constant for this dissociation is $K_a$:
 
