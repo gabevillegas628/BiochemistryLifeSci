@@ -22,7 +22,7 @@ Sickle cell disease will be the through-line for this chapter. It is caused by a
 
 ---
 
-## The Chemical Foundation: Forces That Shape Proteins
+## Forces That Shape Proteins
 
 Before we talk about amino acids or protein structure, we need to establish the vocabulary of forces. Proteins are held together by the same physical forces that govern all of chemistry and physics, but proteins use these forces in a specific hierarchy: some forces provide the scaffold, others provide the driving force for folding, and others provide the precision that makes molecular recognition possible.
 
