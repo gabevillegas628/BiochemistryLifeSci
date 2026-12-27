@@ -248,43 +248,38 @@ You already know one reason for this from organic chemistry (hopefully?). Chloro
 
 The same logic applies through space, via electrostatics. A nearby positive charge destabilizes a protonated (also positively charged) group, because like charges repel. That repulsion makes it thermodynamically easier for the group to give up its proton, which lowers its apparent $pK_a$. Why does the $\text{pK}_{a}$ go down? Because it's easier to lose the proton so the weak acid acts as if it's a slightly stronger acid so the $\text{pK}_{a}^{app}$ goes down. A nearby negative charge does the opposite: it stabilizes the protonated form through electrostatic attraction, making it harder to deprotonate, which raises the apparent $pK_a$.
 
-A concrete example of this would be histidine which has an imidazole side chain with a $pK_a$ of about 6.0 in free solution. If a positively charged group, such as a protonated lysine, is held in close proximity, the apparent $pK_a$ of the histidine drops. The protonated $His^{+}$ is now destabilized by its positively charged neighbor, so it loses its proton more readily, at a lower pH than it otherwise would shifting the $pK_a$ of a histidine from, say, 6.0 to 4.5 and you have fundamentally changed its behavior at physiological pH: it is now almost entirely deprotonated where it otherwise would have been partially protonated. Interestingly this is what make Histidine such a versitile amino acid in enzyme active sites as we'll come to see.
+<figure class="fig-left">
+<img src="Assets/Ch01/His-b97573.png" alt="Histidine Shown in its two ionization states">
+<figcaption><strong>Figure 1.1.</strong> Histidine Shown in its two ionization states</figcaption>
+</figure>
 
-For now, the mechanism of proximity doesn't matter. What matters is the principle: **the ionization state of a group is determined not just by the solution pH and its baseline $pK_a$, but by every charged group in its vicinity.** We will return to this in detail when we discuss protein structure and enzyme active sites, where these shifts are not incidental but precisely engineered by the three-dimensional arrangement of residues. Active sites exploit local electrostatic environments to hold groups in unusual ionization states that would be impossible in free solution, and that is a large part of how enzymes achieve their catalytic power.
+A concrete example of this would be histidine which has an imidazole side chain with a $pK_a$ of about 6.0 in free solution. If a positively charged group, is held in close proximity, the $\text{pK}_{a}^{app}$ of the histidine drops. The protonated $\text{His}^{+}$ is now destabilized by its positively charged neighbor, so it loses its proton more readily. Interestingly this is what make Histidine such a versitile amino acid in enzyme active sites as we'll come to see, it's got a free-solution $\text{pK}_{a}$ of 6.0, which means we can get it pretty close to neutral pH by putting a **negative** charge close to it. Having an ionizable proton with a $\text{pK}_{a}$ of about 7 is very useful to hold on to protons during a reaction sequence.
+
+How such a negative charge would come into close proximity with this hypothetical Histidine we'll see in Ch. 2: The three-dimensional structure of a protein or enzyme will bring the charge close to the Histidine.
 
 ### Buffers
 
-A **buffer** resists changes in pH when acid or base is added. It does this by containing both a weak acid (HA) and its conjugate base ($A^-$) in significant amounts, so that added $\text{H}^+$ gets absorbed by the base ($A^- + \text{H}^+ \rightarrow HA$) and added $\text{OH}^-$ gets absorbed by the acid ($HA + \text{OH}^- \rightarrow A^- + \text{H}_2\text{O}$).
+A **buffer** resists changes in pH when acid or base is added. It does this by containing both a weak acid ($\text{HA}$) and its conjugate base ($\text{A}^-$) in significant amounts, so that added $\text{H}^+$ gets absorbed by the base ($\text{A}^- + \text{H}^+ \rightarrow \text{HA}$) and added $\text{OH}^-$ gets absorbed by the acid ($HA + \text{OH}^- \rightarrow A^- + \text{H}_2\text{O}$).
 
-Buffers work best when pH is close to the $pK_a$ of the buffering pair, specifically within ±1 pH unit. Here's why, shown directly from Henderson-Hasselbalch.
-
-Set $\text{pH} = pK_a$ and substitute into the equation:
-
-$$pK_a = pK_a + \log\frac{[A^-]}{[HA]}$$
-
-$$0 = \log\frac{[A^-]}{[HA]}$$
-
-$$10^{0} = 10^{\log\frac{[A^-]}{[HA]}}$$
-
-$$1=\frac{[A^-]}{[HA]}$$
-
-$$[HA] = [A^-]$$
-
-When pH equals $pK_a$, the acid and its conjugate base are present in equal concentrations. This is the point of maximum buffering capacity, because both species are simultaneously at their highest relative abundance. The buffer has the most $A^-$ available to absorb incoming $\text{H}^+$ ($A^- + \text{H}^+ \rightarrow HA$) and the most $HA$ available to absorb incoming $\text{OH}^-$ ($HA + \text{OH}^- \rightarrow A^- + \text{H}_2\text{O}$) at the same time. Move the pH away from $pK_a$ in either direction and one species depletes while the other accumulates, leaving the buffer able to resist changes in only one direction. When pH is far from $pK_a$, the buffer is nearly exhausted on one side and has little capacity left.
+Buffers work best when pH is close to the $pK_a$ of the buffering pair, specifically within ±1 pH unit since then there's enough $\text{A⁻}$ to absorb protons AND enough $\text{HA}$ to absorb hydroxide as sown by the HH equation.
 
 **The blood's main buffer: the bicarbonate system.**
 
 $$\text{CO}_2 + \text{H}_2\text{O} \rightleftharpoons \text{H}_2\text{CO}_3 \rightleftharpoons \text{H}^+ + \text{HCO}_3^-$$
 
-The effective $pK_a$ of this system is 6.1. Blood pH is 7.4. That's 1.3 units above $pK_a$, which means the ratio $[\text{HCO}_3^-]/[\text{CO}_2]$ is about 20:1, so the bicarbonate (deprotonated) form vastly predominates. Sounds like a weak buffer since it's far from $pK_a$. So why does it work?
+The effective $\text{pK}_a$ of this system is 6.1. Blood pH is 7.4. That's 1.3 units above $\text{pK}_a$, which means the ratio $[\text{HCO}_3^-]/[\text{CO}_2]$ is about 20:1, so the bicarbonate (deprotonated) form vastly predominates. Sounds like a terrible buffer since it's far from $\text{pK}_a$. So why does it work?
 
-Because this system is **open**. $\text{CO}_2$ is a gas and is continuously exhaled by the lungs. If blood pH drops (acidosis), more $\text{H}^+$ is present, which drives the equilibrium left, producing more $\text{CO}_2$. The respiratory system detects the pH drop, increases breathing rate, and blows off the excess $\text{CO}_2$. If blood pH rises (alkalosis), breathing slows, $\text{CO}_2$ accumulates, $\text{H}^+$ is regenerated, and pH falls back. The lungs are a $\text{CO}_2$ valve that the body uses to tune blood pH in real time.
+Because this system is **open**. $\text{CO}_2$ is a gas and is continuously exhaled by the lungs.
 
-The kidneys handle slower, longer-term adjustments by excreting or retaining $\text{H}^+$ and $\text{HCO}_3^-$.
+- If blood pH drops (acidosis), more $\text{H}^+$ is present, which drives the equilibrium left, producing more $\text{CO}_2$. The respiratory system detects the pH drop, increases breathing rate, and blows off the excess $\text{CO}_2$.
+- If blood pH rises (alkalosis), breathing slows, $\text{CO}_2$ accumulates, $\text{H}^+$ is regenerated, and pH falls back.
+- The lungs are like a $\text{CO}_2$ valve that the body uses to tune blood pH in real time.
 
-This is why the bicarbonate system is effective despite its $pK_a$ being 1.3 units away from blood pH. The buffering capacity isn't just chemical; it's physiological. The whole respiratory system is recruited to keep this buffer functional.
+The bicarbonate system dominates in blood plasma. Inside cells, the story is different. Interestingly inorganic phosphate has *several* ionizable protons which we haven't seen before.
 
-The bicarbonate system dominates in blood plasma. Inside cells, the story is different. The primary intracellular buffer is the phosphate system ($\text{H}_2\text{PO}_4^- / \text{HPO}_4^{2-}$, $pK_a = 6.8$), which sits closer to intracellular pH (~7.2) and is present in high concentrations inside cells. The kidneys also rely heavily on phosphate to buffer urine. Proteins, including hemoglobin in red blood cells, contribute substantially to buffering in both compartments, since their ionizable side chains absorb protons across a wide pH range. No single system handles everything; different compartments use different tools.
+$$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_4^{-}} \xrightleftharpoons{\mathrm{p}K_{a2}\,=\,7.20} \mathrm{HPO_4^{2-}} \xrightleftharpoons{\mathrm{p}K_{a3}\,=\,12.35} \mathrm{PO_4^{3-}}$$
+
+($\text{H}_2\text{PO}_4^- / \text{HPO}_4^{2-}$, $pK_a = 7.2$), is the relevant proton here though since at biological pH, the other protons are either basically completely gone or completely attached. The pKa of the second proton, 7.2, is right at biological neutral (pH=7.4) so is a useful buffer on its own without any of the fancy footwork we had to account for with the bicarbonate buffer system.
 
 ---
 
