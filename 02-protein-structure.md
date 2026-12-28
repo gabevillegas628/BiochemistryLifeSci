@@ -152,15 +152,25 @@ Rather than listing all twenty alphabetically, which is how every student memori
 
 #### Aromatic
 
-**Phenylalanine (Phe, F):** A benzene ring. Purely hydrophobic, large, and a common core resident. Aromatic rings can also engage in pi-stacking interactions (favorable face-to-face or edge-to-face arrangements of ring systems), which contribute to stability at protein-protein and protein-ligand interfaces.
+**Phenylalanine (Phe, F):** This one's easy to to remember **phenyl**alanine, it's just alanine with a benzene ring. Purely hydrophobic, large, and a common core resident. Aromatic rings can also engage in pi-stacking interactions (favorable face-to-face or edge-to-face arrangements of ring systems), which contribute to stability at protein-protein and protein-ligand interfaces.
 
-**Tyrosine (Tyr, Y):** A phenol group: a benzene ring with a hydroxyl substituent. The hydroxyl group makes tyrosine capable of hydrogen bonding, so it can appear on protein surfaces as well as in the core. Tyrosine has a pKa around 10 for its hydroxyl group, so it is protonated (neutral) at physiological pH but can donate protons in enzyme active sites under the right conditions. Tyrosine is also a common site of phosphorylation in signal transduction pathways.
+<figure class="fig-right">
+<img src="Assets/Ch02/Protein-Stuff-3-fae5ca.svg" alt="" width="240">
+<figcaption><strong>Figure 2.5.</strong> Phosphorylation of Tyrosine</figcaption>
+</figure>
+
+**Tyrosine (Tyr, Y):** Another simple one, this is just phenylalanine + an $-\text{OH}$. The hydroxyl group makes tyrosine capable of hydrogen bonding, so it can appear on protein surfaces as well as in the core. Tyrosine has a pKa around 10 for its hydroxyl group, so it is protonated (neutral) at physiological pH but can donate protons in enzyme active sites under the right conditions. Tyrosine is also a common site of phosphorylation in signal transduction pathways.
 
 **Tryptophan (Trp, W):** The largest amino acid, with a bicyclic indole ring system. Tryptophan can both hydrogen bond (via the N-H of the indole) and engage in pi-stacking. It is strongly hydrophobic overall. Tryptophan absorbs ultraviolet light at 280 nm, which is why protein concentration is routinely measured at A$_{280}$.
 
 #### Polar, Uncharged
 
-**Serine (Ser, S) and Threonine (Thr, T):** Both carry a hydroxyl group: the side chain is a small alcohol. Both can hydrogen bond, and both are common sites of **phosphorylation** by protein kinases (covered in a later chapter on signal transduction). Because their hydroxyl groups are good nucleophiles at physiological pH, serine and threonine frequently appear in enzyme active sites.
+<figure class="fig-right">
+<img src="Assets/Ch02/Protein-Stuff-5-613729.svg" alt="" width="240">
+<figcaption><strong>Figure 2.6.</strong> Phosphorylation of serine</figcaption>
+</figure>
+
+**Serine (Ser, S) and Threonine (Thr, T):** Both carry a hydroxyl group: the side chain is a small alcohol. Both can hydrogen bond, and both are common sites of **phosphorylation** by protein **kinases** (covered in a later chapter on signal transduction). Because their hydroxyl groups are good nucleophiles at physiological pH, serine and threonine frequently appear in enzyme active sites.
 
 **Cysteine (Cys, C):** The sulfhydryl group (-SH) makes cysteine chemically unusual. In reducing environments (the cytoplasm), cysteine exists as the free thiol. In oxidizing environments (the endoplasmic reticulum, an organelle where secreted proteins are processed and folded, and the extracellular space), two cysteine residues can be oxidized to form a disulfide bond (-S-S-). Disulfide bonds dramatically stabilize proteins that are secreted from cells and must function in environments less controlled than the cytoplasm. Cysteine is also a nucleophile and metal-binding ligand in many enzyme active sites.
 
