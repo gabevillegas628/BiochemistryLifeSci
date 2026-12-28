@@ -16,15 +16,15 @@ Think about these before you read. Come back to them at the end and see if your 
 
 ## The Big Picture
 
-Here's a paradox that most biochemistry textbooks resolve too quickly I feel.
+Here's a paradox that most biochemistry textbooks resolve too quickly, I feel.
 
 The second law of thermodynamics says that entropy, the universe's tendency toward dispersal and disorder, spontaneously increases. Fine. But a cell is one of the most organized structures in the known universe: proteins folded into precise three-dimensional shapes, ion gradients maintained across membranes, thousands of chemical reactions running simultaneously in coordinated fashion. How does life exist without violating the second law?
 
 The usual answer, "cells are open systems that take in energy," is true but unsatisfying. It doesn't actually resolve the conundrum.
 
-The answer lies in what "entropy" refers to: **the second law applies to the universe, not to any particular corner of it**. Cells are 8tty bitty entropy-decreasing machines. They're remarkably good at deceeasing entropy in themselves, obviously, they're very stuructured. They can do this ***only*** by increasing entropy elsewhere, at faster rate, by more than enough to compensate for their own order. The heat a cell dissipates, the $\text{CO}_2$ it exhales, the disorder it creates in its environment: all of it exceeds the order it builds internally. The universe's entropy still goes up. We just happen to be a temporary eddy running in the other direction. It's a bit humbling to consider that they only reason you're conscious to read and understand this sentence is that by doing so the thermodynamic equilibrium of the universe approaches more rapidly.
+The answer lies in what "entropy" refers to: **the second law applies to the universe, not to any particular corner of it**. Cells are itty bitty entropy-decreasing machines. They're remarkably good at decreasing entropy in themselves; obviously, they're very structured. They can do this ***only*** by increasing entropy elsewhere, at a faster rate, by more than enough to compensate for their own order. The heat a cell dissipates, the $\text{CO}_2$ it exhales, the disorder it creates in its environment: all of it exceeds the order it builds internally. The universe's entropy still goes up. We just happen to be a temporary eddy running in the other direction. It's a bit humbling to consider that the only reason you're conscious to read and understand this sentence is that by doing so the thermodynamic equilibrium of the universe approaches more rapidly.
 
-There's no such thing as a free lunch though the local order a cell takes advantage of uss to be paid in the form if increased disorder elsewhere as mentioned above. This is why we have to eat for example. Every meal is a fresh installment of what you owe the second law. Every catabolic reaction (anything that breaks a molecule down for its energy), every ATP hydrolysis, every electron tumbling down the electron transport chain (the protein complexes that pass those electrons down to oxygen, covered in detail later) is entropy debt repayment. Metabolism isn't incidental to life. It *is* life, thermodynamically speaking. We extract energy via oxidation, use that energy internally to do useful work and the only reason Thermodynamics let's us do this is that the end products of those fuels (heat, $\text{CO}_{2}$, etc) makes the universe more disordered than by us not doing it. All the pathways we'll study this semester aren't incidental to life, they're thermodynamically inevitable.
+There's no such thing as a free lunch though; the local order a cell takes advantage of has to be paid for in the form of increased disorder elsewhere, as mentioned above. This is why we have to eat, for example. Every meal is a fresh installment of what you owe the second law. Every catabolic reaction (anything that breaks a molecule down for its energy), every ATP hydrolysis, every electron tumbling down the electron transport chain (the protein complexes that pass those electrons down to oxygen, covered in detail later) is entropy debt repayment. Metabolism isn't incidental to life. It *is* life, thermodynamically speaking. We extract energy via oxidation, use that energy internally to do useful work, and the only reason thermodynamics lets us do this is that the end products of those fuels (heat, $\text{CO}_{2}$, etc.) make the universe more disordered than by us not doing it. All the pathways we'll study this semester aren't incidental to life; they're thermodynamically inevitable.
 
 We'll return to this repeatedly throughout the course. For now, hold onto the framing: the organism is the thermodynamic loophole. The pathways are the mechanism of the loophole.
 
@@ -36,33 +36,33 @@ We'll return to this repeatedly throughout the course. For now, hold onto the fr
 
 ### Entropy: Universal, Not Local
 
-Entropy is often defined as "disorder," which is intuitive but imprecise. More specifically, entropy is a measure of the number of microstates available to a system: the number of ways energy and matter can be distributed. The more ways, the higher the entropy. A gas expanding into a vacuum increases entropy because there are vastly more positions available to the molecules. A protein unfolding increases entropy because there are vastly more conformations available to the chain than there are for the folded structure (that's actually an interesting idea to keep in mind for ch. 2).
+Entropy is often defined as "disorder," which is intuitive but imprecise. More specifically, entropy is a measure of the number of microstates available to a system: the number of ways energy and matter can be distributed. The more ways, the higher the entropy. A gas expanding into a vacuum increases entropy because there are vastly more positions available to the molecules. A protein unfolding increases entropy because there are vastly more conformations available to the chain than there are for the folded structure (that's actually an interesting idea to keep in mind for Ch. 2).
 
 The second law says that in any spontaneous process, the total entropy of the **universe** increases.
 
 A subsystem can absolutely decrease its own entropy though, as long as it dumps even more entropy onto its surroundings. A refrigerator decreases entropy inside its compartment by increasing entropy outside (the heat pump). A cell decreases entropy inside itself by increasing entropy in the environment (heat, $\text{CO}_2$, water). Neither violates the second law because neither operates as an isolated system.
 
-Living organisms are open systems: they exchange both energy and matter with their environment. Open systems can locally decrease entropy indefinitely, as long as they're continuously supplied with an energy source to pay for it. The sun is the original energy source for almost everything alive. We eat the sun's output, directly (through photosynthesis, the conversion of sunlight into chemical energy by plants and microorganisms) or indirectly (eating things that photosynthesize). If the energy inout stops the reactions of life stop since there's nothing oaying for the increase in universal entropy any more.
+Living organisms are open systems: they exchange both energy and matter with their environment. Open systems can locally decrease entropy indefinitely, as long as they're continuously supplied with an energy source to pay for it. The sun is the original energy source for almost everything alive. We eat the sun's output, directly (through photosynthesis, the conversion of sunlight into chemical energy by plants and microorganisms) or indirectly (eating things that photosynthesize). If the energy input stops, the reactions of life stop, since there's nothing paying for the increase in universal entropy anymore.
 
-This is why you have to eat every day, not just once, the energy debt has to be continuously repaid.
+This is why you have to eat every day, not just once; the energy debt has to be continuously repaid.
 
 ### Enthalpy, Entropy, and Gibbs Free Energy
 
-Whether a chemical reaction proceeds spontaneously depends on two factors pulling in different directions: the energy change in bonds ($\Delta H$, enthalpy) and the change in disorder ($\Delta S$, entropy). Neither one alone determines the outcome, to see why let's divide the universe in two parts.
+Whether a chemical reaction proceeds spontaneously depends on two factors pulling in different directions: the energy change in bonds ($\Delta H$, enthalpy) and the change in disorder ($\Delta S$, entropy). Neither one alone determines the outcome. To see why, let's divide the universe into two parts.
 
-**The universe = system + surroundings.** When a reaction runs in a cell, the *system* is the reaction itself (the molecules, the bonds breaking and forming). Everything else (the rest of the cell, the body, the room) is the *surroundings*. The second law says that if a process ends up increasing the entropy of the universe , then that process ***must*** happen.
+**The universe = system + surroundings.** When a reaction runs in a cell, the *system* is the reaction itself (the molecules, the bonds breaking and forming). Everything else (the rest of the cell, the body, the room) is the *surroundings*. The second law says that if a process ends up increasing the entropy of the universe, then that process ***must*** happen.
 
 $$\Delta S_{univ} = \Delta S_{sys} + \Delta S_{surr} \geq 0$$
 
-The catch is $\Delta S_{surr}$ is not something we really measure directly. But we can get at it through enthalpy.
+The catch is that $\Delta S_{surr}$ is not something we really measure directly. But we can get at it through enthalpy.
 
 **Enthalpy ($\Delta H_{sys}$)** measures heat flow at constant pressure. A negative $\Delta H_{sys}$ (exothermic) means the reaction releases heat to the surroundings. A positive $\Delta H_{sys}$ (endothermic) means the reaction absorbs heat from the surroundings.
 
-That heat exchange is exactly what changes the entropy of the surroundings. When the system releases heat $q$ into the surroundings at temperature $T$, the surroundings absorb that heat and their entropy increases so entropy of the surroundings is just the opposite of the heat dumped into it from the system. It's inversely related to $T$ since sumoing heat into a cold surroundings has more of an effect than dumping heat into an already hot surrounding:
+That heat exchange is exactly what changes the entropy of the surroundings. When the system releases heat $q$ into the surroundings at temperature $T$, the surroundings absorb that heat and their entropy increases, so the entropy of the surroundings is just the opposite of the heat dumped into it from the system. It's inversely related to $T$ since dumping heat into cold surroundings has more of an effect than dumping heat into already hot surroundings:
 
 $$\Delta S_{surr} = \frac{q_{surr}}{T} = \frac{-\Delta H_{sys}}{T}$$
 
-**Entropy ($\Delta S_{sys}$)** describes the change in entropy (possible microstates remember) of the system itself as we've defined it. A positive $\Delta S_{sys}$ means the products are more disordered than the reactants, meaning more microstates are available after as compared to before the process took place. This is generally favored. A negative $\Delta S_{sys}$ means the reaction increases order, which usually costs something thermodynamically.
+**Entropy ($\Delta S_{sys}$)** describes the change in entropy (possible microstates, remember) of the system itself as we've defined it. A positive $\Delta S_{sys}$ means the products are more disordered than the reactants, meaning more microstates are available after, as compared to before, the process took place. This is generally favored. A negative $\Delta S_{sys}$ means the reaction increases order, which usually costs something thermodynamically.
 
 **Putting it together.** Substituting $\Delta S_{surr} = -\Delta H_{sys}/T$ into the second law:
 
@@ -76,7 +76,7 @@ The left side of this expression is defined as **Gibbs Free Energy** $\Delta G$:
 
 $$\Delta G = \Delta H_{sys} - T\Delta S_{sys}$$
 
-So $\Delta G \leq 0$ for a spontaneous process. I'm sure we all remember from genchem "if $\Delta G\le 0$ the process is spontaneous" and we can see why that is above. Whe $\Delta G\le 0$ that by definition means $\Delta S_{univ}$ increases which means that the process **must** happen.  Effectively $\Delta G$ is a convinient way we "made up" to answer the question: Does this process increase the entropy of the universe given the starting conditions? Without having to actually measure the whole universe, which is if course a very silly thing to try and do.
+So $\Delta G \leq 0$ for a spontaneous process. I'm sure we all remember from gen chem, "if $\Delta G\le 0$ the process is spontaneous," and we can see why that is above. When $\Delta G\le 0$, that by definition means $\Delta S_{univ}$ increases, which means that the process **must** happen. Effectively $\Delta G$ is a convenient way we "made up" to answer the question: Does this process increase the entropy of the universe given the starting conditions, without having to actually measure the whole universe, which is of course a very silly thing to try and do?
 
 The sign of $\Delta G$ tells you everything about spontaneity:
 
@@ -88,11 +88,11 @@ The sign of $\Delta G$ tells you everything about spontaneity:
 
 *Note: the equivalence between the sign of $\Delta G$ and the sign of $\Delta S_{univ}$ holds without qualification because $\Delta G = -T\Delta S_{univ}$, and $T$ in Kelvin is always positive. Multiplying or dividing by a positive number never reverses an inequality, so $\Delta G < 0$ is exactly equivalent to $\Delta S_{univ} > 0$, always, at any temperature.*
 
-An interesting side effect of this is that notice it's perfectly valid for the $\Delta S_{sys}$ can be negative while $\Delta G$ remains negative as well. That's where we started, a local environment can become more ordered as long as it makes the universe more disordered than the order the system gained! That's a how a cell can both be highly ordered and not break the rules.
+An interesting side effect of this to notice is that it's perfectly valid for $\Delta S_{sys}$ to be negative while $\Delta G$ remains negative as well. That's where we started: a local environment can become more ordered as long as it makes the universe more disordered than the order the system gained! That's how a cell can both be highly ordered and not break the rules.
 
-**Critical distinction: spontaneity is not speed.** A negative $\Delta G$ means a reaction is spontaneous: it ***must*** proceed in the forward direction. It's is not optional. If $\Delta G < 0$, the system is not at equilibrium and is thermodynamically compelled toward products, in the same way that water is compelled downhill by gravity. The question is not *whether*; it is only *how fast*.
+**Critical distinction: spontaneity is not speed.** A negative $\Delta G$ means a reaction is spontaneous: it ***must*** proceed in the forward direction. It is not optional. If $\Delta G < 0$, the system is not at equilibrium and is thermodynamically compelled toward products, in the same way that water is compelled downhill by gravity. The question is not *whether*; it is only *how fast*.
 
-That distinction creates a cognitive trap. We judge whether a reaction "happens" by whether we can *observe* it happening. If the rate is imperceptibly slow, we see nothing and conclude the reaction doesn't occur. Thermodynamics disagrees. Diamond is thermodynamically unstable relative to graphite ($\Delta G < 0$ for the conversion at room temperature and pressure). My wife's wedding ring is unbeknownst to her converting to graphite right now (though I'll be long gone and forgetten before I get in trouble for it). The activation energy barrier is so large that this conversion takes longer than the current age of the universe, and no human will ever observe it, thankfully for me, but it is occurring, because the thermodynamics **requires** it.
+That distinction creates a cognitive trap. We judge whether a reaction "happens" by whether we can *observe* it happening. If the rate is imperceptibly slow, we see nothing and conclude the reaction doesn't occur. Thermodynamics disagrees. Diamond is thermodynamically unstable relative to graphite ($\Delta G < 0$ for the conversion at room temperature and pressure). My wife's wedding ring is, unbeknownst to her, converting to graphite right now (though I'll be long gone and forgetten before I get in trouble for it). The activation energy barrier is so large that this conversion takes longer than the current age of the universe, and no human will ever observe it, thankfully for me, but it is occurring, because the thermodynamics **requires** it.
 
 The right way to frame the two questions: thermodynamics asks "in which direction must this proceed?" and $\Delta G$ answers it. Kinetics asks "how long will it take?" and activation energy answers that. Enzymes (biological catalysts) operate entirely in the kinetics domain: they don't change $\Delta G$ or alter which direction a reaction must go. They lower the activation energy barrier, making an already-mandatory reaction fast enough to be biologically useful. We'll build on this in a later chapter.
 
@@ -100,13 +100,13 @@ The right way to frame the two questions: thermodynamics asks "in which directio
 
 When you look up the free energy of a reaction in a table, you find $\Delta G^{\circ'}$, the **standard free energy change**, under biochemical standard conditions: 25°C, 1 atm, pH 7.0, all solutes at 1 M concentration, water at 55.5 M (treated as 1 by convention).
 
-The problem: none of these conditions exist inside a cell. Metabolite concentrations are in the micromolar to millimolar range, not 1 M. Temperature is 37°C. Reactant and product ratios are nowhere near 1:1. So $\Delta G^{\circ'}$ is next to useless here, instead we need to calculate the actual $\Delta G$ as an offset from the standard taking into account concentrations and temperature.
+The problem: none of these conditions exist inside a cell. Metabolite concentrations are in the micromolar to millimolar range, not 1 M. Temperature is 37°C. Reactant and product ratios are nowhere near 1:1. So $\Delta G^{\circ'}$ is next to useless here; instead, we need to calculate the actual $\Delta G$ as an offset from the standard, taking into account concentrations and temperature.
 
 The actual free energy change in a cell is:
 
 $$\Delta G = \Delta G^{\circ'} + RT\ln\frac{[\text{products}]}{[\text{reactants}]}$$
 
-where $R$ is the gas constant (0.0083145 kJ/mol·K) and $T$ is temperature in Kelvin. The second term is that correction factor that shifts $\Delta G$ based on actual concentrations, telling you whether a reaction must proceed under the conditions that actually exist, not the conditions in a table.
+where $R$ is the gas constant (0.0083145 kJ/mol·K) and $T$ is temperature in Kelvin. The second term is the correction factor that shifts $\Delta G$ based on actual concentrations, telling you whether a reaction must proceed under the conditions that actually exist, not the conditions in a table.
 
 So the $\Delta G^{\circ'}$ value we look up is true only under those benchmark conditions: 25°C, 1 M concentrations, 1 atm. What we actually need to know is whether a reaction will proceed at 37°C, under the millimolar substrate concentrations inside a real cell. The second term in the equation provides exactly that correction.
 
@@ -116,21 +116,21 @@ $$\text{ATP}^{4-} + \text{H}_2\text{O} \rightarrow \text{ADP}^{3-} + \text{P}_\t
 
 That's the value in a table. Inside a cell, the actual $\Delta G$ of ATP hydrolysis is approximately $-50$ to $-60$ kJ/mol, nearly twice as large in magnitude. The difference comes entirely from the concentration term.
 
-To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force and since the "end" of the process looks the same as the "start" of it the change in energy is 0. If the concentration of ATP, ADP and Pi ever reached equilibrium, they would no longer be able to power reactions for reasons we'll see later in this chapter.
+To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force, and since the "end" of the process looks the same as the "start" of it, the change in energy is 0. If the concentrations of ATP, ADP, and Pi ever reached equilibrium, they would no longer be able to power reactions, for reasons we'll see later in this chapter.
 
-The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to make a non-spontaneous process under standard conditions be spontaneous at cellular conditions.
+The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly, the same phenomenon can be used to make a non-spontaneous process under standard conditions be spontaneous under cellular conditions.
 
 This is why the cell's energy economy depends so critically on maintaining metabolic flux. It isn't just that ATP hydrolysis has a favorable $\Delta G^{\circ'}$. The cell actively maintains conditions that make the actual $\Delta G$ even more favorable. The moment you stop replenishing ATP (stop eating, stop breathing), those ratios collapse toward equilibrium, and the thermodynamic driving force for cellular work vanishes.
 
 ### Coupled Reactions
 
-Back to it, why is it good that ATP has a negative $\Delta G$? Unfortunately many biosynthetic reactions have a positive $\Delta G$ so you can wait literally forever, those processes won't happen. Cells get around this by **coupling** unfavorable reactions to favorable ones so that the net $\Delta G$ is negative.
+Back to it: why is it good that ATP has a negative $\Delta G$? Unfortunately, many biosynthetic reactions have a positive $\Delta G$, so you can wait literally forever; those processes won't happen. Cells get around this by **coupling** unfavorable reactions to favorable ones so that the net $\Delta G$ is negative.
 
 The classic example is the phosphorylation of glucose to glucose-6-phosphate, the first step of glycolysis (the ten-step pathway that breaks glucose down to pyruvate, covered in full in a later chapter):
 
 $$\text{Glucose} + \text{P}_\text{i} \rightarrow \text{Glucose-6-phosphate} + \text{H}_2\text{O} \qquad \Delta G^{\circ'} = +13.8 \text{ kJ/mol}$$
 
-This doesn't go since thermodynamically prohibited on its own. But cells don't do this reaction alone they couple it to ATP hydrolysis:
+This doesn't go, since it's thermodynamically prohibited on its own. But cells don't do this reaction alone; they couple it to ATP hydrolysis:
 
 $$\text{ATP} + \text{H}_2\text{O} \rightarrow \text{ADP} + \text{P}_\text{i} \qquad \Delta G^{\circ'} = -30.5 \text{ kJ/mol}$$
 
@@ -146,11 +146,11 @@ $$
 $$
 
 
-The net $\Delta G^{\circ\prime}$ is negative. The reaction proceeds. The favorable hydrolysis of ATP pulls the unfavorable phosphorylation of glucose along with it and that's before adding in the $RT\ln\frac{[\text{products}]}{[\text{reactants}]}$ correction factor to find that actual $\Delta G$ which makes it even more negative than that.
+The net $\Delta G^{\circ\prime}$ is negative. The reaction proceeds. The favorable hydrolysis of ATP pulls the unfavorable phosphorylation of glucose along with it, and that's before adding in the $RT\ln\frac{[\text{products}]}{[\text{reactants}]}$ correction factor to find the actual $\Delta G$, which makes it even more negative than that.
 
-The requirement for coupling to work are important since just writing them down on the paper and calling it coupled doesn't do anything: the reactions must be **mechanistically linked**, not just written on the same line. "Mechanistically linked" means they share a chemical intermediate, a molecule that is a product of one reaction and a reactant in the next or coupled via an enzyme. For example Pyruvate carboxylase uses ATP energy to convert Pyruvate to Oxaloacetate even though none of the intermediates from ATP hydrolysis are used in the carboxylation of Pyr to OAA, instead the energy is captured by the enzyme directly and used rather than passing through an intermediate. Back to the glucose example, that intermediate is the phosphate group itself: ATP donates it directly to glucose in a single enzymatic step catalyzed by Hexokinase. The phosphate doesn't float free into solution and then happen to land on glucose; it is physically handed off within the enzyme's active site. That shared intermediate is what makes the math legitimate. Without it, you're just adding two unrelated reactions on paper and pretending the sum means something.
+The requirements for coupling to work are important, since just writing them down on the paper and calling it coupled doesn't do anything: the reactions must be **mechanistically linked**, not just written on the same line. "Mechanistically linked" means they share a chemical intermediate, a molecule that is a product of one reaction and a reactant in the next, or are coupled via an enzyme. For example, pyruvate carboxylase uses ATP energy to convert pyruvate to oxaloacetate (OAA) even though none of the intermediates from ATP hydrolysis are used in the carboxylation of pyruvate to OAA; instead, the energy is captured by the enzyme directly and used rather than passing through an intermediate. Back to the glucose example, that intermediate is the phosphate group itself: ATP donates it directly to glucose in a single enzymatic step catalyzed by hexokinase. The phosphate doesn't float free into solution and then happen to land on glucose; it is physically handed off within the enzyme's active site. That shared intermediate is what makes the math legitimate. Without it, you're just adding two unrelated reactions on paper and pretending the sum means something.
 
-This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force and the result of adding up all the 10 reactions is just one process which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}+2\text{H}^{+}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
+This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force, and the result of adding up all 10 reactions is just one process, which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}+2\text{H}^{+}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
 
 This is the logic of the entire cellular energy economy. ATP hydrolysis is the favorable reaction that drives almost everything unfavorable: ion transport against gradients, biosynthesis of macromolecules, mechanical work of muscle contraction.
 
@@ -168,7 +168,7 @@ Bond breaking *costs* energy, always. The reason there's "energy in the bonds" o
 
 **Decreased solvation of reactants.** The hydration shells around ATP are less favorable than those around the separated products.
 
-Think of ATP not as a battery storing energy in its bonds, but as a **loaded spring**: a molecule held in a metastable state by the cell's continuous metabolic work, ready to release free energy when it relaxes to a more stable configuration. The cell's job is to keep the spring loaded and that's really what metabolism boils down to at a high level view of it.
+Think of ATP not as a battery storing energy in its bonds, but as a **loaded spring**: a molecule held in a metastable state by the cell's continuous metabolic work, ready to release free energy when it relaxes to a more stable configuration. The cell's job is to keep the spring loaded, and that's really what metabolism boils down to from a high-level view of it.
 
 ---
 
@@ -184,15 +184,15 @@ The equilibrium constant for this is (it has been measured):
 
 $$\text{K}_w = [\text{H}^+][\text{OH}^-] = 1.0 \times 10^{-14} \text{ at 25°C}$$
 
-That means that in pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7}$ M. That's a useful baseline, but the notation is awkward: negative exponents everywhere so we use pH to clean it up:
+That means that in pure water, $[\text{H}^+] = [\text{OH}^-] = 1.0 \times 10^{-7}$ M. That's a useful baseline, but the notation is awkward: negative exponents everywhere, so we use pH to clean it up:
 
 $$\text{pH} = -\log[\text{H}^+]$$
 
 Pure water: pH = $-\log[10^{-7.0}]=7.0$ (neutral). Values below 7 are acidic ($[\text{H}^+] > 10^{-7}$ M), above 7 are basic ($[\text{H}^+] < 10^{-7}$ M).
 
-Blood pH is maintained between 7.35 and 7.45, a narrow window. Important since virtually every protein in the body has ionizable groups (more on that later) whose charge and properties depends on pH. Enzyme active sites are sensitive to pH for the same reason. Even the characteristics of proteins themselves on a macro level are pH dependent for a variety of reasons for example Hemoglobin's oxygen-binding affinity is pH-dependent (the Bohr effect, covered in Chapter 3). Even a shift of 0.1 pH units in blood represents a nearly 30% change in $[\text{H}^+]$.
+Blood pH is maintained between 7.35 and 7.45, a narrow window. This is important since virtually every protein in the body has ionizable groups (more on that later) whose charge and properties depend on pH. Enzyme active sites are sensitive to pH for the same reason. Even the characteristics of proteins themselves on a macro level are pH dependent for a variety of reasons; for example, hemoglobin's oxygen-binding affinity is pH-dependent (the Bohr effect, covered in Chapter 3). Even a shift of 0.1 pH units in blood represents a nearly 30% change in $[\text{H}^+]$.
 
-The clinical significance: when blood pH falls below 7.35 (acidosis) or rises above 7.45 (alkalosis), protein function is disrupted for one or several of the reasons listed above. Severe acidosis (pH < 7.1) is life-threatening. For this reason, the body has to maintain blood pH within a very narrow range, and so does the cell itself for the same reason, though how blood pH and cytosolic pH regulation differ in the specifics they rely on the same principle: buffers.
+The clinical significance: when blood pH falls below 7.35 (acidosis) or rises above 7.45 (alkalosis), protein function is disrupted for one or several of the reasons listed above. Severe acidosis (pH < 7.1) is life-threatening. For this reason, the body has to maintain blood pH within a very narrow range, and so does the cell itself for the same reason. Though blood pH and cytosolic pH regulation differ in the specifics, they rely on the same principle: buffers.
 
 ### Acids, Bases, and pKa
 
@@ -210,9 +210,9 @@ Just like pH, we take the negative log:
 
 $$pK_a = -\log K_a$$
 
-Small $pK_a$ = strong acid since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason and so it barely dissociated at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (it's $K_{a}=1.78\times 10^{-5}$).
+Small $pK_a$ = strong acid, since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason, and so it barely dissociates at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (its $K_{a}=1.78\times 10^{-5}$).
 
-The key question $pK_a$ answers really pretty simple: **at a given pH, is this molecule protonated or not?** In order to actually answer it though we need to take a look at the Henderson-Hasselbalch equation.
+The key question $pK_a$ answers is really pretty simple: **at a given pH, is this molecule protonated or not?** In order to actually answer it, though, we need to take a look at the Henderson-Hasselbalch equation.
 
 ### Henderson-Hasselbalch
 
@@ -224,7 +224,7 @@ Solve for $[\text{H}^+]$:
 
 $$[\text{H}^+] = K_a \frac{[\text{HA}]}{[\text{A}^-]}$$
 
-Take the negative log of both sides and remember your log rules: $\log(a \cdot b) = \log a + \log b$, so the right side splits into two terms:
+Take the negative log of both sides, and remember your log rules: $\log(a \cdot b) = \log a + \log b$, so the right side splits into two terms:
 
 $$-\log[\text{H}^+] = -\log K_a + \left(-\log\frac{[\text{HA}]}{[\text{A}^-]}\right)$$
 
@@ -234,11 +234,11 @@ Substitute $\text{pH} = -\log[\text{H}^+]$ and $pK_a = -\log K_a$, and flip the 
 
 $$\text{pH} = pK_a + \log\frac{[A^-]}{[HA]}$$
 
-A quick rearrangement let's us answer the question from above: at a given pH is a weak acid protonated or not? We just have to solve for $\frac{[\text{A}^{-}]}{[\text{HA}]}$.
+A quick rearrangement lets us answer the question from above: at a given pH, is a weak acid protonated or not? We just have to solve for $\frac{[\text{A}^{-}]}{[\text{HA}]}$.
 
 $$\frac{[\text{A}^{-}]}{[\text{HA}]}=10^{\text{pH-pK}_{a}}$$
 
-If $\text{pH}=\text{pK}_{a}$ then $10^{\text{pH-pK}_{a}}=1$ which means by default that $\text{A}^{-}=\text{HA}$, in other words half the acid is protonated, and half is ionized. if $\text{pH}<\text{pK}_{a}$ then there's more $\text{HA}$ than $\text{A}^{-}$ and vice versa.
+If $\text{pH}=\text{pK}_{a}$, then $10^{\text{pH-pK}_{a}}=1$, which means by default that $\text{A}^{-}=\text{HA}$; in other words, half the acid is protonated and half is ionized. If $\text{pH}<\text{pK}_{a}$, then there's more $\text{HA}$ than $\text{A}^{-}$ and vice versa.
 
 ### pKa Is Not Fixed: Environmental Effects
 
@@ -246,22 +246,22 @@ The $pK_a$ values listed in any table are measured in dilute aqueous solution, w
 
 You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bonds, spreading out the negative charge on the conjugate base ($\text{A}^{-}$). That makes the deprotonated form more stable, so it's easier to lose the proton.
 
-The same logic applies through space, via electrostatics. A nearby positive charge destabilizes a protonated (also positively charged) group, because like charges repel. That repulsion makes it thermodynamically easier for the group to give up its proton, which lowers its apparent $pK_a$. Why does the $\text{pK}_{a}$ go down? Because it's easier to lose the proton so the weak acid acts as if it's a slightly stronger acid so the $\text{pK}_{a}^{app}$ goes down. A nearby negative charge does the opposite: it stabilizes the protonated form through electrostatic attraction, making it harder to deprotonate, which raises the apparent $pK_a$.
+The same logic applies through space, via electrostatics. A nearby positive charge destabilizes a protonated (also positively charged) group, because like charges repel. That repulsion makes it thermodynamically easier for the group to give up its proton, which lowers its apparent $pK_a$. Why does the $\text{pK}_{a}$ go down? Because it's easier to lose the proton, so the weak acid acts as if it's a slightly stronger acid, so the $\text{pK}_{a}^{app}$ goes down. A nearby negative charge does the opposite: it stabilizes the protonated form through electrostatic attraction, making it harder to deprotonate, which raises the apparent $pK_a$.
 
 <figure class="fig-left">
-<img src="Assets/Ch01/His-b97573.png" alt="Histidine Shown in its two ionization states">
-<figcaption><strong>Figure 1.1.</strong> Histidine Shown in its two ionization states</figcaption>
+<img src="Assets/Ch01/His-b97573.png" alt="Histidine shown in its two ionization states">
+<figcaption><strong>Figure 1.1.</strong> Histidine shown in its two ionization states</figcaption>
 </figure>
 
-A concrete example of this would be histidine which has an imidazole side chain with a $pK_a$ of about 6.0 in free solution. If a positively charged group, is held in close proximity, the $\text{pK}_{a}^{app}$ of the histidine drops. The protonated $\text{His}^{+}$ is now destabilized by its positively charged neighbor, so it loses its proton more readily. Interestingly this is what make Histidine such a versitile amino acid in enzyme active sites as we'll come to see, it's got a free-solution $\text{pK}_{a}$ of 6.0, which means we can get it pretty close to neutral pH by putting a **negative** charge close to it. Having an ionizable proton with a $\text{pK}_{a}$ of about 7 is very useful to hold on to protons during a reaction sequence.
+A concrete example of this would be histidine, which has an imidazole side chain with a $pK_a$ of about 6.0 in free solution. If a positively charged group is held in close proximity, the $\text{pK}_{a}^{app}$ of the histidine drops. The protonated $\text{His}^{+}$ is now destabilized by its positively charged neighbor, so it loses its proton more readily. Interestingly, this is what makes histidine such a versatile amino acid in enzyme active sites as we'll come to see: it's got a free-solution $\text{pK}_{a}$ of 6.0, which means we can get it pretty close to neutral pH by putting a **negative** charge close to it. Having an ionizable proton with a $\text{pK}_{a}$ of about 7 is very useful for holding on to protons during a reaction sequence.
 
-How such a negative charge would come into close proximity with this hypothetical Histidine we'll see in Ch. 2: The three-dimensional structure of a protein or enzyme will bring the charge close to the Histidine.
+How such a negative charge would come into close proximity with this hypothetical histidine, we'll see in Ch. 2: the three-dimensional structure of a protein or enzyme will bring the charge close to the histidine.
 
 ### Buffers
 
 A **buffer** resists changes in pH when acid or base is added. It does this by containing both a weak acid ($\text{HA}$) and its conjugate base ($\text{A}^-$) in significant amounts, so that added $\text{H}^+$ gets absorbed by the base ($\text{A}^- + \text{H}^+ \rightarrow \text{HA}$) and added $\text{OH}^-$ gets absorbed by the acid ($HA + \text{OH}^- \rightarrow A^- + \text{H}_2\text{O}$).
 
-Buffers work best when pH is close to the $pK_a$ of the buffering pair, specifically within ±1 pH unit since then there's enough $\text{A⁻}$ to absorb protons AND enough $\text{HA}$ to absorb hydroxide as sown by the HH equation.
+Buffers work best when pH is close to the $pK_a$ of the buffering pair, specifically within ±1 pH unit, since then there's enough $\text{A⁻}$ to absorb protons AND enough $\text{HA}$ to absorb hydroxide, as shown by the HH equation.
 
 **The blood's main buffer: the bicarbonate system.**
 
@@ -275,16 +275,16 @@ Because this system is **open**. $\text{CO}_2$ is a gas and is continuously exha
 - If blood pH rises (alkalosis), breathing slows, $\text{CO}_2$ accumulates, $\text{H}^+$ is regenerated, and pH falls back.
 - The lungs are like a $\text{CO}_2$ valve that the body uses to tune blood pH in real time.
 
-The bicarbonate system dominates in blood plasma. Inside cells, the story is different. Interestingly inorganic phosphate has *several* ionizable protons which we haven't seen before.
+The bicarbonate system dominates in blood plasma. Inside cells, the story is different. Interestingly, inorganic phosphate has *several* ionizable protons which we haven't seen before.
 
 $$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_4^{-}} \xrightleftharpoons{\mathrm{p}K_{a2}\,=\,7.20} \mathrm{HPO_4^{2-}} \xrightleftharpoons{\mathrm{p}K_{a3}\,=\,12.35} \mathrm{PO_4^{3-}}$$
 
 <figure class="fig-right">
 <img src="Assets/Ch01/desmos-graph-6-50168a.png" alt="">
-<figcaption><strong>Figure 1.2.</strong> Starting with a 1M HPO<sub>4</sub> solution, x=0 is 0 moles of HCL added. As you start to increase Mol of HCl added the pH goes down as you would expect, but very slowly around the pH value of 7.2+/-1 corresponding to the pKa of the relevant proton.</figcaption>
+<figcaption><strong>Figure 1.2.</strong> Starting with a 1M HPO<sub>4</sub> solution, x=0 is 0 moles of HCl added. As you start to increase the moles of HCl added, the pH goes down, as you would expect, but very slowly around the pH value of 7.2+/-1 corresponding to the pKa of the relevant proton.</figcaption>
 </figure>
 
-($\text{H}_2\text{PO}_4^- / \text{HPO}_4^{2-}$, $pK_a = 7.2$), is the relevant proton here though since at biological pH, the other protons are either basically completely gone or completely attached. The pKa of the second proton, 7.2, is right at biological neutral (pH=7.4) so is a useful buffer on its own without any of the fancy footwork we had to account for with the bicarbonate buffer system. To see how it works we can even model it using the Henderson-Hasselbalch. Let's assume we have a 1M solution of $\text{HPO}_{4}^{2-}$ and we add HCl to it while we monitor the pH. That equation would look like $\text{pH}=\text{pK}_a+\log{\frac{1\text{M}-[\text{HCl}]}{[\text{HCl}]}}$ which I've modeled in figure 1.2. Notice the green box, it's centered at $7.2\pm1$ pH unit. Notice how the pH barely changes in that region meaning the pH remains stable even though we're adding a significant amount of very strong acid!
+$\text{H}_2\text{PO}_4^- / \text{HPO}_4^{2-}$ ($pK_a = 7.2$) is the relevant proton here, though, since at biological pH, the other protons are either basically completely gone or completely attached. The pKa of the second proton, 7.2, is right at biological neutral (pH=7.4), so it is a useful buffer on its own without any of the fancy footwork we had to account for with the bicarbonate buffer system. To see how it works, we can even model it using the Henderson-Hasselbalch. Let's assume we have a 1M solution of $\text{HPO}_{4}^{2-}$ and we add HCl to it while we monitor the pH. That equation would look like $\text{pH}=\text{pK}_a+\log{\frac{1\text{M}-[\text{HCl}]}{[\text{HCl}]}}$, which I've modeled in Figure 1.2. Notice the green box: it's centered at $7.2\pm1$ pH unit. Notice how the pH barely changes in that region, meaning the pH remains stable even though we're adding a significant amount of very strong acid!
 
 ---
 
@@ -295,7 +295,7 @@ $$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_
 Normal blood pH: 7.35-7.45. Outside this range, the body is in trouble.
 
 **Acidosis** (pH < 7.35) can arise from:
-- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, 3-hydroxybutyrate, both weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
+- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate and 3-hydroxybutyrate, both weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
 - Lactic acidosis: excess lactate produced when oxygen-deprived tissues run glycolysis without oxygen (anaerobic glycolysis, covered in a later chapter)
 - Respiratory failure: $\text{CO}_2$ accumulates when lungs can't exhale it, driving blood pH down via the bicarbonate equilibrium
 
@@ -304,7 +304,7 @@ Normal blood pH: 7.35-7.45. Outside this range, the body is in trouble.
 - Vomiting: loss of gastric acid removes $\text{H}^+$ from the body
 - Certain diuretics (drugs that increase urine output) that cause loss of $\text{H}^+$
 
-Remember that protein function is sensitive to pH and because pH is a log scale, even very small changes represent large swings in $[\text{H}^{+}]$ so the range seems narrow, but it's 10 raised to that difference so it can be quite large. When in doubt, Henderson-Hasselbalch shall save you.
+Remember that protein function is sensitive to pH, and because pH is a log scale, even very small changes represent large swings in $[\text{H}^{+}]$, so the range seems narrow, but it's 10 raised to that difference, so it can be quite large. When in doubt, Henderson-Hasselbalch shall save you.
 
 ---
 
