@@ -117,17 +117,17 @@ Amino acids are linked into chains by **peptide bonds**, formed when the carboxy
 </figure>
 
 <figure class="fig-left">
-<img src="Assets/Ch02/molecule-1-0ebcc2.svg" alt="" width="240">
+<img src="Assets/Ch02/Protein-Stuff-1-79b28f.svg" alt="" width="240">
 <figcaption><strong>Figure 2.3</strong> Resonance of the peptide bond gives it partial double bond characteristics and so a peptide bond is planar.</figcaption>
 </figure>
 
 What makes the peptide bond remarkable is its partial double-bond character. Resonance delocalization allows the nitrogen's lone pair to be shared with the adjacent carbonyl carbon, which gives the C-N bond about 40% double-bond character. The consequence is that the six atoms involved in the peptide bond unit ($\text{C}_\alpha-\text{CO}-\text{NH}-\text{C}_\alpha$) are locked into a single plane. Rotation around the peptide bond itself is severely restricted.
 
-This has a structural implication that cannot be overstated: the rigid planarity of the peptide bond limits where the backbone can go. The only free rotations in the backbone are around the bond from the alpha-carbon to the nitrogen (the phi angle, $\phi$) and from the alpha-carbon to the carbonyl carbon (the psi angle, $\psi$). Not all combinations of phi and psi are sterically allowed, and the handful that are turn out to account for the entire catalogue of secondary structure. We will map them explicitly when we get there.
+This has a structural implication that cannot be overstated: the rigid planarity of the peptide bond limits where the backbone can go. The only free rotations in the backbone are around the bond from the alpha-carbon to the nitrogen (the phi angle, $\phi$) and from the alpha-carbon to the carbonyl carbon (the psi angle, $\psi$), see Fig 2.3. Not all combinations of phi and psi are sterically allowed, and the handful that are turn out to account for the entire catalog of secondary structure.
 
-Peptide bonds exist almost exclusively in the *trans* configuration, with the two alpha-carbons on opposite sides of the C-N bond. The *cis* configuration places the side chains of adjacent residues close together, which creates steric clash that costs roughly 8 kJ/mol. The exception is proline, where *cis* and *trans* isomers are nearly equal in energy because proline's cyclic structure creates steric strain in both configurations.
+Because the peptide bond is partial double it can be *cis* or *trans*, though as it happens virtually every peptide bond is in the *trans* configuration, with the two alpha-carbons on opposite sides of the C-N bond. The *cis* configuration places the side chains of adjacent residues close together, which creates steric clash that costs roughly 8 kJ/mol. The exception is proline, where *cis* and *trans* isomers are nearly equal in energy because proline's cyclic structure creates steric strain in both configurations anyway.
 
-The chain always has a free amino group at one end (the **N-terminus**) and a free carboxyl group at the other (the **C-terminus**). By convention, sequences are written and numbered from N to C.
+The chain always has a free amino group at one end (the **N-terminus**) and a free carboxyl group at the other (the **C-terminus**). By convention, sequences are written and numbered from N to C. Notice that while each amino acid will have at least two ionizable groups (the carboxyl and amino groups), once they're in a peptide bond, they are no longer ionizable. As an example in Fig 2.3, there are two amino acid residues shown. On their own they would have 4 ionizable groups between them but once the dipeptide shown in 2.3 is formed there are now only 2 ionizable gropus, the terminal carboxyl and amino groups.
 
 ### The Twenty Amino Acids
 
