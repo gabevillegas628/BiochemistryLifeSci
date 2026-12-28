@@ -46,13 +46,13 @@ The collective power of hydrogen bonds is easy to underestimate. A typical prote
 
 ### Ionic Interactions
 
-I'm sure we've all had that friend. Opposites attract. While the mechanism of Human attaction maybe hoplessely complex and well beyond the scope of this course, we must not lose sight of the fact that we're scientists! We quanitfy things and luckliy for us there exists a very simple way to quantify the attractive force between two oppositely charged entities. When two oppositely charged groups are in close proximity, they form a **salt bridge**, contributing 4 to 80 kJ/mol depending on the local environment. You can use this figure with your signifcant other, that's a a free one on me, I imageine a dinner out is worth at least 60 kJ/mol and you have to figure each of you weigh at least 200kg ombined so that's quite a bit of attractive force... This may be more applicable in the Spring semester than in the fall but there we have it.
+I'm sure we've all had that friend. Opposites attract. While the mechanism of human attraction may be hopelessly complex and well beyond the scope of this course, we must not lose sight of the fact that we're scientists! We quantify things, and luckily for us, there exists a very simple way to quantify the attractive force between two oppositely charged entities. When two oppositely charged groups are in close proximity, they form a **salt bridge**, contributing 4 to 80 kJ/mol depending on the local environment. You can use this figure with your significant other; that's a free one on me. I imagine a dinner out is worth at least 60 kJ/mol, and you have to figure the two of you weigh at least 200 kg combined, so that's quite a bit of attractive force... This may be more applicable in the spring semester than in the fall, but there we have it.
 
-Continuing on with my hamfisted analogy, the magnitude of attarction (or repulsioin should we be unluckly) is inversely proportional to distance. The closer we are the greater the effect (attractive or repulsive) and is given (thankfully) by a very simple equation
+Continuing on with my hamfisted analogy, the magnitude of attraction (or repulsion, should we be unlucky) is inversely proportional to distance. The closer we are, the greater the effect (attractive or repulsive), and it is given (thankfully) by a very simple equation:
 
 $$\text{E}=\text{k}\frac{q_{1}q_{2}}{\text{D}\cdot r}$$
 
-Where $\text{k}=1389$ the charge values (q) are in charge units (i.ei. $\text{Na}^{+}=+1; \text{Cl}^{-}=-1$) and r is the distance between the charges **in Å.** Using these constants the value of E will be in $\frac{\text{kJ}}{\text{mol}}$.
+Where $\text{k}=1389$, the charge values (q) are in charge units (i.e., $\text{Na}^{+}=+1; \text{Cl}^{-}=-1$), and r is the distance between the charges **in Å.** Using these constants, the value of E will be in $\frac{\text{kJ}}{\text{mol}}$.
 
 ### Hydrophobic Interactions
 
