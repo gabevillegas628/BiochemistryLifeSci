@@ -118,7 +118,7 @@ That's the value in a table. Inside a cell, the actual $\Delta G$ of ATP hydroly
 
 To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force and since the "end" of the process looks the same as the "start" of it the change in energy is 0. If the concentration of ATP, ADP and Pi ever reached equilibrium, they would no longer be able to power reactions for reasons we'll see later in this chapter.
 
-The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to be a non-spontaneous process at STP be spontaneous under non-STP conditions.
+The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to make a non-spontaneous process under standard conditions be spontaneous at cellcular conditions.
 
 This is why the cell's energy economy depends so critically on maintaining metabolic flux. It isn't just that ATP hydrolysis has a favorable $\Delta G^{\circ'}$. The cell actively maintains conditions that make the actual $\Delta G$ even more favorable. The moment you stop replenishing ATP (stop eating, stop breathing), those ratios collapse toward equilibrium, and the thermodynamic driving force for cellular work vanishes.
 
@@ -244,7 +244,7 @@ If $\text{pH}=\text{pK}_{a}$ then $10^{\text{pH-pK}_{a}}=1$ which means by defau
 
 The $pK_a$ values listed in any table are measured in dilute aqueous solution, where the only environment around the ionizable group is water. Treat those numbers as baselines, not constants. The actual $pK_a$ of a group depends on its local chemical environment, and that environment can shift the apparent $pK_a$ by several units.
 
-You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bond, destabilizing the protonated form and making it easier to lose the proton.
+You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bonds, spreading out the negative charge on the conjugate base $\text{A}^{-}$). That makes the deprotonated form more stable, so it's easier to lose the proton.
 
 The same logic applies through space, via electrostatics. A nearby positive charge destabilizes a protonated (also positively charged) group, because like charges repel. That repulsion makes it thermodynamically easier for the group to give up its proton, which lowers its apparent $pK_a$. Why does the $\text{pK}_{a}$ go down? Because it's easier to lose the proton so the weak acid acts as if it's a slightly stronger acid so the $\text{pK}_{a}^{app}$ goes down. A nearby negative charge does the opposite: it stabilizes the protonated form through electrostatic attraction, making it harder to deprotonate, which raises the apparent $pK_a$.
 
@@ -300,7 +300,7 @@ Normal blood pH: 7.35-7.45. Outside this range, the body is in trouble.
 - Respiratory failure: $\text{CO}_2$ accumulates when lungs can't exhale it, driving blood pH down via the bicarbonate equilibrium
 
 **Alkalosis** (pH > 7.45) can arise from:
-- Hyperventilation: blowing off too much $\text{CO}_2$, pulling the bicarbonate equilibrium toward $\text{HCO}_3^-$ formation and reducing $[\text{H}^+]$
+- Hyperventilation: blowing off too much $\text{CO}_{2}$, pulling the bicarbonate equilibrium back toward $\text{CO}_{2}$, which uses up $\text{H}^{+}$ and raises pH
 - Vomiting: loss of gastric acid removes $\text{H}^+$ from the body
 - Certain diuretics (drugs that increase urine output) that cause loss of $\text{H}^+$
 
