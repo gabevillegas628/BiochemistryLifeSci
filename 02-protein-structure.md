@@ -46,11 +46,13 @@ The collective power of hydrogen bonds is easy to underestimate. A typical prote
 
 ### Ionic Interactions
 
-Oppositely charged groups attract each other electrostatically. In proteins, the relevant charged groups are the ionizable side chains discussed in Chapter 1: positively charged lysine, arginine, and histidine; negatively charged aspartate and glutamate. When two oppositely charged side chains are in close proximity, they form a **salt bridge**, contributing 4 to 80 kJ/mol depending on the local environment.
+I'm sure we've all had that friend. Opposites attract. While the mechanism of Human attaction maybe hoplessely complex and well beyond the scope of this course, we must not lose sight of the fact that we're scientists! We quanitfy things and luckliy for us there exists a very simple way to quantify the attractive force between two oppositely charged entities. When two oppositely charged groups are in close proximity, they form a **salt bridge**, contributing 4 to 80 kJ/mol depending on the local environment. You can use this figure with your signifcant other, that's a a free one on me, I imageine a dinner out is worth at least 60 kJ/mol and you have to figure each of you weigh at least 200kg ombined so that's quite a bit of attractive force... This may be more applicable in the Spring semester than in the fall but there we have it.
 
-That range is large because ionic interaction strength depends critically on the local dielectric constant. Water has a high dielectric constant (it shields charges from each other), so ionic interactions at the protein surface, where residues are in contact with water, are relatively weak. Inside the hydrophobic core, the dielectric constant is much lower, so any ionic interaction that forms there is much stronger. This is also why burying a charged residue in the hydrophobic core without a counterion is destabilizing: the charge is no longer shielded by water, and the electrostatic energy is enormously unfavorable.
+Continuing on with my hamfisted analogy, the magnitude of attarction (or repulsioin should we be unluckly) is inversely proportional to distance. The closer we are the greater the effect (attractive or repulsive) and is given (thankfully) by a very simple equation
 
-Recall from Chapter 1 that charged state depends on pH. A salt bridge between Asp and Lys exists only if Asp is deprotonated and Lys is protonated, which is true at physiological pH for both. Changing the pH, or altering the local electrostatic environment enough to shift a side chain's apparent pKa, can break a salt bridge and destabilize the protein. This is one reason why extreme pH denatures proteins.
+$$\text{E}=\text{k}\frac{q_{1}q_{2}}{\text{D}\cdot r}$$
+
+Where $\text{k}=1389$ the charge values (q) are in charge units (i.ei. $\text{Na}^{+}=+1; \text{Cl}^{-}=-1$) and r is the distance between the charges **in Å.** Using these constants the value of E will be in $\frac{\text{kJ}}{\text{mol}}$.
 
 ### Hydrophobic Interactions
 
