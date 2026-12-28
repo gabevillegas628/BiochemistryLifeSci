@@ -172,7 +172,7 @@ Rather than listing all twenty alphabetically, which is how every student memori
 
 **Serine (Ser, S) and Threonine (Thr, T):** Both carry a hydroxyl group: the side chain is a small alcohol. Both can hydrogen bond, and both are common sites of **phosphorylation** by protein **kinases** (covered in a later chapter on signal transduction). Because their hydroxyl groups are good nucleophiles at physiological pH, serine and threonine frequently appear in enzyme active sites.
 
-**Cysteine (Cys, C):** The sulfhydryl group (-SH) makes cysteine chemically unusual. In reducing environments (the cytoplasm), cysteine exists as the free thiol. In oxidizing environments (the endoplasmic reticulum, an organelle where secreted proteins are processed and folded, and the extracellular space), two cysteine residues can be oxidized to form a disulfide bond (-S-S-). Disulfide bonds dramatically stabilize proteins that are secreted from cells and must function in environments less controlled than the cytoplasm. Cysteine is also a nucleophile and metal-binding ligand in many enzyme active sites.
+**Cysteine (Cys, C):** The sulfhydryl group (-SH) makes cysteine chemically unusual. In reducing environments (the cytoplasm), cysteine exists as the free thiol (-SH). In oxidizing environments (the endoplasmic reticulum, an organelle where secreted proteins are processed and folded, and the extracellular space), two cysteine residues can be oxidized to form a disulfide bond (-S-S-). Disulfide bonds dramatically stabilize proteins that are secreted from cells and must function in environments less controlled than the cytoplasm. Cysteine is also a nucleophile and metal-binding ligand in many enzyme active sites.
 
 **Asparagine (Asn, N) and Glutamine (Gln, Q):** Both carry amide groups, which can donate and accept hydrogen bonds but do not ionize at any physiological pH. Asparagine and glutamine are common sites of **glycosylation** (attachment of carbohydrate chains), particularly on extracellular proteins. They can be thought of as the non-ionizing versions of aspartate and glutamate.
 
@@ -196,7 +196,7 @@ The Henderson-Hasselbalch equation applies directly:
 
 $$\text{pH} = pK_a + \log\frac{[A^-]}{[HA]}$$
 
-Given a side chain's apparent pKa and the local pH, you can determine its protonation state. The entire logic from Chapter 1 transfers here intact. What changes in proteins is that the pKa is not the textbook value; it is whatever the local environment has shifted it to. This is one of the central ways enzymes achieve their catalytic power: by precisely arranging side chains to create unusual charge states that could not exist in free solution.
+Given a side chain's apparent pKa and the local pH, you can determine its protonation state. The entire logic from Chapter 1 transfers here intact. What changes in proteins is that the pKa is usually not the free solution value value since their environment can vary so wildly, but the standard values are a useful measure still since it can tell you the rough properties (acidic or basic) of a given residue.
 
 **Reference table: all twenty amino acids**
 
