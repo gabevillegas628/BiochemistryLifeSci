@@ -118,7 +118,7 @@ That's the value in a table. Inside a cell, the actual $\Delta G$ of ATP hydroly
 
 To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force and since the "end" of the process looks the same as the "start" of it the change in energy is 0. If the concentration of ATP, ADP and Pi ever reached equilibrium, they would no longer be able to power reactions for reasons we'll see later in this chapter.
 
-The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to make a non-spontaneous process under standard conditions be spontaneous at cellcular conditions.
+The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to make a non-spontaneous process under standard conditions be spontaneous at cellular conditions.
 
 This is why the cell's energy economy depends so critically on maintaining metabolic flux. It isn't just that ATP hydrolysis has a favorable $\Delta G^{\circ'}$. The cell actively maintains conditions that make the actual $\Delta G$ even more favorable. The moment you stop replenishing ATP (stop eating, stop breathing), those ratios collapse toward equilibrium, and the thermodynamic driving force for cellular work vanishes.
 
@@ -244,7 +244,7 @@ If $\text{pH}=\text{pK}_{a}$ then $10^{\text{pH-pK}_{a}}=1$ which means by defau
 
 The $pK_a$ values listed in any table are measured in dilute aqueous solution, where the only environment around the ionizable group is water. Treat those numbers as baselines, not constants. The actual $pK_a$ of a group depends on its local chemical environment, and that environment can shift the apparent $pK_a$ by several units.
 
-You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bonds, spreading out the negative charge on the conjugate base $\text{A}^{-}$). That makes the deprotonated form more stable, so it's easier to lose the proton.
+You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bonds, spreading out the negative charge on the conjugate base ($\text{A}^{-}$). That makes the deprotonated form more stable, so it's easier to lose the proton.
 
 The same logic applies through space, via electrostatics. A nearby positive charge destabilizes a protonated (also positively charged) group, because like charges repel. That repulsion makes it thermodynamically easier for the group to give up its proton, which lowers its apparent $pK_a$. Why does the $\text{pK}_{a}$ go down? Because it's easier to lose the proton so the weak acid acts as if it's a slightly stronger acid so the $\text{pK}_{a}^{app}$ goes down. A nearby negative charge does the opposite: it stabilizes the protonated form through electrostatic attraction, making it harder to deprotonate, which raises the apparent $pK_a$.
 
@@ -525,14 +525,12 @@ A medicinal chemist synthesizes a drug that strongly inhibits an enzyme with $\D
 ## References
 
 1. Berg JM, Tymoczko JL, Gatto GJ, Stryer L. *Biochemistry*, 9th ed. W.H. Freeman; 2019.
-2. Nelson DL, Cox MM. *Lehninger Principles of Biochemistry*, 8th ed. W.H. Freeman; 2021.
+2. Nelson DL, Cox MM, Hoskins AA. *Lehninger Principles of Biochemistry*, 8th ed. W.H. Freeman; 2021.
 3. Atkins P, de Paula J. *Physical Chemistry for the Life Sciences*, 2nd ed. Oxford University Press; 2011.
 4. Grundlingh J, Dargan PI, El-Zanfaly M, Wood DM. 2,4-Dinitrophenol (DNP): a weight loss agent with significant acute toxicity and risk of death. *J Med Toxicol*. 2011;7(3):205–212. doi:10.1007/s13181-011-0162-6
 5. Miranda EJ, McIntyre IM, Parker DR, Gary RD, Logan BK. Two deaths attributed to the use of 2,4-dinitrophenol. *J Anal Toxicol*. 2006;30(3):219–222. doi:10.1093/jat/30.3.219
 6. Nicholls DG, Ferguson SJ. *Bioenergetics 4*. Academic Press; 2013. [Standard reference for oxidative phosphorylation and uncoupling.]
-7. Alberty RA. Thermodynamics of biochemical reactions at specified pH. *J Biol Chem*. 2005;280(39):33142–33150. doi:10.1074/jbc.M502115200
-8. Hammes GG. Multiple conformational changes in enzyme catalysis. *Biochemistry*. 2002;41(26):8221–8228. doi:10.1021/bi0260839
-9. Rawn JD. *Biochemistry*. Neil Patterson; 1989. [Classic treatment of the bicarbonate buffer system and acid–base physiology.]
-10. Stewart PA. Modern quantitative acid-base chemistry. *Can J Physiol Pharmacol*. 1983;61(12):1444–1461. doi:10.1139/y83-207
-11. Davenport HW. *The ABC of Acid-Base Chemistry*, 6th ed. University of Chicago Press; 1974. [Foundational treatment of Henderson–Hasselbalch applied to clinical acid–base balance.]
-12. de Bold AJ. Atrial natriuretic factor: a hormone produced by the heart. *Science*. 1985;230(4727):767–770. [Context: pH homeostasis and its systemic hormonal regulation.]
+7. Alberty RA. *Thermodynamics of Biochemical Reactions*. Wiley-Interscience; 2003. doi:10.1002/0471332607
+8. Stewart PA. Modern quantitative acid-base chemistry. *Can J Physiol Pharmacol*. 1983;61(12):1444–1461. doi:10.1139/y83-207
+9. Davenport HW. *The ABC of Acid-Base Chemistry*, 6th ed. University of Chicago Press; 1974. [Foundational treatment of Henderson–Hasselbalch applied to clinical acid–base balance.]
+10. Hamm LL, Nakhoul N, Hering-Smith KS. Acid-base homeostasis. *Clin J Am Soc Nephrol*. 2015;10(12):2232–2242. doi:10.2215/CJN.07400715
