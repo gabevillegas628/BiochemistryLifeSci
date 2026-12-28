@@ -96,7 +96,7 @@ Everything else in this chapter is an elaboration of how these forces cooperate 
 
 <figure class="fig-left">
 <img src="Assets/Ch02/aminoacid-db97eb.png" alt="" width="240">
-<figcaption><strong>Figure 2.5: The general structure for an α-amino acid</strong></figcaption>
+<figcaption><strong>Figure 2.1: The general structure for an α-amino acid</strong></figcaption>
 </figure>
 
 An amino acid is more correctly and $\alpha$-amino carboxylic accid with the general structure shown in figure 2.1. Every amino acid shares the same core: a central **alpha-carbon** bonded to four groups at pH 7: an amino group ($-\text{NH}_{3}^{+}$), a carboxyl group ($-\text{COO}^{-}$), a hydrogen atom, and a variable **side chain** (also called the R group). The side chain is what makes each amino acid chemically distinct. In the twenty standard amino acids found in proteins, the R group ranges from a single hydrogen atom (glycine) to a large aromatic ring system (tryptophan).
@@ -111,7 +111,17 @@ An aside: why are all amino acids in proteins the L-configuration? This is one o
 
 Amino acids are linked into chains by **peptide bonds**, formed when the carboxyl group of one amino acid reacts with the amino group of the next in a condensation reaction that releases water. The resulting chain is a **polypeptide**.
 
-What makes the peptide bond remarkable is its partial double-bond character. Resonance delocalization allows the nitrogen's lone pair to be shared with the adjacent carbonyl carbon, which gives the C-N bond about 40% double-bond character. The consequence is that the six atoms involved in the peptide bond unit ($C_\alpha-CO-NH-C_\alpha$) are locked into a single plane. Rotation around the peptide bond itself is severely restricted.
+<figure>
+<img src="Assets/Ch02/molecule-1106af.svg" alt="">
+<figcaption><strong>Figure 2.2</strong> Peptide bond formation</figcaption>
+</figure>
+
+<figure class="fig-left">
+<img src="Assets/Ch02/molecule-1-0ebcc2.svg" alt="" width="240">
+<figcaption><strong>Figure 2.3</strong> Resonance of the peptide bond gives it partial double bond characteristics and so a peptide bond is planar.</figcaption>
+</figure>
+
+What makes the peptide bond remarkable is its partial double-bond character. Resonance delocalization allows the nitrogen's lone pair to be shared with the adjacent carbonyl carbon, which gives the C-N bond about 40% double-bond character. The consequence is that the six atoms involved in the peptide bond unit ($\text{C}_\alpha-\text{CO}-\text{NH}-\text{C}_\alpha$) are locked into a single plane. Rotation around the peptide bond itself is severely restricted.
 
 This has a structural implication that cannot be overstated: the rigid planarity of the peptide bond limits where the backbone can go. The only free rotations in the backbone are around the bond from the alpha-carbon to the nitrogen (the phi angle, $\phi$) and from the alpha-carbon to the carbonyl carbon (the psi angle, $\psi$). Not all combinations of phi and psi are sterically allowed, and the handful that are turn out to account for the entire catalogue of secondary structure. We will map them explicitly when we get there.
 
@@ -121,15 +131,20 @@ The chain always has a free amino group at one end (the **N-terminus**) and a fr
 
 ### The Twenty Amino Acids
 
-Rather than listing all twenty alphabetically, which is how every student memorizes them and forgets them by the next week, we group them by side chain chemistry. The chemistry of the side chain determines where an amino acid ends up in a folded protein, how it behaves at physiological pH, and what role it can play in enzymatic catalysis.
+Rather than listing all twenty alphabetically, which is how every student memorizes them and forgets them by the next week, we group them by side chain chemistry. The chemistry of the side chain determines where an amino acid ends up in a folded protein, how it behaves at physiological pH, and what role it can play.
 
-#### Nonpolar and Aliphatic
+<figure>
+<img src="Assets/Ch02/ProteinogenicAminoAcids-38c6e3.svg" alt="">
+<figcaption><strong>Figure 2.3: The twenty common amino acids grouped by properties</strong> Credit: By TungstenEinsteinium - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/117005436</figcaption>
+</figure>
 
-**Glycine (Gly, G):** The smallest amino acid; its side chain is a single hydrogen atom. Because glycine has no real side chain, it has the most conformational flexibility of any amino acid. It is also the only amino acid that is not chiral. Glycine is found wherever the backbone needs to make a tight turn that would be sterically blocked by any larger side chain.
+#### Nonpolar/Hydrophobic
 
-**Alanine (Ala, A):** A methyl group. Small, nonpolar, and ubiquitous. Alanine is the default nonpolar residue; when protein chemists want to eliminate a side chain without dramatically changing the backbone, they often substitute alanine.
+**Glycine (Gly, G):** The smallest amino acid; its side chain is a single hydrogen atom. Because glycine has no real side chain, it has the most conformational flexibility of any amino acid. It is also the only amino acid that is not chiral since the alpha carbon is a methylene ($-\text{CH}_{2}-$). Glycine is found wherever the backbone needs to make a tight turn that would be sterically blocked by any larger side chain.
 
-**Valine (Val, V), Leucine (Leu, L), Isoleucine (Ile, I):** Branched aliphatic chains of increasing size. All three are strongly hydrophobic and are the primary residents of the hydrophobic core. Leucine is the most commonly occurring amino acid in protein cores. Valine is the amino acid that replaces glutamate in sickle hemoglobin; its hydrophobicity is the entire problem.
+**Alanine (Ala, A):** A methyl group. Small, nonpolar, and ubiquitous. Alanine is the "default" nonpolar residue; when protein chemists want to eliminate a side chain without dramatically changing the backbone, they often substitute alanine since it's relatively stable and boring.
+
+**Valine (Val, V), Leucine (Leu, L), Isoleucine (Ile, I):** Branched aliphatic chains of increasing size. All three are strongly hydrophobic and are the primary residents of the hydrophobic core. Leucine is the most commonly occurring amino acid in protein cores. Valine is the amino acid that replaces glutamate in sickle hemoglobin; its hydrophobicity is the entire problem as we'll see.
 
 **Proline (Pro, P):** Unique in that its side chain loops back and forms a covalent bond with the backbone nitrogen, incorporating the nitrogen into a five-membered ring. The result is that proline has no backbone N-H group and therefore cannot donate a hydrogen bond from the backbone. That missing hydrogen bond is the main reason proline is scarce inside alpha helices and beta sheets. The ring also constrains the phi angle and puts a fixed kink in the chain. Proline is a helix breaker and a chain-direction changer. It is commonly found at the end of helices and at turns between secondary structure elements.
 
