@@ -118,7 +118,7 @@ That's the value in a table. Inside a cell, the actual $\Delta G$ of ATP hydroly
 
 To see why that matters, consider the limiting case. At equilibrium, $\Delta G = 0$ by definition: the reaction has no thermodynamic driving force and since the "end" of the process looks the same as the "start" of it the change in energy is 0. If the concentration of ATP, ADP and Pi ever reached equilibrium, they would no longer be able to power reactions for reasons we'll see later in this chapter.
 
-The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to be a non-spontaneous process at STP be spontaneous under non-STP conditions.
+The cell avoids this by never letting the system reach equilibrium. Cells maintain the ATP/ADP ratio far above its equilibrium value, keeping [ATP] high and [ADP] and [$\text{P}_\text{i}$] low. Look at the concentration term: $RT\ln([\text{products}]/[\text{reactants}])$. When products are scarce relative to reactants, that ratio is less than one, its log is negative, and the correction term drives $\Delta G$ further negative. Interestingly the same phenomenon can be used to make a non-spontaneous process under standard conditions be spontaneous at cellcular conditions.
 
 This is why the cell's energy economy depends so critically on maintaining metabolic flux. It isn't just that ATP hydrolysis has a favorable $\Delta G^{\circ'}$. The cell actively maintains conditions that make the actual $\Delta G$ even more favorable. The moment you stop replenishing ATP (stop eating, stop breathing), those ratios collapse toward equilibrium, and the thermodynamic driving force for cellular work vanishes.
 
@@ -150,7 +150,7 @@ The net $\Delta G^{\circ\prime}$ is negative. The reaction proceeds. The favorab
 
 The requirement for coupling to work are important since just writing them down on the paper and calling it coupled doesn't do anything: the reactions must be **mechanistically linked**, not just written on the same line. "Mechanistically linked" means they share a chemical intermediate, a molecule that is a product of one reaction and a reactant in the next or coupled via an enzyme. For example Pyruvate carboxylase uses ATP energy to convert Pyruvate to Oxaloacetate even though none of the intermediates from ATP hydrolysis are used in the carboxylation of Pyr to OAA, instead the energy is captured by the enzyme directly and used rather than passing through an intermediate. Back to the glucose example, that intermediate is the phosphate group itself: ATP donates it directly to glucose in a single enzymatic step catalyzed by Hexokinase. The phosphate doesn't float free into solution and then happen to land on glucose; it is physically handed off within the enzyme's active site. That shared intermediate is what makes the math legitimate. Without it, you're just adding two unrelated reactions on paper and pretending the sum means something.
 
-This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force and the result of adding up all the 10 reactions is just one process which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
+This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force and the result of adding up all the 10 reactions is just one process which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}+2\text{H}^{+}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
 
 This is the logic of the entire cellular energy economy. ATP hydrolysis is the favorable reaction that drives almost everything unfavorable: ion transport against gradients, biosynthesis of macromolecules, mechanical work of muscle contraction.
 
@@ -210,7 +210,7 @@ Just like pH, we take the negative log:
 
 $$pK_a = -\log K_a$$
 
-Small $pK_a$ = strong acid since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason and so it barely dissociated at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (it's $K_{a}=1.08\times 10^{-5}$).
+Small $pK_a$ = strong acid since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason and so it barely dissociated at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (it's $K_{a}=1.78\times 10^{-5}$).
 
 The key question $pK_a$ answers really pretty simple: **at a given pH, is this molecule protonated or not?** In order to actually answer it though we need to take a look at the Henderson-Hasselbalch equation.
 
@@ -244,7 +244,7 @@ If $\text{pH}=\text{pK}_{a}$ then $10^{\text{pH-pK}_{a}}=1$ which means by defau
 
 The $pK_a$ values listed in any table are measured in dilute aqueous solution, where the only environment around the ionizable group is water. Treat those numbers as baselines, not constants. The actual $pK_a$ of a group depends on its local chemical environment, and that environment can shift the apparent $pK_a$ by several units.
 
-You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bond, destabilizing the protonated form and making it easier to lose the proton.
+You already know one reason for this from organic chemistry (hopefully?). Chloroacetic acid ($pK_a = 2.86$) is a stronger acid than acetic acid ($pK_a = 4.75$) because the electronegative chlorine withdraws electron density through the bonds, spreading out the negative charge on the conjugate base $\text{A}^{-}$). That makes the deprotonated form more stable, so it's easier to lose the proton.
 
 The same logic applies through space, via electrostatics. A nearby positive charge destabilizes a protonated (also positively charged) group, because like charges repel. That repulsion makes it thermodynamically easier for the group to give up its proton, which lowers its apparent $pK_a$. Why does the $\text{pK}_{a}$ go down? Because it's easier to lose the proton so the weak acid acts as if it's a slightly stronger acid so the $\text{pK}_{a}^{app}$ goes down. A nearby negative charge does the opposite: it stabilizes the protonated form through electrostatic attraction, making it harder to deprotonate, which raises the apparent $pK_a$.
 
@@ -295,12 +295,12 @@ $$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_
 Normal blood pH: 7.35-7.45. Outside this range, the body is in trouble.
 
 **Acidosis** (pH < 7.35) can arise from:
-- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, 3-hydroxybutyrate, and acetone, all weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
+- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, 3-hydroxybutyrate, both weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
 - Lactic acidosis: excess lactate produced when oxygen-deprived tissues run glycolysis without oxygen (anaerobic glycolysis, covered in a later chapter)
 - Respiratory failure: $\text{CO}_2$ accumulates when lungs can't exhale it, driving blood pH down via the bicarbonate equilibrium
 
 **Alkalosis** (pH > 7.45) can arise from:
-- Hyperventilation: blowing off too much $\text{CO}_2$, pulling the bicarbonate equilibrium toward $\text{HCO}_3^-$ formation and reducing $[\text{H}^+]$
+- Hyperventilation: blowing off too much $\text{CO}_{2}$, pulling the bicarbonate equilibrium back toward $\text{CO}_{2}$, which uses up $\text{H}^{+}$ and raises pH
 - Vomiting: loss of gastric acid removes $\text{H}^+$ from the body
 - Certain diuretics (drugs that increase urine output) that cause loss of $\text{H}^+$
 
