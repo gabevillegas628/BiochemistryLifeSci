@@ -150,7 +150,7 @@ The net $\Delta G^{\circ\prime}$ is negative. The reaction proceeds. The favorab
 
 The requirement for coupling to work are important since just writing them down on the paper and calling it coupled doesn't do anything: the reactions must be **mechanistically linked**, not just written on the same line. "Mechanistically linked" means they share a chemical intermediate, a molecule that is a product of one reaction and a reactant in the next or coupled via an enzyme. For example Pyruvate carboxylase uses ATP energy to convert Pyruvate to Oxaloacetate even though none of the intermediates from ATP hydrolysis are used in the carboxylation of Pyr to OAA, instead the energy is captured by the enzyme directly and used rather than passing through an intermediate. Back to the glucose example, that intermediate is the phosphate group itself: ATP donates it directly to glucose in a single enzymatic step catalyzed by Hexokinase. The phosphate doesn't float free into solution and then happen to land on glucose; it is physically handed off within the enzyme's active site. That shared intermediate is what makes the math legitimate. Without it, you're just adding two unrelated reactions on paper and pretending the sum means something.
 
-This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force and the result of adding up all the 10 reactions is just one process which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
+This principle scales up into entire pathways. Glycolysis, for example, is ten sequential reactions, each coupled to the next through shared intermediates: the product of reaction 1 is the substrate for reaction 2, and so on down the line. Thermodynamically, you can treat the whole pathway as one coupled system, summing all ten $\Delta G$ values to get the net driving force and the result of adding up all the 10 reactions is just one process which you've probably already seen if you've been studying for the MCAT: $\text{Glc} + 2\text{ADP} + 2\text{P}_i + 2\text{NAD}^+ \rightarrow 2\text{Pyr} + 2\text{NADH} + 2\text{ATP} + 2\text{H}_2\text{O}+2\text{H}^{+}$. The pathway functions like a single elaborate enzyme that converts glucose to pyruvate, even though it's actually ten different enzymes running in sequence.
 
 This is the logic of the entire cellular energy economy. ATP hydrolysis is the favorable reaction that drives almost everything unfavorable: ion transport against gradients, biosynthesis of macromolecules, mechanical work of muscle contraction.
 
@@ -210,7 +210,7 @@ Just like pH, we take the negative log:
 
 $$pK_a = -\log K_a$$
 
-Small $pK_a$ = strong acid since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason and so it barely dissociated at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (it's $K_{a}=1.08\times 10^{-5}$).
+Small $pK_a$ = strong acid since that means that $K_{a}$ was very large. High $pK_a$ = weak acid for the opposite reason and so it barely dissociated at all. Hydrochloric acid has a $pK_a$ of about $-7$; it's essentially fully dissociated in water. Acetic acid has $pK_a = 4.75$ (it's $K_{a}=1.78\times 10^{-5}$).
 
 The key question $pK_a$ answers really pretty simple: **at a given pH, is this molecule protonated or not?** In order to actually answer it though we need to take a look at the Henderson-Hasselbalch equation.
 
@@ -295,7 +295,7 @@ $$\mathrm{H_3PO_4} \xrightleftharpoons{\mathrm{p}K_{a1}\,=\,2.15} \mathrm{H_2PO_
 Normal blood pH: 7.35-7.45. Outside this range, the body is in trouble.
 
 **Acidosis** (pH < 7.35) can arise from:
-- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, 3-hydroxybutyrate, and acetone, all weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
+- Diabetic ketoacidosis: accumulation of ketone bodies (acetoacetate, 3-hydroxybutyrate, both weak acids produced from fat breakdown when glucose is unavailable; covered in a later chapter) in uncontrolled diabetes
 - Lactic acidosis: excess lactate produced when oxygen-deprived tissues run glycolysis without oxygen (anaerobic glycolysis, covered in a later chapter)
 - Respiratory failure: $\text{CO}_2$ accumulates when lungs can't exhale it, driving blood pH down via the bicarbonate equilibrium
 
