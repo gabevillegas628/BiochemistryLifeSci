@@ -64,9 +64,9 @@ Now bring those two non-polar molecules really close together, close enough that
 
 ### Van der Waals Forces
 
-Van der Waals forces arise from transient, induced dipoles. Even electrically neutral atoms fluctuate in their electron distribution, and when two atoms are very close together, the fluctuating dipole in one induces a complementary dipole in the other, creating a weak, transient attractive interaction. Each individual van der Waals interaction is negligibly small: roughly 0.4 kJ/mol. But a folded protein contains thousands of such close contacts in its packed interior, and they add up.
+Van der Waals forces are one step removed from black magic. Imagine you have two completely neutral atoms near each other. Ostensibly there should be no attraction OR repulsion between them. Perfectly logical, no notes. However, we live in a world that thoroughly enjoys (apparently) making our lives more difficult. At any given instant, the electron distribution around an atom strays from "perfect", giving it a momentary dipole. That momentary dipole then induces a momentary dipole in any atom near enough to it, creating a tiny electrostatic attraction for an infinitesimal amount of time. It might sound insignificant, but given enough of these interactions you have something measurable.
 
-Van der Waals forces drop off rapidly with distance (as $r^{-6}$) and become repulsive at very short range when electron clouds overlap. This means they require precise geometric complementarity to be effective. The atoms have to be neither too far apart nor too close. This is why the hydrophobic core of a protein is not a loosely aggregated glob of nonpolar residues but a tightly packed, geometrically precise structure where every atom fits snugly against its neighbors. Van der Waals forces are responsible for that precision.
+How measurable? Each one is only worth about 0.4 to 4 kJ/mol, but a folded protein has thousands of them. The catch is distance: too far apart and the attraction vanishes (it falls off as \$1/r^6\$), too close and the electron clouds repel each other. So the atoms have to fit together snugly, which is why the inside of a protein is tightly packed and not a loose blob of grease.
 
 ### Summary
 
