@@ -135,7 +135,7 @@ Rather than listing all twenty alphabetically, which is how every student memori
 
 <figure>
 <img src="Assets/Ch02/ProteinogenicAminoAcids-38c6e3.svg" alt="">
-<figcaption><strong>Figure 2.3: The twenty common amino acids grouped by properties</strong> Credit: By TungstenEinsteinium - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/117005436</figcaption>
+<figcaption><strong>Figure 2.4: The twenty common amino acids grouped by properties</strong> Credit: By TungstenEinsteinium - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/Special:Redirect/page/117005436</figcaption>
 </figure>
 
 #### Nonpolar/Hydrophobic
@@ -229,63 +229,63 @@ Given a side chain's apparent pKa and the local pH, you can determine its proton
 
 ## Levels of Protein Structure
 
-The three-dimensional organization of a protein is described at four levels, each building on the one below.
+The three-dimensional organization of a protein is described at four levels, each building on the one below: Primary, secondar, tertiary, quartenary.
 
 ### Primary Structure
 
-A brief note on where protein sequences come from, because this chapter uses genetic vocabulary throughout. Each protein's amino acid sequence is determined by the gene that encodes it. The flow of information goes: DNA (the stored sequence in the nucleus) is copied into messenger RNA (mRNA), which is then read by the **ribosome**, a large molecular machine that synthesizes the protein. The ribosome reads the mRNA three nucleotides at a time; each three-nucleotide unit is a **codon**, and each codon specifies one amino acid. A mutation in the DNA changes a codon, which changes an amino acid in the protein. This course covers metabolism and protein biochemistry rather than molecular genetics in depth, but the connection is central to understanding how a single DNA change produces a disease like sickle cell anemia.
+<figure class="fig-left">
+<img src="Assets/Ch02/Aminoacids_table-532fe5.svg" alt="">
+<figcaption><strong>Figure 2.7.</strong> Genetic code wheel. Codon is read from inside to outside. Credit By Mouagip - Codons aminoacids table.png, Public Domain, https://commons.wikimedia.org/wiki/Special:Redirect/page/5986132</figcaption>
+</figure>
 
-The **primary structure** of a protein is its amino acid sequence, written from the N-terminus to the C-terminus. It is the only level of structure *directly* specified in the genetic code: each codon maps to one amino acid, and the ribosome strings them together in order. But "directly" is doing a lot of work in that sentence. As Anfinsen demonstrated, the primary sequence is sufficient to determine how a protein folds, which means all higher-order structure is ultimately encoded in DNA too, just indirectly, through the rules of chemistry and thermodynamics. AlphaFold (an AI system developed by DeepMind that predicts protein structure from sequence alone) made the same argument computationally: given only a sequence, it predicts structure with near-experimental accuracy. The gene encodes more than a string of amino acids; it encodes a shape. We just could not read it that way until recently.
+A brief note on where protein sequences come from, because this chapter uses genetic vocabulary throughout. Each protein's amino acid sequence is determined by the gene that encodes it. The flow of information goes: DNA (the stored sequence in the nucleus) is copied into messenger RNA (mRNA), which is then read by the **ribosome**, a large molecular machine that synthesizes the protein. The ribosome reads the mRNA three nucleotide chunks called **codons**, and each codon specifies one amino acid according to the chart shown in Fig 2.7. A mutation in the DNA changes a codon, which can change an amino acid in the protein, though not always, notice that most amino acids can be coded for by multiple codons. This course covers metabolism and protein biochemistry rather than molecular genetics in depth, but the connection is central to understanding how a single DNA change produces a disease like sickle cell anemia.
+
+The **primary structure** of a protein is its amino acid sequence, written from the N-terminus to the C-terminus (this is a convention which comes from the fact that proteins are synthesized in the cell in the N→C direction). It is the only level of structure *directly* specified in the genetic code: each codon maps to one amino acid, and the ribosome strings them together in order held together by peptide bonds. But "directly" is doing a lot of work in that sentence. One of the seminal experiments in biochemistry was published in 1973 by Christian B. Anfinsen which demonstrated that the amino acid sequence of a protein *alone* is sufficient to determine how a protein folds, which means all higher-order structure is ultimately encoded in DNA too, just indirectly. AlphaFold (an AI system developed by DeepMind that predicts protein structure from sequence alone) made the same argument computationally: given only a sequence, it predicts structure with near-experimental accuracy. We'll take a close look at Anfinsen's experiment in a bit.
 
 $$
 \underbrace{\text{H}_3\text{N}^{+}}_{\text{N-terminus}}-\overset{\substack{R_1 \\ |}}{C_\alpha} - CO - NH - \overset{\substack{R_2 \\ |}}{C_\alpha} - CO - NH - \cdots - NH - \overset{\substack{R_n \\ |}}{C_\alpha} - \underbrace{\text{COO}^{-}}_{\text{C-terminus}}
 $$
 
-<figure>
-<img src="Assets/Ch02/PeptideBond.svg" alt="Peptide bond formation">
-<figcaption><strong>Figure 2.1.</strong> Peptide bond formation. The carboxyl group of one amino acid condenses with the amino group of the next, releasing water.</figcaption>
-</figure>
-
-Primary structure is where the sickle cell mutation lives. In normal hemoglobin (HbA), position 6 of the beta chain reads: Val-His-Leu-Thr-Pro-**Glu**-Glu. In sickle hemoglobin (HbS), it reads: Val-His-Leu-Thr-Pro-**Val**-Glu. One substitution, position 6, glutamate to valine. Everything that follows from it, the polymerization, the sickling, the disease, is a consequence of that single change in primary structure.
+Primary structure is where the sickle cell mutation lives. In normal hemoglobin (HbA), position 6 of the $\beta$ chain reads: VHLTPEE (if you can't read that, you need to practice your single letter codes more. Sickle cell disease ocurrs when the *HBB* gene which codes for $\beta$ globin acquires one single A>T mutation. This changes the 6th codon from CAC which codes for glutamate to CTC which codes for valine. The resulting amino acid sequence is then VHLTPVE. A mutation like this is written as "E6V" meanint an E at position 6 has been replaced with a V. Everything that follows from it, the polymerization, the sickling, the symptoms, is a consequence of that single change in primary structure.
 
 ### Secondary Structure
 
 **Secondary structure** refers to regular, repeating local structures stabilized by hydrogen bonds between backbone groups. Note what is not involved: side chains. Secondary structure is purely a backbone phenomenon, driven by the geometry of the polypeptide chain and the hydrogen bonding potential of backbone C=O and N-H groups.
 
-#### The Ramachandran Plot: What the Backbone Can Actually Do
+#### The Ramachandran Plot
 
-Go back to the peptide bond for a moment. Each residue hands you exactly two adjustable angles: $\phi$, the rotation about the $N-C_\alpha$ bond, and $\psi$, the rotation about the $C_\alpha-C$ bond. The peptide bond itself is planar and does not budge. So the entire shape of a polypeptide backbone, every fold it could ever adopt, comes down to a list of $\phi$/$\psi$ pairs. Two numbers per residue. That is the whole description.
+Go back to the peptide bond for a moment and remember that each residue has exactly two adjustable angles: $\phi$, the rotation about the $N-C_\alpha$ bond, and $\psi$, the rotation about the $C_\alpha-C$ bond (Fig 2.3) while the peptide bond itself is planar. So the entire shape of a polypeptide backbone, every fold it could ever adopt, comes down to a list of $\phi$/$\psi$ pairs.
 
-So which pairs does the backbone actually use? G. N. Ramachandran asked that question in 1963 and answered it with hard-sphere geometry rather than a database of structures, mostly because in 1963 there were almost no structures to look at. He worked out which combinations force two atoms to occupy the same space, threw those out, and plotted what survived. The plot carries his name.
+So which pairs does the backbone actually use? G. N. Ramachandran asked that question in 1963 and answered it with hard-sphere geometry rather than a database of structures, mostly because in 1963 there were almost no structures to look at. He worked out which combinations force two atoms to occupy the same space, threw those out, and plotted what was left over. The plot of the remaining "allowed" $\phi$ and $\psi$ angles carries his name, the **Ramachandran Plot**.
 
 <figure class="fig-right">
 <img src="Assets/Ch02/Ramachandran_Generic2.jpg" alt="Ramachandran plot for a generic amino acid residue">
-<figcaption><strong>Figure 2.2.</strong> Ramachandran plot for a general residue, meaning any amino acid other than glycine or proline, plotted from roughly 100,000 residues in high-resolution crystal structures. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_general_100K.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
+<figcaption><strong>Figure 2.8.</strong> Ramachandran plot for a general residue, meaning any amino acid other than glycine or proline, plotted from roughly 100,000 residues in high-resolution crystal structures. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_general_100K.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
 </figure>
 
 Each axis runs from $-180°$ to $+180°$, so the square covers every conformation you could physically ask the backbone for. Each dot is one residue from one real, solved structure. The inner contours enclose the favored regions, the outer contours the merely allowed ones.
 
-Look at how much of that square is empty. Those conformations are not rare, or strained, or energetically expensive; they are impossible. At most $\phi$/$\psi$ combinations, backbone atoms and the first side chain carbon (the $C_\beta$) would have to sit on top of each other, and atoms do not do that. In a well-solved structure, about 98% of residues land inside the favored regions.
+Notice that most of the plot is actually empy. Those conformations are not rare, or strained, or energetically expensive they are impossible. At most $\phi$/$\psi$ combinations, backbone atoms and the first side chain carbon (the $C_\beta$) would have to sit on top of each other, and obviously two atoms can't occupy the same space (at least in our universe). In real structures from actual structural experiments, about 98% of residues land inside the favored regions.
 
-Now look at what is left. Two crowded basins, both in the left half of the plot. The lower one, near $\phi = -60°$, $\psi = -45°$, is the alpha helix. The upper one, near $\phi = -120°$, $\psi = +130°$, is the beta sheet. There is a third, much thinner cluster over in the right half, the left-handed alpha helix, which is strained for most residues and correspondingly uncommon. That thinness is the reason essentially every helix you will ever see in a protein is right-handed.
+There are two crowded regions which are most favored, both in the left half of the plot. The lower one, near $\phi = -60°$, $\psi = -45°$, is the $\alpha$ helix. The upper one, near $\phi = -120°$, $\psi = +130°$, is the $\beta$ sheet. There is a third, much thinner cluster over in the right half, the left-handed alpha helix, which is strained for most residues and correspondingly uncommon which is why the region isn't as large as the other two, it's not as favored.
 
 Do not skim past this next part, because it is the whole reason the plot is here. **The alpha helix and the beta sheet are not two clever designs that evolution came up with. They are what was left over.** The backbone has two dials per residue, most settings make atoms collide, and the settings that survive fall into two clumps. Park the dials in the lower clump and repeat residue after residue, and the chain coils. Park them in the upper clump and repeat, and it stretches out flat. The next two sections are just a careful description of those two clumps.
 
 #### Glycine and Proline: The Two Exceptions
 
-That plot leaves out glycine and proline, and for good reason. Both of them cheat.
-
-<figure>
-<img src="Assets/Ch02/Ramachandran_plot_Gly.jpg" alt="Ramachandran plot for glycine">
-<figcaption><strong>Figure 2.3.</strong> Ramachandran plot for glycine alone, from 500 proteins solved at 1.7 Angstrom resolution. Compare the populated right half against the generic plot above. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Gly.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
+<figure class="fig-left">
+<img src="Assets/Ch02/Ramachandran_plot_Gly.jpg" alt="Ramachandran plot for glycine" width="380">
+<figcaption><strong>Figure 2.9.</strong> Ramachandran plot for glycine alone, from 500 proteins solved at 1.7 Angstrom resolution. Compare the populated right half against the generic plot above. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Gly.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
 </figure>
+
+That plot leaves out glycine and proline, and for good reason. Both of them cheat.
 
 Glycine's side chain is a single hydrogen atom, so glycine has no $C_\beta$ at all. The clash that empties most of the generic plot never happens, and the map opens up accordingly: the entire right half is populated, and the left-handed alpha region is about as crowded as the right-handed one. Notice also that the whole thing is nearly symmetric about the origin. That is not a coincidence. Glycine is the only amino acid that is not chiral, and this plot is that fact showing up in the backbone geometry, since with no side chain to distinguish them, $(\phi, \psi)$ and $(-\phi, -\psi)$ are the same situation to a glycine.
 
 So glycine goes wherever you need it to go. That is the real reason it turns up at tight turns. Not because it is small and gets out of the way, though it is and it does, but because it is the only residue with the conformational freedom to make the turn at all.
 
-<figure>
-<img src="Assets/Ch02/Ramachandran_plot_Pro.jpg" alt="Ramachandran plot for proline">
+<figure class="fig-right">
+<img src="Assets/Ch02/Ramachandran_plot_Pro.jpg" alt="Ramachandran plot for proline" width="380">
 <figcaption><strong>Figure 2.4.</strong> Ramachandran plot for proline alone. The pyrrolidine ring confines the entire distribution to a narrow vertical stripe. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Pro.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
 </figure>
 
