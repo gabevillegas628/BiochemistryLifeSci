@@ -66,7 +66,7 @@ Now bring those two non-polar molecules really close together, close enough that
 
 Van der Waals forces are one step removed from black magic. Imagine you have two completely neutral atoms near each other. Ostensibly there should be no attraction OR repulsion between them. Perfectly logical, no notes. However, we live in a world that thoroughly enjoys (apparently) making our lives more difficult. At any given instant, the electron distribution around an atom strays from "perfect", giving it a momentary dipole. That momentary dipole then induces a momentary dipole in any atom near enough to it, creating a tiny electrostatic attraction for an infinitesimal amount of time. It might sound insignificant, but given enough of these interactions you have something measurable.
 
-How measurable? Each one is only worth about 0.4 to 4 kJ/mol, but a folded protein has thousands of them. The catch is distance: too far apart and the attraction vanishes (it falls off as \$1/r^6\$), too close and the electron clouds repel each other. So the atoms have to fit together snugly, which is why the inside of a protein is tightly packed and not a loose blob of grease.
+How measurable? Each one is only worth about 0.4 to 4 kJ/mol, but a folded protein has thousands of them. The catch is distance: too far apart and the attraction vanishes (it falls off as $\frac{1}{r^6}$), too close and the electron clouds repel each other. So the atoms have to fit together snugly, which is why the inside of a protein is tightly packed and not a loose blob of grease.
 
 ### Summary
 
@@ -79,7 +79,14 @@ How measurable? Each one is only worth about 0.4 to 4 kJ/mol, but a folded prote
 | Hydrophobic interaction | variable | Yes | Primary driving force for folding |
 | Van der Waals | ~0.4 each | Yes | Core packing precision |
 
-No single force explains protein structure. The covalent backbone defines the sequence; hydrophobic interactions drive collapse; hydrogen bonds enforce geometry; ionic interactions and van der Waals forces provide specificity and stability. Everything else in this chapter is an elaboration of how these forces cooperate.
+No single force explains protein structure.
+
+1. The covalent backbone defines the sequence
+2. hydrophobic interactions drive collapse\
+   hydrogen bonds enforce geometry
+3. ionic interactions and van der Waals forces provide specificity and stability.
+
+Everything else in this chapter is an elaboration of how these forces cooperate to do useful things.
 
 ---
 
@@ -87,13 +94,18 @@ No single force explains protein structure. The covalent backbone defines the se
 
 ### General Structure
 
-Every amino acid shares the same core: a central **alpha-carbon** bonded to four groups at pH 7: an amino group ($-\text{NH}_{3}^{+}$), a carboxyl group ($-\text{COO}^{-}$), a hydrogen atom, and a variable **side chain** (also called the R group). The side chain is what makes each amino acid chemically distinct. In the twenty standard amino acids found in proteins, the R group ranges from a single hydrogen atom (glycine) to a large aromatic ring system (tryptophan).
+<figure class="fig-left">
+<img src="Assets/Ch02/aminoacid-db97eb.png" alt="" width="240">
+<figcaption><strong>Figure 2.5: The general structure for an α-amino acid</strong></figcaption>
+</figure>
 
-At physiological pH, the free amino group is protonated as shown above and the carboxyl group is deprotonated (also as shown above). The amino acid exists as a **zwitterion**: it carries both a positive and a negative charge simultaneously but is electrically neutral overall. This is a direct application of Henderson-Hasselbalch from Chapter 1: the alpha-amino group has a pKa around 9 to 10 (so it is protonated at pH 7.4), and the alpha-carboxyl group has a pKa around 2 (so it is deprotonated at pH 7.4).
+An amino acid is more correctly and $\alpha$-amino carboxylic accid with the general structure shown in figure 2.1. Every amino acid shares the same core: a central **alpha-carbon** bonded to four groups at pH 7: an amino group ($-\text{NH}_{3}^{+}$), a carboxyl group ($-\text{COO}^{-}$), a hydrogen atom, and a variable **side chain** (also called the R group). The side chain is what makes each amino acid chemically distinct. In the twenty standard amino acids found in proteins, the R group ranges from a single hydrogen atom (glycine) to a large aromatic ring system (tryptophan).
 
-All amino acids used in proteins (except glycine) have four chemically distinct groups bonded to the alpha-carbon, making it a **chiral center**. All amino acids in proteins are the L-configuration. This is not a biochemical accident; it has profound consequences for protein structure, as we will see.
+The $\text{pK}_a$ values for the carboxyl and amino groups are roughly 3 and 9 respectively (it varies slightly from amino acid to amino acid depending on the R group). This means at physiological pH (7.4) the amino group is protonated and the carboxyl is deprotonated as shown so they exist as a **zwitterions**: they carry both a positive and a negative charge simultaneously but is electrically neutral overall. If you can't tell why this is the case at pH 7.4, go back and review the Henderson Hasselbalch section from chapter 1
 
-An aside: why are all amino acids in proteins the L-configuration? This is one of the many unsatisfying answers you will encounter in biochemistry: because that is the way it is, and we are stuck with it. Using both L- and D-amino acids would have required a completely parallel set of stereospecific enzymes; the ribosome, the aminoacyl-tRNA synthetases, and virtually every metabolic enzyme are exquisitely L-specific. Once L-amino acids became established early in the history of life, the entire enzymatic machinery organized around them, making any change prohibitively costly. This is what biologists call a **frozen accident**: locked in not because it was optimal, but because it was good enough, and the cost of changing it exceeded any conceivable benefit. That is the real lesson of Darwin's natural selection, more so than Herbert Spencer's "survival of the fittest": evolution doesn't produce the best solution, it produces a solution that was fit enough to survive.
+All amino acids used in proteins (except glycine) have four chemically distinct groups bonded to the alpha-carbon, making it a **chiral center**. All amino acids in proteins are the L-configuration.
+
+An aside: why are all amino acids in proteins the L-configuration? This is one of the many unsatisfying answers you will encounter in biochemistry: because that is the way it is, and we are stuck with it. Using both L- and D-amino acids would have required a completely parallel set of stereospecific enzymes such as the ribosome, the aminoacyl-tRNA synthetases, etc. Virtually every metabolic enzyme is L-specific. Once L-amino acids became established early in the history of life, the entire enzymatic machinery organized around them, making any change prohibitively costly. This is what biologists call a **frozen accident**: locked in not because it was optimal, but because it was good enough, and the cost of changing it exceeded any conceivable benefit. That is the real lesson of Darwin's natural selection, more so than Herbert Spencer's "survival of the fittest": evolution doesn't produce the best solution, it produces a solution that was "fit enough" to survive.
 
 ### The Peptide Bond
 
