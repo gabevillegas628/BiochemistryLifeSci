@@ -329,8 +329,8 @@ Beta sheets are not flat; they are pleated. The alternating side chains project 
 The secondary structure elements that connect helices and strands are **loops** (irregular regions) and **turns** (short, defined reversals of chain direction).
 
 <figure class="fig-left">
-<img src="Assets/Ch02/1VFB_2026-12-29-5cdb40.png" alt="" width="380">
-<figcaption><strong>Figure 2.13.</strong> Fv fragment of the anti-hen egg white lysozyme antibody D1.3. Loops are shown in blue, β-strands in yellow, α-helices in pink. PDB: 1VFB T.N. Bhat et al., https://doi.org/10.1073/pnas.91.3.1089 (1994).</figcaption>
+<img src="Assets/Ch02/7275-a01123.png" alt="" width="380">
+<figcaption><strong>Figure 2.13.</strong> Fv fragment of antibody D1.3 bound to its antigen, hen egg white lysozyme. PDB: 1VFB, T.N. Bhat et al., https://doi.org/10.1073/pnas.91.3.1089 (1994).</figcaption>
 </figure>
 
 Since loops are described as "irregular," it sounds like they're just waving in the breeze, but while there's no single structure which defines a loop, any given loop **does** have a defined structure stabilized by hydrogen bonding. Figure 2.13 shows a lysozyme antibody; the loops are shown in blue. Because they're stabilized by H-bonding, the same loops will look identical in another one of these antibodies. But notice how none of the loops, even in this single protein, look the same. So loops don't have a defined pattern the way helices or strands do, but they do have *A* structure. Loops are very common at binding sites and active sites, where their flexibility and surface exposure make them ideal for molecular recognition, as is the case here in Fig 2.13: the top left and right region of loops are the actual antigen binding site of this antibody.
