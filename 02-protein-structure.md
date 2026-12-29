@@ -341,7 +341,7 @@ A specific type of turn, the **beta turn**, uses four residues to reverse the ch
 
 **Tertiary structure** is the complete three-dimensional arrangement of all atoms in a single polypeptide chain: how the helices, sheets, turns, and loops are packed together in three-dimensional space. This is the level of structure at which proteins become individual molecular machines with specific shapes, specific surfaces, and specific functions.
 
-The organizing principle of tertiary structure is the **hydrophobic core**. As a polypeptide folds, the dominant thermodynamic force is the hydrophobic effect: nonpolar side chains are driven to the interior, away from water, while charged and polar side chains are pushed to the surface. The result is a protein with a densely packed, nonpolar interior and a hydrophilic exterior in contact with aqueous solvent. Van der Waals interactions fine-tune the packing of the core; hydrogen bonds and ionic interactions provide additional stability and precision.
+The organizing principle of tertiary structure is the **hydrophobic core**. As a polypeptide folds, the dominant thermodynamic force is the hydrophobic effect: nonpolar side chains are driven to the interior, away from water, while charged and polar side chains are pushed to the surface. The result is a protein with a densely packed, nonpolar interior and a hydrophilic exterior in contact with aqueous solvent. Van der Waals interactions fine-tune the packing of the core while hydrogen bonds and ionic interactions provide additional stability and precision.
 
 Many large proteins are organized into **domains**: discrete structural units that fold independently and often have distinct functions. A single polypeptide might contain a DNA-binding domain, a catalytic domain, and a regulatory domain, each folding into its own compact structure and connected by flexible linker regions. Domains can sometimes be swapped between proteins, mixed, and matched, which has been an important mechanism of evolutionary diversification.
 
@@ -404,6 +404,11 @@ When subunits communicate through conformational changes, binding an effector mo
 ### Sickle Cell Disease: One Amino Acid, One Disease
 
 The complete molecular account of sickle cell disease is now within reach.
+
+<figure>
+<img src="Assets/Ch02/hbs-e6v-957d38.svg" alt="">
+<figcaption><strong>Figure 2.14.</strong> Sickle hemoglobin (HbS) with the E6V mutation in red. (A) One tetramer. (B) Two deoxygenated tetramers in contact. PDB: 2HBS, Harrington et al., https://doi.org/10.1006/jmbi.1997.1253 (1997).</figcaption>
+</figure>
 
 Normal adult hemoglobin (HbA) is an $\alpha_2\beta_2$ tetramer. The beta chain carries glutamate at position 6 (Glu6): negatively charged, hydrophilic, at home on the protein surface in contact with water. The surface of HbA at this position is electrically normal; there is no unusual hydrophobic patch.
 
