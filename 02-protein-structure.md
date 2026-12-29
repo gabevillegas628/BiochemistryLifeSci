@@ -349,31 +349,29 @@ Now the sickle cell mechanism is clear. At position 6 of the beta chain, glutama
 
 ### The Anfinsen Experiment: Sequence Determines Structure
 
-In the 1950s and 1960s, Christian Anfinsen at the NIH asked a simple but profound question: where is the information for protein folding stored? Is it in the amino acid sequence, or does it require some external biological machinery to guide the process? Is there a "secret sauce" to the process, as it were.
+In the 1950s and 1960s, Christian B. Anfinsen at the NIH asked a simple question: where is the information for protein folding stored? Is it in the amino acid sequence, or does it require some biological secret sauce?
 
 His experimental subject was ribonuclease A (RNase A), a small enzyme of 124 amino acids that cleaves RNA and whose structure is stabilized by four disulfide bonds.
 
-Anfinsen denatured RNase A completely using two reagents simultaneously: urea at high concentration (which disrupts hydrogen bonds, ionic interactions, and hydrophobic interactions, unfolding the protein) and beta-mercaptoethanol (which reduces the four disulfide bonds to free thiols thus breaking the S-S bridges). The result was a fully unfolded, enzymatically inactive protein with eight free cysteine residues.
+Anfinsen denatured RNase A completely using two reagents simultaneously: urea at high concentration (which disrupts hydrogen bonds, ionic interactions, and hydrophobic interactions, unfolding the protein) and beta-mercaptoethanol (which reduces the four disulfide bonds to free thiols thus breaking the S-S bridges). The result was a fully unfolded (or **denatured**), enzymatically inactive protein with eight free cysteine residues.
 
 He then removed both denaturants by dialysis, allowing the protein to experience physiological conditions again.
 
-RNase A refolded spontaneously. Enzymatic activity returned to essentially 100%. The four disulfide bonds reformed, and crucially, they reformed in exactly the correct pairing of the eight cysteines (only when he removed the urea first though, *why might that be?*). There are 105 possible ways to pair eight cysteines into four disulfide bonds, but only one of those pairings is the native structure. The protein found it, without any external guidance, every time.
+RNase A refolded spontaneously. Enzymatic activity returned to essentially 100%. The four disulfide bonds reformed, and crucially, they reformed in exactly the correct pairing of the eight cysteines (only when he removed the urea first though, *why might that be?*). There are 105 ($7\times 5\times 3\times 1$) possible ways to pair eight cysteines into four disulfide bonds, but only one of those pairings is correct, any of the other 104 arrangements would have covalently locked RNAse into the wrong shape (**scrambled** which is, hilariously, the correct scientific term for when this happens).
 
-The control experiment made the point even sharper. If Anfinsen removed only the urea (leaving beta-mercaptoethanol in solution, so disulfide bonds could not reform), the protein refolded its backbone but formed with scrambled, incorrect disulfide bonds and was essentially inactive. When he then removed the beta-mercaptoethanol from this scrambled form, allowing disulfide bond shuffling to occur, the protein found its correct disulfide arrangement and recovered full activity. The correct disulfide bonds are not just correct by chance; they are the thermodynamically stable ones, determined entirely by the amino acid sequence.
+The conclusion was as unambiguous as it was surprising: **the three-dimensional structure of a protein is determined entirely by its amino acid sequence**. He was able to make this conclusion since he destroyed *all* of the proteins structure except for it's sequence (the primary structure). This is sometimes called the thermodynamic hypothesis of protein folding, that the native state is the conformation of minimum Gibbs free energy, and folding is simply the thermodynamically mandatory descent to that minimum.
 
-The conclusion is unambiguous: **the three-dimensional structure of a protein is determined entirely by its amino acid sequence**. No external template, no cellular machinery, no additional information is required. The sequence encodes the fold. This is sometimes called the thermodynamic hypothesis of protein folding: the native state is the conformation of minimum Gibbs free energy, and folding is simply the thermodynamically mandatory descent to that minimum.
-
-This is Chapter 1 again. Folding is spontaneous because $\Delta G < 0$ for the transition from unfolded to native state under physiological conditions. The native state is not merely preferred; it is thermodynamically required. If you denature a protein and restore physiological conditions, the second law of thermodynamics does the rest.
+This is Chapter 1 again. Folding is spontaneous because $\Delta G < 0$ for the transition from unfolded to native state under physiological conditions. The native state is not merely preferred, it is thermodynamically inevitable.
 
 ### Why Doesn't Folding Take Forever? The Energy Funnel
 
-The Anfinsen experiment raises a question that took decades to answer: if the native state is determined by a thermodynamic minimum, and the protein must find that minimum among an astronomical number of possible conformations, why does folding happen in microseconds to seconds rather than the lifetime of the universe?
+The Anfinsen experiment raises a question that took decades to answer. If the native state is determined by a thermodynamic minimum, and the protein must find that minimum among an astronomical number of possible conformations ($\phi/\psi$ angles), why does folding happen in microseconds to seconds rather than the lifetime of the universe?
 
-This is **Levinthal's paradox**, posed by Cyrus Levinthal in 1969. Consider a protein of 100 amino acids. If each residue can adopt three backbone conformations (a dramatic simplification: the number is much larger), there are $3^{100} \approx 5 \times 10^{47}$ possible conformations. Molecular motions occur on the timescale of $10^{-13}$ seconds, so the protein can sample conformations at roughly $10^{13}$ per second. To search all conformations randomly would take:
+That's **Levinthal's paradox**, posed by Cyrus Levinthal in 1969. Consider a protein of 100 amino acids. If each residue can adopt three backbone conformations (a dramatic simplification: the number is much larger), there are $3^{100} \approx 5 \times 10^{47}$ possible conformations. Molecular motions occur on the timescale of $10^{-13}$ seconds, so the protein can sample conformations at roughly $10^{13}$ per second. To search all conformations randomly would take:
 
 $$\frac{5 \times 10^{47}}{10^{13}} = 5 \times 10^{34} \text{ seconds} \approx 10^{27} \text{ years}$$
 
-The universe is approximately $1.4 \times 10^{10}$ years old. Random search is not the answer.
+The universe is only about $1.4 \times 10^{10}$ years old so clearly random search can't work.
 
 The resolution is the **energy funnel**. Protein folding is not a random search of conformational space; it is a biased, progressive descent toward lower free energy. The funnel metaphor: imagine a wide, irregular funnel with the top rim representing all possible unfolded conformations (high energy, high entropy, many states) and the narrow bottom representing the native state (low energy, low entropy, one state). The protein does not wander randomly across the rim looking for the drain; it slides downhill.
 
