@@ -246,7 +246,7 @@ $$
 \underbrace{\text{H}_3\text{N}^{+}}_{\text{N-terminus}}-\overset{\substack{R_1 \\ |}}{C_\alpha} - CO - NH - \overset{\substack{R_2 \\ |}}{C_\alpha} - CO - NH - \cdots - NH - \overset{\substack{R_n \\ |}}{C_\alpha} - \underbrace{\text{COO}^{-}}_{\text{C-terminus}}
 $$
 
-Primary structure is where the sickle cell mutation lives. In normal hemoglobin (HbA), positions 1 to 7 of the $\beta$ chain read: VHLTPEE (if you can't read that, you need to practice your single letter codes more). Sickle cell disease occurs when the *HBB* gene, which codes for $\beta$ globin, acquires one single A>T mutation. This changes the 6th codon from CAC, which codes for glutamate, to CTC, which codes for valine. The resulting amino acid sequence is then VHLTPVE. A mutation like this is written as "E6V", meaning an E at position 6 has been replaced with a V. Everything that follows from it, the polymerization, the sickling, the symptoms, is a consequence of that single change in primary structure.
+Primary structure is where the sickle cell mutation lives. In normal hemoglobin (HbA), positions 1 to 7 of the $\beta$ chain read: VHLTPEE (if you can't read that, you need to practice your single letter codes more). Sickle cell disease occurs when the *HBB* gene, which codes for $\beta$ globin, acquires one single A>T mutation. This changes the 6th codon from GAG, which codes for glutamate, to GTG, which codes for valine. The resulting amino acid sequence is then VHLTPVE. A mutation like this is written as "E6V", meaning an E at position 6 has been replaced with a V. Everything that follows from it, the polymerization, the sickling, the symptoms, is a consequence of that single change in primary structure.
 
 ### Secondary Structure
 
