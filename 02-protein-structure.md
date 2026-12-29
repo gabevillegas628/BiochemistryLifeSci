@@ -373,7 +373,12 @@ $$\frac{5 \times 10^{47}}{10^{13}} = 5 \times 10^{34} \text{ seconds} \approx 10
 
 The universe is only about $1.4 \times 10^{10}$ years old so clearly random search can't work.
 
-The resolution is the **energy funnel**. Protein folding is not a random search of conformational space; it is a biased, progressive descent toward lower free energy. The funnel metaphor: imagine a wide, irregular funnel with the top rim representing all possible unfolded conformations (high energy, high entropy, many states) and the narrow bottom representing the native state (low energy, low entropy, one state). The protein does not wander randomly across the rim looking for the drain; it slides downhill.
+<figure class="fig-right">
+<img src="Assets/Ch02/energy-funnel-e8761a.svg" alt="" width="560">
+<figcaption><strong>Figure 2.15.</strong> The energy funnel. Not taken from any real data but instead is just a schematic representation.</figcaption>
+</figure>
+
+The resolution is the **energy funnel**. Protein folding is not a random search of conformational space. It's instead is a biased, progressive descent toward lower free energy. The funnel metaphor: imagine a wide, irregular funnel how wide the funnel is represents entropy (widest at the top) and the height from the bottom represents free energy (low at the bottom, higest at the top. At the top of the funnel it's both wide and from from the bottom so high entropy (lots of possible states which is usually good) but it's also far from the bottom so it's high in free energy, which is generally bad and the only thing that really matters. The protein does not wander randomly across the rim looking for the drain it slides downhill because the energy is lower there so it must..
 
 The key early event is **hydrophobic collapse**: within microseconds of encountering physiological conditions, hydrophobic residues aggregate together to minimize water contact. This collapses the chain from an extended random coil to a compact, partially structured globule, immediately reducing the accessible conformational space from astronomical to manageable. The chain has not found the native state yet, but it is in the right neighborhood.
 
