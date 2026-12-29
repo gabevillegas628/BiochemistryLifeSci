@@ -269,7 +269,7 @@ Notice that most of the plot is actually empy. Those conformations are not rare,
 
 There are two crowded regions which are most favored, both in the left half of the plot. The lower one, near $\phi = -60°$, $\psi = -45°$, is the $\alpha$ helix. The upper one, near $\phi = -120°$, $\psi = +130°$, is the $\beta$ sheet. There is a third, much thinner cluster over in the right half, the left-handed alpha helix, which is strained for most residues and correspondingly uncommon which is why the region isn't as large as the other two, it's not as favored.
 
-Do not skim past this next part, because it is the whole reason the plot is here. **The alpha helix and the beta sheet are not two clever designs that evolution came up with. They are what was left over.** The backbone has two dials per residue, most settings make atoms collide, and the settings that survive fall into two clumps. Park the dials in the lower clump and repeat residue after residue, and the chain coils. Park them in the upper clump and repeat, and it stretches out flat. The next two sections are just a careful description of those two clumps.
+So what are these helices and sheets and why do they exist? What's interesting here is that this is not a case of evolution arriving at a solution that's "fit enough" like we saw with the L-amino acid question. Here the answer is even sillier. After you rule out all of the disallowed $\phi/\psi$ those the pictured regions are just what's left over. It so happens that if you take a bunch of amino acid residues in a row and apply $\phi/\psi$ in the $\alpha$ region, that stretch of amino acids forms a coil or helix. Same for the $\beta$ region of the plot. It's not some clever solution that evolution came up with, it just exists because everything else is impossible.
 
 #### Glycine and Proline: The Two Exceptions
 
@@ -278,22 +278,25 @@ Do not skim past this next part, because it is the whole reason the plot is here
 <figcaption><strong>Figure 2.9.</strong> Ramachandran plot for glycine alone, from 500 proteins solved at 1.7 Angstrom resolution. Compare the populated right half against the generic plot above. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Gly.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
 </figure>
 
-That plot leaves out glycine and proline, and for good reason. Both of them cheat.
+That plot in Fig 2.8 leaves out glycine and proline, and for good reason.
 
-Glycine's side chain is a single hydrogen atom, so glycine has no $C_\beta$ at all. The clash that empties most of the generic plot never happens, and the map opens up accordingly: the entire right half is populated, and the left-handed alpha region is about as crowded as the right-handed one. Notice also that the whole thing is nearly symmetric about the origin. That is not a coincidence. Glycine is the only amino acid that is not chiral, and this plot is that fact showing up in the backbone geometry, since with no side chain to distinguish them, $(\phi, \psi)$ and $(-\phi, -\psi)$ are the same situation to a glycine.
+Glycine's side chain is a single hydrogen atom, so glycine has no $\text{C}_\beta$ at all. The $\text{C}_\beta$ clash that emptied most of the generic plot doesn't apply to Glycine. Notice also that the whole plot for Gly is nearly symmetric about the origin. That is not a coincidence, Glycine is the only amino acid that is *achiral*, since there's no side chain to distinguish them, $(\phi, \psi)$ and $(-\phi, -\psi)$ look the same to a glycine.
 
-So glycine goes wherever you need it to go. That is the real reason it turns up at tight turns. Not because it is small and gets out of the way, though it is and it does, but because it is the only residue with the conformational freedom to make the turn at all.
+Because Glycine has more "allowed" $\phi/\psi$ combinations it's quite useful in a tight spot (literally). You find Gly very often when you need a tight turn in the backbone since it's the only amino acid that can adopt those angles at all.
 
 <figure class="fig-right">
 <img src="Assets/Ch02/Ramachandran_plot_Pro.jpg" alt="Ramachandran plot for proline" width="380">
 <figcaption><strong>Figure 2.4.</strong> Ramachandran plot for proline alone. The pyrrolidine ring confines the entire distribution to a narrow vertical stripe. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Pro.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
 </figure>
 
-Proline is the opposite problem. Its side chain loops back onto its own backbone nitrogen, and that ring physically blocks rotation about the $N-C_\alpha$ bond. $\phi$ is stuck near $-60°$, and the whole plot collapses into a narrow vertical stripe. $\psi$ is still free, which is why the stripe has structure to it: one cluster low, near $\psi = -35°$, and a larger one high, near $\psi = +150°$, called the **polyproline II** conformation. That upper cluster is not a curiosity. It is the backbone conformation of collagen, the most abundant protein in your body, and it shows up throughout the flexible linkers that connect protein domains.
+Proline has the opposite problem. Its side chain loops back onto its own backbone nitrogen, and that ring physically blocks rotation about the $N-C_\alpha$ bond. $\phi$ is stuck near $-60°$, and the whole plot collapses into a narrow vertical stripe. $\psi$ is still free, which is why the stripe has structure to it: one cluster low, near $\psi = -35°$, and a larger one high, near $\psi = +150°$, called the **polyproline II** conformation. The upper ppII cluster is critical since it represents Pro in the backbone conformation of collagen, the most abundant protein in your body, and it shows up throughout the flexible linkers that connect protein domains.
 
-Now look hard at that stripe, because it contradicts something you have almost certainly been told. There is a well-populated cluster sitting right at the helical position. Proline's locked $\phi$ of about $-60°$ *is* the helical $\phi$; they are the same number. Proline adopts alpha-helical backbone angles constantly.
+Interestingly there's also an $\alpha$ cluster in the Proline plot since Pro is generally referred to as a "helix breaker" meaning that you don't find it in $\alpha$ helices, but the plot clearly shows that's not the case. Yes it's $\phi$ angle is restricted but it's restricted at around $-60^{\circ}$ which would allow it to form a helix. So why is Pro usually thought of as a helix breaker? Two reasons and neither one is $\phi$.
 
-So why is proline a helix breaker? Two reasons, and neither one is $\phi$. It has no backbone N-H, so it cannot donate the hydrogen bond that holds a helix together. And its ring runs into the backbone of the residue just before it. The result is that a proline in the middle of a helix produces a hard kink rather than a clean stop, while a proline in the *first* turn of a helix is perfectly comfortable. That is exactly where you tend to find them, and if you think about which hydrogen bonds exist at the start of a helix, you can work out why: the first few residues have no $i-4$ partner to bond with in the first place, so the missing N-H costs nothing.
+1. It has no backbone N-H, so it cannot donate the hydrogen bond that holds a helix together as we'll see in the next section. And
+2. Its ring runs into the backbone of the residue just before it.
+
+The result is that a proline in the middle of a helix produces a hard kink rather than a clean stop, while a proline in the *first* turn of a helix is perfectly comfortable. That is exactly where you tend to find them, and if you think about which hydrogen bonds exist at the start of a helix, you can work out why: the first few residues have no $i-4$ partner to bond with in the first place, so the missing N-H costs nothing.
 
 #### The Alpha Helix
 
