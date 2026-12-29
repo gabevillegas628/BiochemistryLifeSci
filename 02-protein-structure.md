@@ -286,7 +286,7 @@ Because Glycine has more "allowed" $\phi/\psi$ combinations it's quite useful in
 
 <figure class="fig-right">
 <img src="Assets/Ch02/Ramachandran_plot_Pro.jpg" alt="Ramachandran plot for proline" width="380">
-<figcaption><strong>Figure 2.4.</strong> Ramachandran plot for proline alone. The pyrrolidine ring confines the entire distribution to a narrow vertical stripe. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Pro.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
+<figcaption><strong>Figure 2.10.</strong> Ramachandran plot for proline alone. The pyrrolidine ring confines the entire distribution to a narrow vertical stripe. Image by Dcrjsr, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via <a href="https://commons.wikimedia.org/wiki/File:Ramachandran_plot_Pro.jpg">Wikimedia Commons</a>. Underlying data from Lovell et al. 2003.</figcaption>
 </figure>
 
 Proline has the opposite problem. Its side chain loops back onto its own backbone nitrogen, and that ring physically blocks rotation about the $N-C_\alpha$ bond. $\phi$ is stuck near $-60°$, and the whole plot collapses into a narrow vertical stripe. $\psi$ is still free, which is why the stripe has structure to it: one cluster low, near $\psi = -35°$, and a larger one high, near $\psi = +150°$, called the **polyproline II** conformation. The upper ppII cluster is critical since it represents Pro in the backbone conformation of collagen, the most abundant protein in your body, and it shows up throughout the flexible linkers that connect protein domains.
@@ -300,9 +300,14 @@ The result is that a proline in the middle of a helix produces a hard kink rathe
 
 #### The Alpha Helix
 
-The **alpha helix** is a right-handed coil in which the backbone spirals around a central axis. Each residue advances the helix 1.5 Angstroms along the axis and rotates it 100 degrees, giving 3.6 residues per complete turn. The stabilizing hydrogen bonds run parallel to the helix axis, connecting the carbonyl oxygen of residue $i$ to the amide nitrogen of residue $i+4$. Every backbone C=O and every backbone N-H in the interior of the helix is hydrogen bonded.
+The **alpha helix** is a right-handed coil in which the backbone spirals around a central axis (Fig 2.11A). Each residue advances the helix 1.5 Angstroms along the axis and rotates it 100 degrees(Fig 2.11B), giving 3.6 residues per complete turn. The stabilizing hydrogen bonds run parallel to the helix axis, connecting the carbonyl oxygen of residue $i$ to the amide nitrogen of residue $i+4$. Every backbone C=O and every backbone N-H in the interior of the helix is hydrogen bonded.
 
-The side chains project outward and downward from the helix axis, away from the core of the helix. This means side chains do not determine whether a helix forms; what matters is whether the backbone can adopt the phi/psi angles required ($\phi \approx -57°$, $\psi \approx -47°$), which is to say the alpha basin of the Ramachandran plot. Very large side chains may introduce steric clash between adjacent residues and destabilize helical geometry, and proline disrupts helices for the hydrogen bonding and packing reasons described above.
+<figure>
+<img src="Assets/Ch02/alpha-helix-bd5cad.svg" alt="">
+<figcaption><strong>Figure 2.11.</strong> Anatomy of an alpha helix</figcaption>
+</figure>
+
+The side chains project outward and downward from the helix axis, away from the core of the helix. This means side chains do not determine whether a helix forms; what matters is whether the backbone can adopt the phi/psi angles required ($\phi \approx -60^{\circ}$, $\psi \approx -45^{\circ}$), which is to say the alpha basin of the Ramachandran plot. Very large side chains may introduce steric clash between adjacent residues and destabilize helical geometry, and proline disrupts helices for the hydrogen bonding and packing reasons described above.
 
 A useful property of some helices is the **amphipathic helix**, in which hydrophobic residues cluster on one face and hydrophilic residues on the other, like a log with a wet side and a dry side. This organization is common in membrane-spanning helices (the hydrophobic face contacts the lipid bilayer) and in helices that form coiled-coil structures at protein-protein interfaces.
 
