@@ -309,11 +309,16 @@ The **alpha helix** is a right-handed coil in which the backbone spirals around 
 
 The side chains project outward and downward from the helix axis, away from the core of the helix. This means side chains do not determine whether a helix forms; what matters is whether the backbone can adopt the phi/psi angles required ($\phi \approx -60^{\circ}$, $\psi \approx -45^{\circ}$), which is to say the alpha basin of the Ramachandran plot. Very large side chains may introduce steric clash between adjacent residues and destabilize helical geometry, and proline disrupts helices for the hydrogen bonding and packing reasons described above.
 
-A useful property of some helices is the **amphipathic helix**, in which hydrophobic residues cluster on one face and hydrophilic residues on the other, like a log with a wet side and a dry side. This organization is common in membrane-spanning helices (the hydrophobic face contacts the lipid bilayer) and in helices that form coiled-coil structures at protein-protein interfaces.
+A useful property of some helices is the **amphipathic helix**, in which hydrophobic residues cluster on one face and hydrophilic residues on the other. This organization is common in membrane-spanning helices (the hydrophobic face contacts the lipid bilayer) and in helices that form coiled-coil structures at protein-protein interfaces.
 
 #### The Beta Sheet
 
-The **beta sheet** consists of extended polypeptide strands (beta strands) laid side by side, held together by hydrogen bonds between the backbone groups of adjacent strands. In a beta strand, the backbone is nearly fully extended, and the side chains alternate above and below the plane of the sheet on successive residues.
+The **beta sheet** consists of extended polypeptide strands (beta strands) laid side by side, held together by hydrogen bonds between the backbone groups of adjacent strands. In a beta strand, the backbone is nearly fully extended, and the side chains alternate above and below the plane of the sheet on successive residues (Fig 2.12 A and B, notice how R groups are alternating towards and away from you). Interestingly this means that one side of a sheet could have different properties than the other side. One face of a sheet could be polar and the other side non-polar, for example, which is a real pattern we see in proteins like porins.
+
+<figure>
+<img src="Assets/Ch02/beta-sheet-b41851.svg" alt="">
+<figcaption><strong>Figure 2.12.</strong> Anatomy of a β sheet</figcaption>
+</figure>
 
 Beta sheets come in two flavors. In an **antiparallel** beta sheet, adjacent strands run in opposite directions (one N-to-C, the next C-to-N). The hydrogen bonds are linear and strong. In a **parallel** beta sheet, adjacent strands run in the same direction. The hydrogen bonds are slightly angled and somewhat weaker. Antiparallel sheets are more stable and more common, but both are found in proteins.
 
@@ -321,7 +326,14 @@ Beta sheets are not flat; they are pleated. The alternating side chains project 
 
 #### Loops and Turns
 
-The secondary structure elements that connect helices and strands are **loops** (irregular regions) and **turns** (short, defined reversals of chain direction). Loops are not structureless or unimportant. They are typically at the protein surface, where they are in contact with solvent, and they are often the most variable parts of a protein sequence across related proteins. They are also disproportionately represented at binding sites and active sites, where their flexibility and surface exposure make them ideal for molecular recognition.
+The secondary structure elements that connect helices and strands are **loops** (irregular regions) and **turns** (short, defined reversals of chain direction).
+
+<figure class="fig-left">
+<img src="Assets/Ch02/1VFB_2026-12-29-5cdb40.png" alt="" width="380">
+<figcaption><strong>Figure 2.13.</strong> Fv fragment of the anti-hen egg white lysozyme antibody D1.3. Loops are shown in blue, β-strands in yellow, α-heclices in pink. PDB: 1VFB T.N. Bhat et.al. https://doi.org/10.1073/pnas.91.3.1089 (1994).</figcaption>
+</figure>
+
+Loops, since they're described as 'irregular' make it sound like they're just waving in the breeze, but while there's no single structure which defines a loop, any given loop **does** have a defined structure stabilized by Hydrogen bonding. Figure 2.13 shows a lysozyme antibody, the loops are shown in blue. Because they're stabilized by H-bonding, the same loops will look identical in another one of these antibodies. But notice how none of the loops, even in this single protein, look the same. So loops don't have a defined pattern the way helices or strands do, but they do have *A* structure. Loops are very common at binding sites and active sites, where their flexibility and surface exposure make them ideal for molecular recognition, as is the case here in Fig 2.13: the top left and right region of loops are the actual antigen binding site of this antibody.
 
 A specific type of turn, the **beta turn**, uses four residues to reverse the chain direction by 180 degrees. Beta turns often connect the two strands of an antiparallel beta sheet and commonly contain glycine (for flexibility) or proline (for its fixed phi angle, which helps enforce the turn geometry).
 
