@@ -408,16 +408,16 @@ When subunits communicate through conformational changes, binding an effector mo
 
 ### Sickle Cell Disease: One Amino Acid, One Disease
 
-The complete molecular account of sickle cell disease is now within reach.
+The complete molecular account of sickle cell disease is at hand!
 
 <figure>
 <img src="Assets/Ch02/hbs-e6v-957d38.svg" alt="">
 <figcaption><strong>Figure 2.14.</strong> Sickle hemoglobin (HbS) with the E6V mutation in red. (A) One tetramer. (B) Two deoxygenated tetramers in contact. α-globins in pink; β-globins in teal PDB: 2HBS, Harrington et al., https://doi.org/10.1006/jmbi.1997.1253 (1997).</figcaption>
 </figure>
 
-Normal adult hemoglobin (HbA) is an $\alpha_2\beta_2$ tetramer. The beta chain carries glutamate at position 6 (Glu6): negatively charged, hydrophilic, at home on the protein surface in contact with water. The surface of HbA at this position is electrically normal; there is no unusual hydrophobic patch.
+Normal adult hemoglobin (HbA) is an $\alpha_2\beta_2$ tetramer. The beta chain carries glutamate at position 6 (Glu6) which appears on the surface once folded (Fig 2.14). This is perfectly normal, a polar charged amino acid on the protein surface, making hydrogen bonds with water, everyone is happy, the world hums along happily.
 
-In sickle hemoglobin (HbS), the mRNA codon for Glu6 (GAG) is mutated to GUG (coding for Val). Valine is nonpolar and hydrophobic. On the surface of the protein, exposed to aqueous solvent, valine is thermodynamically out of place. It creates a small hydrophobic sticky patch at position 6 of each beta chain.
+In sickle hemoglobin (HbS), the mRNA codon for Glu6 (GAG) is mutated to GUG (coding for Val) as mentioned above. Valine is nonpolar and hydrophobic. On the surface of the protein, exposed to aqueous solvent, valine is thermodynamically out of place. It creates a small hydrophobic sticky patch at position 6 of each beta chain.
 
 Complementary to this patch is a hydrophobic pocket on the surface of another hemoglobin subunit. In oxygenated HbS, that pocket is occupied by a side chain from within the same molecule; the patch and the pocket cannot interact. In deoxygenated HbS, a conformational change (the T-state transition that normally accompanies oxygen release) exposes the hydrophobic pocket.
 
