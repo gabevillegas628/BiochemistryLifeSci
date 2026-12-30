@@ -371,7 +371,7 @@ That's **Levinthal's paradox**, posed by Cyrus Levinthal in 1969. Consider a pro
 
 $$\frac{5 \times 10^{47}}{10^{13}} = 5 \times 10^{34} \text{ seconds} \approx 10^{27} \text{ years}$$
 
-The universe is only about $1.4 \times 10^{10}$ years old so clearly random search can't work.
+The universe is only about $1.4 \times 10^{10}$ years old, so clearly, random search can't work.
 
 <figure class="fig-right">
 <img src="Assets/Ch02/energy-funnel-e8761a.svg" alt="" width="560">
