@@ -390,13 +390,17 @@ In rare and catastrophic cases, a protein can settle into an alternative stable 
 
 ### Quaternary Structure
 
-Many functional proteins consist of more than one polypeptide chain. The arrangement of multiple folded subunits (called **protomers**) into a functional complex is **quaternary structure**. The subunits are held together by the same non-covalent forces that stabilize tertiary structure: hydrophobic interactions, hydrogen bonds, ionic interactions, and van der Waals contacts at the interfaces between chains. Quaternary structure does not require covalent bonds between subunits, though some complexes are additionally stabilized by disulfide bonds.
+Many functional proteins consist of more than one polypeptide chain. The arrangement of multiple folded **subunits** into a functional complex is **quaternary structure**. The subunits are held together by the same non-covalent forces that stabilize tertiary structure: hydrophobic interactions, hydrogen bonds, ionic interactions, and van der Waals contacts at the interfaces between chains. Quaternary structure does not require covalent bonds between subunits, though some complexes are additionally stabilized by disulfide bonds.
 
-Proteins with identical subunits are **homomers** (a homodimer, homotrimer, etc.). Proteins with different subunits are **heteromers**. Hemoglobin is a heterotetramer: two alpha chains and two beta chains, assembled as an $\alpha_2\beta_2$ complex.
+Proteins with identical subunits are **homomers** (a homodimer, homotrimer, etc.). Proteins with different subunits are **heteromers**. Hemoglobin is a classic example of a heteromer, more specifically heterotetramer: two alpha chains and two beta chains, assembled as an $\alpha_2\beta_2$ complex (Fig 2.14 below).
 
-Why evolve quaternary structure rather than simply making a larger single polypeptide? Several reasons. First, large structures can be built from smaller, independently folding units, each of which has a lower error rate during synthesis and folding. Second, subunit interfaces create new surfaces and cavities that do not exist in any individual subunit, enabling new functions. Third, and most importantly for biochemistry: **subunit interactions enable cooperativity and allosteric regulation**.
+Why evolve quaternary structure rather than simply making a larger single polypeptide? Several reasons.
 
-When subunits communicate through conformational changes, binding an effector molecule at one site can change the properties of a distant site on another subunit. Hemoglobin is the canonical example: binding oxygen to one subunit changes the conformation of all four subunits, increasing the affinity of the remaining sites for oxygen. This cooperativity allows hemoglobin to load oxygen efficiently in the lungs and unload it efficiently in peripheral tissues, a feat that no monomeric oxygen-binding protein can achieve. The full treatment of hemoglobin cooperativity is in a later chapter, but the structural basis is quaternary: without subunit-subunit communication, there is nothing to cooperate.
+1. Large structures can be built from smaller, independently folding units, each of which has a lower error rate during synthesis and folding.
+2. Subunit interfaces create new surfaces and cavities that do not exist in any individual subunit, enabling new functions.
+3. Third, and most importantly for biochemistry: **subunit interactions enable cooperativity and allosteric regulation**.
+
+When subunits communicate through conformational changes, binding an effector molecule at one site can change the properties of a distant site on another subunit. Hemoglobin is again a canonical example: binding oxygen to one subunit changes the conformation of all four subunits, increasing the affinity of the remaining sites for oxygen. When the second oxygen binds, it again makes the remaining unbound subunits have higher affinity for the next oxygen and so on. This cooperativity allows hemoglobin to load oxygen efficiently in the lungs and unload it efficiently in peripheral tissues, a feat that no monomeric oxygen-binding protein can achieve as we'll see when we examine molecular binding in detail.
 
 ---
 
