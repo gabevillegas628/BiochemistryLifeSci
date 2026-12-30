@@ -17,7 +17,7 @@ Keep these scenarios in your mind as you read through the chapter and see if you
 
 Chapters 1 and 2 established two things.
 
-- First, thermodynamics governs what is possible, remember a process proceeds proceed when $\Delta G < 0$ since $\Delta G=-T\Delta S_{univ}$ a negative change in energy necessarily means a positive change in total entropy.
+- First, thermodynamics governs what is possible, remember a process proceeds proceed when $\Delta G < 0$ since $\Delta G=-T\Delta S_{univ}$ a negative change in free energy necessarily means a positive change in total entropy.
 - Second, structure determines function: a protein's amino acid sequence determines its three-dimensional shape, and its shape determines what it can do.
 
 This chapter is about the next step: **how shape becomes action**. Proteins do not function in isolation. They bind things. An enzyme binds a substrate. A receptor binds a hormone. A transporter binds an ion. A structural protein binds other structural proteins *et cetera*. The function of any protein is, at its most basic, a description of what it binds, how tightly it does so, and under what conditions the binding occurrs. Proteins that chemically transform the molecules they bind (known as **substrates**) by acting as biological catalysts are called **enzymes** and is the topic of the next chapter.
@@ -47,8 +47,6 @@ Then rearrange to solve for solve for $\frac{k_\text{on}}{k_\text{off}}$ we get 
 $$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}=\frac{k_\text{on}}{k_\text{off}}$$
 
 Conversely, flipping the binding equation and thus taking the inverse of everything we've done so far what we have is the process, NOT of association but of dissociation with a new equilibrium value $K_\text{d}$, the dissociation constant
-
-Rearranging gives the **dissociation constant** $K_d$:
 
 $$K_\text{d} = \frac{1}{K_\text{a}} = \frac{[\text{P}][\text{L}]}{[\text{PL}]} = \frac{k_\text{off}}{k_\text{on}}$$
 
