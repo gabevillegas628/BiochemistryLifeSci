@@ -6,25 +6,25 @@
 
 ## Opener Questions
 
-Think about these before you read. Come back to them at the end and see if your answer changed.
+Keep these scenarios in your mind as you read through the chapter and see if you can start piecing together what's going on.
 
-1. Oxygen is not very soluble in water. At body temperature and the partial pressure of oxygen in the lungs, roughly 3 mL of $\text{O}_2$ dissolves per liter of plasma. The body requires about 250 mL of $\text{O}_2$ per minute at rest and several times that during exercise. A single protein bridges this enormous gap. What property of a binding protein would allow it to carry far more oxygen than simple dissolution? And what would limit how much more it could carry?
-
-2. Carbon monoxide binds hemoglobin approximately 240 times more tightly than oxygen does. A patient with carbon monoxide poisoning reads 98% on a standard pulse oximeter, yet is dying from oxygen deprivation. How is this possible? What does "oxygen saturation" actually measure in this context, and why does standard monitoring fail?
+1. Oxygen is not very soluble in water. At body temperature and the partial pressure of oxygen in the lungs, roughly 3 mL of $\text{O}_2$ dissolves per liter of plasma. The body requires about 250 mL of $\text{O}_2$ *per minute* at rest and several times that during exercise. Hemoglobin fills in the gap. **What property of a binding protein would allow it to carry far more oxygen than simple dissolution? And what would limit how much more it could carry**?
+2. Carbon monoxide binds hemoglobin approximately 240 times more tightly than oxygen does. A patient with carbon monoxide poisoning reads 98% on a standard pulse oximeter, yet is dying from oxygen deprivation. How is this possible? What does "oxygen saturation" actually measure in this context, and **why does standard monitoring fail**?
 
 ---
 
 ## The Big Picture
 
-Chapters 1 and 2 established two things. First, thermodynamics governs what is possible: reactions proceed when $\Delta G < 0$, proteins fold because the native state is the free-energy minimum, and nothing in a cell violates the second law. Second, structure determines function: a protein's amino acid sequence determines its three-dimensional shape, and its shape determines what it can do.
+Chapters 1 and 2 established two things.
 
-This chapter is about the next step: **how shape becomes action**. Proteins do not function in isolation. They bind things. An enzyme binds a substrate. A receptor binds a hormone. A transporter binds an ion. A structural protein binds other structural proteins. The function of any protein is, at its core, a description of what it binds, how tightly, and under what conditions. Proteins that chemically transform the molecules they bind (**substrates**) by acting as biological catalysts are called **enzymes**.
+- First, thermodynamics governs what is possible, remember a process proceeds proceed when $\Delta G < 0$ since $\Delta G=-T\Delta S_{univ}$ a negative change in energy necessarily means a positive change in total entropy.
+- Second, structure determines function: a protein's amino acid sequence determines its three-dimensional shape, and its shape determines what it can do.
 
-Molecular binding is not a vague concept about proteins "recognizing" each other. It is quantitative, thermodynamic, and predictable. There is a number, the **dissociation constant** ($K_d$), that precisely describes how tightly a protein holds its ligand. There are curves that describe how binding changes with ligand concentration. And there is a phenomenon, **allostery**, in which binding at one site changes binding strength or affinity at a distant site, allowing proteins to integrate information from multiple sources.
+This chapter is about the next step: **how shape becomes action**. Proteins do not function in isolation. They bind things. An enzyme binds a substrate. A receptor binds a hormone. A transporter binds an ion. A structural protein binds other structural proteins *et cetera*. The function of any protein is, at its most basic, a description of what it binds, how tightly it does so, and under what conditions the binding occurrs. Proteins that chemically transform the molecules they bind (known as **substrates**) by acting as biological catalysts are called **enzymes** and is the topic of the next chapter.
 
-All of this will be illustrated by one protein: hemoglobin. Hemoglobin is not just an example of binding; it is the best single example of molecular biology in all of biochemistry. It shows simple binding, cooperative binding, allostery, metabolic regulation, and structural pathology, all in one molecule that most students already know by name. The goal of this chapter is to understand hemoglobin so thoroughly that you could explain, in molecular terms, why a patient with CO poisoning reads 98% on a pulse oximeter while their cells are suffocating. By the end, you will be able to torture your friends and family with in an excruciating amount of detail on how a protein binds what it does.
+Molecular binding is not a vague concept about proteins "recognizing" each other. It is quantitative, thermodynamic, and predictable. There is a number, the **dissociation constant** ($K_\text{d}$), that precisely describes how tightly a protein holds its ligand. There are curves that describe how binding changes with ligand concentration. And there is a phenomenon, **allostery**, in which binding at one site changes binding strength or affinity at a distant site, allowing proteins to integrate information from multiple sources. Not bad for a simple string of amino acids.
 
-The through-line for this chapter is carbon monoxide poisoning. Not because it is the most common presentation you will see, but because it reveals every important feature of binding in one clinical picture: the competition between ligands for a binding site, the role of affinity, the consequences of allostery, and why quantitative reasoning about binding is not an academic exercise. It is the difference between correct treatment and a patient who dies with a reassuring monitor readout.
+We'll see how all of this can be accomplished by looking at Hemoglobin, not only because it's obviously hugely important to life, but because it illustrates very clearly all of the concepts outlined above. Unfortunately for you, by the end of this chapter, you will find Hemoglobin and molecular binding as interesting as I do (hopefully) which means that you might find yourself compelled to share how cool it is at your next social gathering. From first-hand experience, however, I must advise against this and instead insist you just share it with me on your exam.
 
 ---
 
@@ -32,20 +32,19 @@ The through-line for this chapter is carbon monoxide poisoning. Not because it i
 
 ### The Equilibrium View
 
-Binding between a protein and its ligand is a **reversible**, non-covalent interaction. *Note: there are times when something will be covalently attached to a protein but this is not what is meant canonically by "binding".*
+Binding between a protein and its ligand is a **reversible**, non-covalent interaction. *Note: there are times when something will be covalently attached to a protein but this is not what is meant canonically by "binding" so we'll just ignore it for the time being until it becomes relevant later in other chapters.*
 
 The general reaction is:
 
-$$\text{P} + \text{L} \underset{k_{\text{off}}}{\overset{k_{\text{on}}}{\rightleftharpoons}} \text{PL}$$
+$$\text{P} + \text{L} \xrightleftharpoons[k_{\text{off}}]{k_{\text{on}}} \text{PL}$$
 
-where P is the free protein, L is the free ligand, and PL is the protein-ligand complex. Like any reversible reaction, this reaches a dynamic equilibrium. The equilibrium is characterized by two rate constants: $k_{on}$, the rate at which P and L associate, and $k_{off}$, the rate at which PL dissociates.
+where P is the free protein, L is the free **ligand** (the thing being bound), and PL is the protein-ligand complex, what you get when the protein binds the ligand. Like any reversible reaction, this reaches an equilibrium. Remember equilibrium simply means the rates of the forward and reverse reactions are equal. The rate of the forward reaction is given by $V_\text{F}=k_\text{on}[\text{P}][\text{L}]$ and the reverse rate is given by $V_\text{R}=k_\text{off}[\text{PL}]$. If we set these equal to each other:
 
-At equilibrium, the rates of association and dissociation are equal and the Equlibrium constant is referred to as $K_a$:
-
-$$K_a = \frac{[PL]}{[P][L]} = \frac{k_{on}}{k_{off}}$$
 $$k_{on}[\text{P}][\text{L}] = k_{off}[\text{PL}]$$
 
-*Note: Recall that the rate of any reaction (e.g $A \rightarrow B$) is given by $V_o=k[A]$
+Then rearrange to solve for solve for $\frac{k_\text{on}}{k_\text{off}}$ we get the equilibrium constant for this associative event. This equilibrium constant we refer to as the **association constant** $K_\text{a}$
+
+$$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}=\frac{k_\text{on}}{k_\text{off}}$$
 
 Conversely, flipping the binding equation and thus taking the inverse of everything we've done so far what we have is the process, NOT of association but of dissociation with a new equilibrium value $K_d$, the dissociation constant
 
