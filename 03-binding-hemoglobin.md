@@ -55,9 +55,11 @@ Conversely, flipping the binding equation and thus taking the inverse of everyth
 
 $$K_\text{d} = \frac{1}{K_\text{a}} = \frac{[\text{P}][\text{L}]}{[\text{PL}]} = \frac{k_\text{off}}{k_\text{on}}$$
 
-Notice that the units of $K_\text{d}$ are molar ($\text{M}$), much more intuitive than the $\text{M}^{-1}$ given by $K_\text{a}$. A small $K_d$ means tight binding: even at low ligand concentration, most of the protein is occupied. A large $K_d$ means weak binding: you need a high ligand concentration to substantially occupy the protein.
+Notice that the units of $K_\text{d}$ are molar ($\text{M}$), much more intuitive than the $\text{M}^{-1}$ given by $K_\text{a}$. What does the concentration given by $K_\text{d}$ mean then? If we set $[\text{L}]=K_\text{d}$ the equation above becomes
 
-To get an intuition for $K_d$: if $K_d = 10^{-9}$ M (1 nM), then at a ligand concentration of 1 nM, half the protein is bound. If you have a femtomolar $K_d$ ($10^{-15}$ M), the interaction is so tight it is essentially irreversible on biological timescales. Biotin-streptavidin, at $K_d \approx 4 \times 10^{-14}$ M, is the tightest non-covalent interaction known in biology. Hemoglobin's $K_d$ for oxygen is on the order of micromolar, which, as we will see, is precisely tuned for physiological oxygen delivery. We will explore the math in more detail below.
+$$K_\text{d} = \frac{[\text{P}]K_\text{d}}{[\text{PL}]} \therefore [\text{P}]=[\text{PL}]$$
+
+In other words, if $[\text{L}]=K_\text{d}$ then the amount of free protein and the amount of protein in a PL complex is the same. The protein is 50% **saturated**, half of it is bound, half of it is unbound. This is the usefulness of $K_\text{d}$, it shows you how much [L] is needed to half-saturate the enzyme. The smaller the value the less liganed you  need to saturate the enzyme and so *the stronger the binding.* Indeed, ligands with small $K_\text{d}$ for a given enzyme are **strong binders** and vice versa. We'll take a closer look at the mathematics of saturation below.
 
 ### On-Rates, Off-Rates, and What They Mean
 
