@@ -34,7 +34,12 @@ We'll see how all of this can be accomplished by looking at hemoglobin, not only
 
 Binding between a protein and its ligand is a **reversible**, *usually* non-covalent interaction. Interestingly enough, the actual binding event we'll spend most of this chapter examining in excruciating detail IS covalent (coordinate-covalent, to be specific), *but* it's still classified as molecular binding because the $\text{O}_2$ that comes off is the exact same $\text{O}_2$ that went on. It binds to hemoglobin, and later the same two molecules are released unchanged.
 
-The general reaction for protein binding, however, is given by:
+<figure>
+<img src="Assets/Ch03/7287-51e523.png" alt="">
+<figcaption><strong>Figure 3.1.</strong> A protein binding a ligand</figcaption>
+</figure>
+
+The general reaction for protein binding, however, is depicted in Fig 3.1 and given by:
 
 $$\text{P} + \text{L} \xrightleftharpoons[k_{\text{off}}]{k_{\text{on}}} \text{PL}$$
 
