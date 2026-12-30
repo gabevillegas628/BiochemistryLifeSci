@@ -32,7 +32,7 @@ We'll see how all of this can be accomplished by looking at hemoglobin, not only
 
 ### The Equilibrium View
 
-Binding between a protein and its ligand is a **reversible**, *usually* non-covalent interaction. Interestingly enough, the actual binding event we'll spend most of this chapter examining in excruciating detail IS covalent (coordinate-covalent, to be specific), *but* it's still classified as molecular binding because the $\text{O}_2$ that comes off is the exact same $\text{O}_2$ that went on. It binds, goes along for the ride, and leaves unchanged.
+Binding between a protein and its ligand is a **reversible**, *usually* non-covalent interaction. Interestingly enough, the actual binding event we'll spend most of this chapter examining in excruciating detail IS covalent (coordinate-covalent, to be specific), *but* it's still classified as molecular binding because the $\text{O}_2$ that comes off is the exact same $\text{O}_2$ that went on. It binds to hemoglobin, and later the same two molecules are released unchanged.
 
 The general reaction for protein binding, however, is given by:
 
