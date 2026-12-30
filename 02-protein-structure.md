@@ -223,7 +223,7 @@ Given a side chain's apparent pKa and the local pH, you can determine its proton
 | Aspartate | Asp | D | Acidic | Negative (−1) | Yes | ~3.9 |
 | Glutamate | Glu | E | Acidic | Negative (−1) | Yes | ~4.1 |
 
-*Histidine is ~90% deprotonated (neutral) at pH 7.4 given its pKa of 6.0, but sits close enough to physiological pH that small environmental shifts can push it either way. This is what makes it uniquely useful in enzyme active sites.
+*Histidine is ~96% deprotonated (neutral) at pH 7.4 given its pKa of 6.0, but sits close enough to physiological pH that small environmental shifts can push it either way. This is what makes it uniquely useful in enzyme active sites.
 
 ---
 
