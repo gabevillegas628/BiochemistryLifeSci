@@ -415,6 +415,38 @@ The complete molecular account of sickle cell disease is at hand!
 <figcaption><strong>Figure 2.14.</strong> Sickle hemoglobin (HbS) with the E6V mutation in red. (A) One tetramer. (B) Two deoxygenated tetramers in contact. α-globins in pink; β-globins in teal PDB: 2HBS, Harrington et al., https://doi.org/10.1006/jmbi.1997.1253 (1997).</figcaption>
 </figure>
 
+**1. Callback (1 or 2 sentences)**
+
+- Sticky patch from Tertiary Structure: E6V puts a valine on the surface
+- Hemoglobin has four subunits, and the two beta chains each carry the patch
+
+**2. Why only without oxygen?**
+
+- Losing oxygen changes hemoglobin's shape (just covered in Quaternary Structure)
+- In the deoxy shape, a neighbor's patch fits the pocket. In the oxy shape, it doesn't
+- Point to Fig 2.14B
+
+**3. From two molecules to a fiber**
+
+- Patch meets pocket, then another molecule joins, and another
+- Long, stiff fibers fill the red cell
+- Flexible disc becomes a rigid sickle
+
+**4. From cell to patient**
+
+- Rigid cells block small vessels: pain crises, organ damage
+- Fragile cells burst early: anemia
+- What sets it off: altitude, hard exercise, lung infection (all low oxygen)
+
+**5. Why is the mutation still around?**
+
+- Two copies: disease. One copy: usually healthy, with protection against severe malaria
+- So it persists where malaria is common
+
+**6. Closer**
+
+- One DNA letter → one amino acid → patch → fiber → cell → patient
+
 Normal adult hemoglobin (HbA) is an $\alpha_2\beta_2$ tetramer. The beta chain carries glutamate at position 6 (Glu6) which appears on the surface once folded (Fig 2.14). This is perfectly normal, a polar charged amino acid on the protein surface, making hydrogen bonds with water, everyone is happy, the world hums along happily.
 
 In sickle hemoglobin (HbS), the mRNA codon for Glu6 (GAG) is mutated to GUG (coding for Val) as mentioned above. Valine is nonpolar and hydrophobic. On the surface of the protein, exposed to aqueous solvent, valine is thermodynamically out of place. It creates a small hydrophobic sticky patch at position 6 of each beta chain.
