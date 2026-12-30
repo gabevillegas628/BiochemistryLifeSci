@@ -423,6 +423,8 @@ The nastiest part of this is that the cooperativity we saw in the "quartenary st
 
 These long polymers of hemoglobin now fill the erythrocyte (red blood cell) and turn it from a friendly little dimpled disk into an angry crescent shape which can eventually snag each other and phsycially clog/occlude small vessels further exacerbating the situation: now we are worse at binding oxygen AND can't deliver the little oxygen we have. Additionally these blockages cause pain and organ damage. To top off this Greek tragedy, the sickle shaped cells themselves are fragile and so burst, further decreasing our oxygen carrying capacity. Truly not a great situation.
 
+What triggers an anemic episode? Well, since polymerization and everything that follows requires low $\text{O}_2$ levels the triggers are what you would expect: High altitude, lung infections, strenuous exercise, anything that would decrease the amount of $\text{O}_2$ available.
+
 **5. Why is the mutation still around?**
 
 - Two copies: disease. One copy: usually healthy, with protection against severe malaria
