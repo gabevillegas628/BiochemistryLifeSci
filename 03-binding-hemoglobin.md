@@ -59,7 +59,7 @@ Notice that the units of $K_\text{d}$ are molar ($\text{M}$), much more intuitiv
 
 $$K_\text{d} = \frac{[\text{P}]K_\text{d}}{[\text{PL}]} \therefore [\text{P}]=[\text{PL}]$$
 
-In other words, if $[\text{L}]=K_\text{d}$ then the amount of free protein and the amount of protein in a PL complex is the same. The protein is 50% **saturated**, half of it is bound, half of it is unbound. This is the usefulness of $K_\text{d}$, it shows you how much [L] is needed to half-saturate the enzyme. The smaller the value the less liganed you  need to saturate the enzyme and so *the stronger the binding.* Indeed, ligands with small $K_\text{d}$ for a given enzyme are **strong binders** and vice versa. We'll take a closer look at the mathematics of saturation below.
+In other words, if $[\text{L}]=K_\text{d}$ then the amount of free protein and the amount of protein in a PL complex is the same. The protein is 50% **saturated**, half of it is bound, half of it is unbound. This is the usefulness of $K_\text{d}$, it shows you how much [L] is needed to half-saturate the protein. The smaller the value the less liganed you need to saturate the protein and so *the stronger the binding.* Indeed, ligands with small $K_\text{d}$ for a given protein are **strong binders** and vice versa. We'll take a closer look at the mathematics of saturation below.
 
 ### On-Rates, Off-Rates, and What They Mean
 
