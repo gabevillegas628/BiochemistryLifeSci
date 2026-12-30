@@ -42,7 +42,7 @@ where P is the free protein, L is the free **ligand** (the thing being bound), a
 
 $$k_{on}[\text{P}][\text{L}] = k_{off}[\text{PL}]$$
 
-Then rearrange to solve for solve for $\frac{k_\text{on}}{k_\text{off}}$ we get the equilibrium constant for this associative event. This equilibrium constant we refer to as the **association constant** $K_\text{a}$
+Then rearrange to solve for solve for $\frac{k_\text{on}}{k_\text{off}}$ we get the equilibrium constant for this associative event. This equilibrium constant we refer to as the **association constant** $K_\text{a}$. Just to make your life more difficult, this is easy to confuse with the *acid dissociation constant* $K_\text{a}$ from chapter 1 so it's always important to keep in mind the *context* of what's being discussed.
 
 $$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}=\frac{k_\text{on}}{k_\text{off}}$$
 
