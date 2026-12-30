@@ -425,27 +425,6 @@ These long polymers of hemoglobin now fill the erythrocyte (red blood cell) and 
 
 What triggers a sickle cell crisis? Well, since polymerization and everything that follows requires low $\text{O}_2$ levels the triggers are what you would expect: High altitude, lung infections, strenuous exercise, anything that would decrease the amount of $\text{O}_2$ available.
 
-**5. Why is the mutation still around?**
-
-- Two copies: disease. One copy: usually healthy, with protection against severe malaria
-- So it persists where malaria is common
-
-**6. Closer**
-
-- One DNA letter → one amino acid → patch → fiber → cell → patient
-
-Normal adult hemoglobin (HbA) is an $\alpha_2\beta_2$ tetramer. The beta chain carries glutamate at position 6 (Glu6) which appears on the surface once folded (Fig 2.14). This is perfectly normal, a polar charged amino acid on the protein surface, making hydrogen bonds with water, everyone is happy, the world hums along happily.
-
-In sickle hemoglobin (HbS), the mRNA codon for Glu6 (GAG) is mutated to GUG (coding for Val) as mentioned above. Valine is nonpolar and hydrophobic. On the surface of the protein, exposed to aqueous solvent, valine is thermodynamically out of place. It creates a small hydrophobic sticky patch at position 6 of each beta chain.
-
-Complementary to this patch is a hydrophobic pocket on the surface of another hemoglobin subunit. In oxygenated HbS, that pocket is occupied by a side chain from within the same molecule; the patch and the pocket cannot interact. In deoxygenated HbS, a conformational change (the T-state transition that normally accompanies oxygen release) exposes the hydrophobic pocket.
-
-Now the sticky patch on one HbS molecule can insert into the exposed pocket of a neighboring HbS molecule. This nucleates a growing polymer: each molecule added exposes its own pocket at the end, ready to accept the next molecule's sticky patch. The result is long, rigid fibers of polymerized HbS that span the interior of the red blood cell, distorting it from a flexible biconcave disc into a stiff, crescent-shaped sickle.
-
-The clinical consequences follow directly from the structural properties of sickled cells. Rigid cells cannot deform to squeeze through capillaries, so they obstruct small vessels: this causes the excruciating vaso-occlusive pain crises characteristic of the disease, and over time, ischemic damage to any organ with a microvascular supply (spleen, kidney, brain, bone). Sickled cells are also mechanically fragile and rupture prematurely, causing hemolytic anemia.
-
-The molecular logic also explains the epidemiology. Sickling occurs specifically in deoxygenated conditions: in tissues with high metabolic demand, at altitude, during exertion, or in the low-oxygen environment that the malaria parasite creates inside red blood cells as it completes its lifecycle. Individuals with sickle cell trait (one normal and one sickle beta-globin gene, HbA/HbS) have enough HbA to prevent significant sickling under most conditions but enough HbS to create hostile conditions for malaria. In regions of sub-Saharan Africa where malaria is endemic, carrying one copy of the sickle mutation confers a survival advantage. The mutation persists in the population because heterozygotes survive malaria at higher rates than normal homozygotes, even though HbS homozygotes suffer from a severe disease.
-
 ### Protein Misfolding Diseases
 
 The Anfinsen experiment shows that the native state is the thermodynamic minimum. But "thermodynamic minimum" means the most stable accessible state under physiological conditions, not the most stable state that could possibly exist. Some proteins can become trapped in alternative stable conformations that are not the native state but are too stable to spontaneously correct. These misfolded states can be not just non-functional but actively destructive.
