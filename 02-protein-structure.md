@@ -423,24 +423,6 @@ The nastiest part of this is that the cooperativity we saw in the "quartenary st
 
 These long polymers of hemoglobin now fill the erythrocyte (red blood cell) and turn it from a friendly little dimpled disk into an angry crescent shape which can eventually snag each other and phsycially clog/occlude small vessels further exacerbating the situation: now we are worse at binding oxygen AND can't deliver the little oxygen we have. Additionally these blockages cause pain and organ damage. To top off this Greek tragedy, the sickle shaped cells themselves are fragile and so burst, further decreasing our oxygen carrying capacity. Truly not a great situation.
 
-**2. Why only without oxygen?**
-
-- Losing oxygen changes hemoglobin's shape (just covered in Quaternary Structure)
-- In the deoxy shape, a neighbor's patch fits the pocket. In the oxy shape, it doesn't
-- Point to Fig 2.14B
-
-**3. From two molecules to a fiber**
-
-- Patch meets pocket, then another molecule joins, and another
-- Long, stiff fibers fill the red cell
-- Flexible disc becomes a rigid sickle
-
-**4. From cell to patient**
-
-- Rigid cells block small vessels: pain crises, organ damage
-- Fragile cells burst early: anemia
-- What sets it off: altitude, hard exercise, lung infection (all low oxygen)
-
 **5. Why is the mutation still around?**
 
 - Two copies: disease. One copy: usually healthy, with protection against severe malaria
