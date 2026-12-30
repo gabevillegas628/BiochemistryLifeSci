@@ -170,11 +170,11 @@ Rather than listing all twenty alphabetically, which is how every student memori
 <figcaption><strong>Figure 2.6.</strong> Phosphorylation of serine</figcaption>
 </figure>
 
-**Serine (Ser, S) and Threonine (Thr, T):** Both carry a hydroxyl group: the side chain is a small alcohol. Both can hydrogen bond, and both are common sites of **phosphorylation** by protein **kinases** (covered in a later chapter on signal transduction). Because their hydroxyl groups are good nucleophiles at physiological pH, serine and threonine frequently appear in enzyme active sites.
+**Serine (Ser, S) and Threonine (Thr, T):** Both carry a hydroxyl group: the side chain is a small alcohol. Both can hydrogen bond, and both are common sites of **phosphorylation** by protein **kinases** (covered in a later chapter on signal transduction).
 
 **Cysteine (Cys, C):** The sulfhydryl group (-SH) makes cysteine chemically unusual. In reducing environments (the cytoplasm), cysteine exists as the free thiol (-SH). In oxidizing environments (the endoplasmic reticulum, an organelle where secreted proteins are processed and folded, and the extracellular space), two cysteine residues can be oxidized to form a disulfide bond (-S-S-). Disulfide bonds dramatically stabilize proteins that are secreted from cells and must function in environments less controlled than the cytoplasm. Cysteine is also a nucleophile and metal-binding ligand in many enzyme active sites.
 
-**Asparagine (Asn, N) and Glutamine (Gln, Q):** Both carry amide groups, which can donate and accept hydrogen bonds but do not ionize at any physiological pH. Asparagine and glutamine are common sites of **glycosylation** (attachment of carbohydrate chains), particularly on extracellular proteins. They can be thought of as the non-ionizing versions of aspartate and glutamate.
+**Asparagine (Asn, N) and Glutamine (Gln, Q):** Both carry amide groups, which can donate and accept hydrogen bonds but do not ionize at any physiological pH. Asparagine is a common site for **glycosylation** (attachment of carbohydrate chains), particularly on extracellular proteins, why this matter we'll come back to when we look at carbohydrates more closely. They can be thought of as the non-ionizing versions of aspartate and glutamate.
 
 #### Positively Charged (Basic)
 
