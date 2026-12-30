@@ -32,9 +32,9 @@ We'll see how all of this can be accomplished by looking at Hemoglobin, not only
 
 ### The Equilibrium View
 
-Binding between a protein and its ligand is a **reversible**, non-covalent interaction. *Note: there are times when something will be covalently attached to a protein but this is not what is meant canonically by "binding" so we'll just ignore it for the time being until it becomes relevant later in other chapters.*
+Binding between a protein and its ligand is a **reversible**, *usually*non-covalent interaction. Interstingly enough, the actual binding event we'll spend most of this chapter examining in excruciating detail IS covalent (coordinate-covalent to be specific) *but* the reason it's still classified as molecular binding and not an actual chemical reaction is that the association is reversible.
 
-The general reaction is:
+The general reaction is for protein binding, however, is given by:
 
 $$\text{P} + \text{L} \xrightleftharpoons[k_{\text{off}}]{k_{\text{on}}} \text{PL}$$
 
