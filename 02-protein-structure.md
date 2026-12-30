@@ -52,7 +52,7 @@ Continuing on with my hamfisted analogy, the magnitude of attraction (or repulsi
 
 $$\text{E}=\text{k}\frac{q_{1}q_{2}}{\text{D}\cdot r}$$
 
-Where $\text{k}=1389$, the charge values (q) are in charge units (i.e., $\text{Na}^{+}=+1; \text{Cl}^{-}=-1$), and r is the distance between the charges **in Å.** Using these constants, the value of E will be in $\frac{\text{kJ}}{\text{mol}}$.
+Where $\text{k}=1389$, the charge values (q) are in charge units (i.e., $\text{Na}^{+}=+1; \text{Cl}^{-}=-1$), and r is the distance between the charges **in Å.** Using these constants, the value of E will be in $\frac{\text{kJ}}{\text{mol}}$. $\text{D}$ is the **dielectric constant**. This accounts for the "stuff" in between the two charges getting in the way, decreasing the energy between them whether it's positive or negative. For water D=80 (unitless) and is what we'll be using as a rule (for reference D=1 in a vacuum since there's *nothing* in the way).
 
 ### Hydrophobic Interactions
 
