@@ -117,7 +117,7 @@ Amino acids are linked into chains by **peptide bonds**, formed when the carboxy
 </figure>
 
 <figure class="fig-left">
-<img src="Assets/Ch02/Protein-Stuff-1-79b28f.svg" alt="" width="240">
+<img src="Assets/Ch02/PBResonance-8bccba.svg" alt="" width="240">
 <figcaption><strong>Figure 2.3</strong> Resonance of the peptide bond gives it partial double bond characteristics and so a peptide bond is planar.</figcaption>
 </figure>
 
@@ -182,7 +182,7 @@ Rather than listing all twenty alphabetically, which is how every student memori
 
 **Arginine (Arg, R):** The guanidinium group has a pKa above 12. Arginine is essentially always positively charged at any biological pH. The guanidinium group is planar and can form multiple hydrogen bonds simultaneously, making arginine an especially effective binder of phosphate groups and carboxylate groups. Where lysine is a single positive charge on a flexible tether, arginine is a flat, multi-dentate positive group. Many enzyme active sites use arginine specifically to grip phosphate-containing substrates.
 
-**Histidine (His, H):** The imidazole side chain has a pKa of approximately 6.0 in free solution, and this is what makes histidine biochemically unique. At pH 7.4, histidine is just above its pKa, meaning it sits near the 50/50 boundary between protonated (positively charged, His$^+$H) and deprotonated (neutral, His) forms. A small shift in local pH or a change in nearby electrostatic environment (as discussed in Chapter 1) can push histidine from one form to the other. This makes histidine the only amino acid that can act as both an acid and a base at physiological pH, which is why it appears in the active site of an enormous fraction of all enzymes. When you encounter an enzyme mechanism in a later chapter and there is a histidine doing the proton-shuffling, this is why.
+**Histidine (His, H):** The imidazole side chain has a pKa of approximately 6.0 in free solution, and this is what makes histidine biochemically unique. In many situations, such as in the active site of a protein where catalysis ocurrs, the $\text{pK}_a$ of His is very close to 7. This means that these Histidines at pH 7.4, sit just above its pKa, close to the 50/50 boundary between protonated (positively charged, His$^+$) and deprotonated (neutral, His) forms. A small shift in local pH or a change in nearby electrostatic environment (as discussed in Chapter 1) can push histidine from one form to the other. This makes histidine the only amino acid that can act as both an acid and a base at physiological pH, which is why it appears in the active site of an enormous fraction of all enzymes. When you encounter an enzyme mechanism in a later chapter and there is a histidine doing the proton-shuffling, this is why.
 
 #### Negatively Charged (Acidic)
 
