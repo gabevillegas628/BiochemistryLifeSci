@@ -415,10 +415,7 @@ The complete molecular account of sickle cell disease is at hand!
 <figcaption><strong>Figure 2.14.</strong> Sickle hemoglobin (HbS) with the E6V mutation in red. (A) One tetramer. (B) Two deoxygenated tetramers in contact. α-globins in pink; β-globins in teal PDB: 2HBS, Harrington et al., https://doi.org/10.1006/jmbi.1997.1253 (1997).</figcaption>
 </figure>
 
-**1. Callback (1 or 2 sentences)**
-
-- Sticky patch from Tertiary Structure: E6V puts a valine on the surface
-- Hemoglobin has four subunits, and the two beta chains each carry the patch
+Remember the mutation that causes sickle cell (E6V) that was introduced in the "tertiary structure" section above. This creates a hydrophobic patch on the protein surface which we call "sticky" since it allows other non-polar regions to form hydrophobic interactions with the valine that now occupies that region. In normal $\beta$ globin there is an unusual Phe/Leu pair on the surface at positions XX and YY. These Phe/Leu pairs are able to interact with V6 and "stick" to it causing two Hemoglobins to stick together. This leaves another V6 available to form more interactions and so on. The effect is that while in Fig 2.14B we see to hemoglobin heterotetramers stick together, the remaining exposed V6 allows the process to occurr again, and then again until eventually we have a polymer of hemoglobin molecules. The nastiest part of this is that the V6 and Phe/Leu patches only line up in **deoxy**hemoglobin (hemoglobin not bound to oxygen) so polymerization can only start when oxygen levels are low and once it occurs, hemoglobin can no longer bind oxygen as efficiently since in order to do so it would have to break the polymer (breaking interactions requires energy recall). These long polymers of hemoglobin now fill the erythrocyte (red blood cell) and turn it from a friendly little dimpled disk into an angry crescent shape which can eventually clog arteries further exacerbating the situation: now we are worse at binding oxygen AND can't deliver the little oxygen we have. Additionally these blockages cause pain and organ damage, the sickle shaped cells are fragile and so burst, further decreasing our oxygen carrying capacity. Truly not a great situation.
 
 **2. Why only without oxygen?**
 
