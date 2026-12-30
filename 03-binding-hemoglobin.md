@@ -46,13 +46,13 @@ Then rearrange to solve for solve for $\frac{k_\text{on}}{k_\text{off}}$ we get 
 
 $$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}=\frac{k_\text{on}}{k_\text{off}}$$
 
-Conversely, flipping the binding equation and thus taking the inverse of everything we've done so far what we have is the process, NOT of association but of dissociation with a new equilibrium value $K_d$, the dissociation constant
+Conversely, flipping the binding equation and thus taking the inverse of everything we've done so far what we have is the process, NOT of association but of dissociation with a new equilibrium value $K_\text{d}$, the dissociation constant
 
 Rearranging gives the **dissociation constant** $K_d$:
 
-$$K_d = \frac{1}{K_a} = \frac{[\text{P}][\text{L}]}{[\text{PL}]} = \frac{k_{off}}{k_{on}}$$
+$$K_\text{d} = \frac{1}{K_\text{a}} = \frac{[\text{P}][\text{L}]}{[\text{PL}]} = \frac{k_\text{off}}{k_\text{on}}$$
 
-Notice that the units of $K_d$ are molar ($M$), much more intuitive than the $M^{-1}$ given by $K_a$. A small $K_d$ means tight binding: even at low ligand concentration, most of the protein is occupied. A large $K_d$ means weak binding: you need a high ligand concentration to substantially occupy the protein.
+Notice that the units of $K_\text{d}$ are molar ($\text{M}$), much more intuitive than the $\text{M}^{-1}$ given by $K_\text{a}$. A small $K_d$ means tight binding: even at low ligand concentration, most of the protein is occupied. A large $K_d$ means weak binding: you need a high ligand concentration to substantially occupy the protein.
 
 To get an intuition for $K_d$: if $K_d = 10^{-9}$ M (1 nM), then at a ligand concentration of 1 nM, half the protein is bound. If you have a femtomolar $K_d$ ($10^{-15}$ M), the interaction is so tight it is essentially irreversible on biological timescales. Biotin-streptavidin, at $K_d \approx 4 \times 10^{-14}$ M, is the tightest non-covalent interaction known in biology. Hemoglobin's $K_d$ for oxygen is on the order of micromolar, which, as we will see, is precisely tuned for physiological oxygen delivery. We will explore the math in more detail below.
 
