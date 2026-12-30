@@ -1,6 +1,6 @@
 # Chapter 3: Molecular Binding and Hemoglobin
 
-![Chapter 3 banner: Moledcular binding](Assets/Ch03/Binding.png)
+![Chapter 3 banner: Molecular binding](Assets/Ch03/Binding.png)
 
 ---
 
@@ -17,14 +17,14 @@ Keep these scenarios in your mind as you read through the chapter and see if you
 
 Chapters 1 and 2 established two things.
 
-- First, thermodynamics governs what is possible, remember a process proceeds proceed when $\Delta G < 0$ since $\Delta G=-T\Delta S_{univ}$ a negative change in free energy necessarily means a positive change in total entropy.
+- First, thermodynamics governs what is possible, remember a process proceeds when $\Delta G < 0$, since $\Delta G=-T\Delta S_{univ}$, a negative change in free energy necessarily means a positive change in total entropy.
 - Second, structure determines function: a protein's amino acid sequence determines its three-dimensional shape, and its shape determines what it can do.
 
-This chapter is about the next step: **how shape becomes action**. Proteins do not function in isolation. They bind things. An enzyme binds a substrate. A receptor binds a hormone. A transporter binds an ion. A structural protein binds other structural proteins *et cetera*. The function of any protein is, at its most basic, a description of what it binds, how tightly it does so, and under what conditions the binding occurrs. Proteins that chemically transform the molecules they bind (known as **substrates**) by acting as biological catalysts are called **enzymes** and is the topic of the next chapter.
+This chapter is about the next step: **how shape becomes action**. Proteins do not function in isolation. They bind things. An enzyme binds a substrate. A receptor binds a hormone. A transporter binds an ion. A structural protein binds other structural proteins, *et cetera*. The function of any protein is, at its most basic, a description of what it binds, how tightly it does so, and under what conditions the binding occurs. Proteins that chemically transform the molecules they bind (known as **substrates**) by acting as biological catalysts are called **enzymes** and are the topic of the next chapter.
 
 Molecular binding is not a vague concept about proteins "recognizing" each other. It is quantitative, thermodynamic, and predictable. There is a number, the **dissociation constant** ($K_\text{d}$), that precisely describes how tightly a protein holds its ligand. There are curves that describe how binding changes with ligand concentration. And there is a phenomenon, **allostery**, in which binding at one site changes binding strength or affinity at a distant site, allowing proteins to integrate information from multiple sources. Not bad for a simple string of amino acids.
 
-We'll see how all of this can be accomplished by looking at Hemoglobin, not only because it's obviously hugely important to life, but because it illustrates very clearly all of the concepts outlined above. Unfortunately for you, by the end of this chapter, you will find Hemoglobin and molecular binding as interesting as I do (hopefully) which means that you might find yourself compelled to share how cool it is at your next social gathering. From first-hand experience, however, I must advise against this and instead insist you just share it with me on your exam.
+We'll see how all of this can be accomplished by looking at hemoglobin, not only because it's obviously hugely important to life, but because it illustrates very clearly all of the concepts outlined above. Unfortunately for you, by the end of this chapter, you will find hemoglobin and molecular binding as interesting as I do (hopefully), which means that you might find yourself compelled to share how cool it is at your next social gathering. From first-hand experience, however, I must advise against this and instead insist you just share it with me on your exam.
 
 ---
 
@@ -32,21 +32,21 @@ We'll see how all of this can be accomplished by looking at Hemoglobin, not only
 
 ### The Equilibrium View
 
-Binding between a protein and its ligand is a **reversible**, *usually*non-covalent interaction. Interstingly enough, the actual binding event we'll spend most of this chapter examining in excruciating detail IS covalent (coordinate-covalent to be specific) *but* the reason it's still classified as molecular binding and not an actual chemical reaction is that the association is reversible.
+Binding between a protein and its ligand is a **reversible**, *usually* non-covalent interaction. Interestingly enough, the actual binding event we'll spend most of this chapter examining in excruciating detail IS covalent (coordinate-covalent, to be specific), *but* it's still classified as molecular binding because the $\text{O}_2$ that comes off is the exact same $\text{O}_2$ that went on. It binds, goes along for the ride, and leaves unchanged.
 
-The general reaction is for protein binding, however, is given by:
+The general reaction for protein binding, however, is given by:
 
 $$\text{P} + \text{L} \xrightleftharpoons[k_{\text{off}}]{k_{\text{on}}} \text{PL}$$
 
-where P is the free protein, L is the free **ligand** (the thing being bound), and PL is the protein-ligand complex, what you get when the protein binds the ligand. Like any reversible reaction, this reaches an equilibrium. Remember equilibrium simply means the rates of the forward and reverse reactions are equal. The rate of the forward reaction is given by $V_\text{F}=k_\text{on}[\text{P}][\text{L}]$ and the reverse rate is given by $V_\text{R}=k_\text{off}[\text{PL}]$. If we set these equal to each other:
+where P is the free protein, L is the free **ligand** (the thing being bound), and PL is the protein-ligand complex, what you get when the protein binds the ligand. Like any reversible reaction, this reaches an equilibrium. Remember, equilibrium simply means the rates of the forward and reverse reactions are equal. The rate of the forward reaction is given by $V_\text{F}=k_\text{on}[\text{P}][\text{L}]$ and the reverse rate is given by $V_\text{R}=k_\text{off}[\text{PL}]$. If we set these equal to each other:
 
-$$k_{on}[\text{P}][\text{L}] = k_{off}[\text{PL}]$$
+$$k_\text{on}[\text{P}][\text{L}] = k_\text{off}[\text{PL}]$$
 
-Then rearrange to solve for solve for $\frac{k_\text{on}}{k_\text{off}}$ we get the equilibrium constant for this associative event. This equilibrium constant we refer to as the **association constant** $K_\text{a}$. Just to make your life more difficult, this is easy to confuse with the *acid dissociation constant* $K_\text{a}$ from chapter 1 so it's always important to keep in mind the *context* of what's being discussed.
+then rearrange to solve for $\frac{k_\text{on}}{k_\text{off}}$, we get the equilibrium constant for this associative event. This equilibrium constant we refer to as the **association constant** $K_\text{a}$. Just to make your life more difficult, this is easy to confuse with the *acid dissociation constant* $K_\text{a}$ from Chapter 1, so it's always important to keep in mind the *context* of what's being discussed.
 
 $$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}=\frac{k_\text{on}}{k_\text{off}}$$
 
-Conversely, flipping the binding equation and thus taking the inverse of everything we've done so far what we have is the process, NOT of association but of dissociation with a new equilibrium value $K_\text{d}$, the dissociation constant
+Conversely, flipping the binding equation and thus taking the inverse of everything we've done so far, what we have is the process, NOT of association, but of dissociation, with a new equilibrium value $K_\text{d}$, the dissociation constant:
 
 $$K_\text{d} = \frac{1}{K_\text{a}} = \frac{[\text{P}][\text{L}]}{[\text{PL}]} = \frac{k_\text{off}}{k_\text{on}}$$
 
