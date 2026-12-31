@@ -98,7 +98,7 @@ $$\theta = \frac{[\text{L}]}{K_\text{d}+[\text{L}]}$$
 
 This is a hyperbola. When $[\text{L}] = K_\text{d}$, $\theta = 0.5$: half the sites are occupied like we identified above, but now we have a mathematical model to see how much of the enzyme is bound at *any* [L].
 
-The hyperbolic binding curve has a specific shape that carries information. It is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. This means a hyperbolic protein is most sensitive to ligand concentration changes around the $K_d$. Below and above the $K_d$, changing the concentration has progressively less effect on saturation.
+The hyperbolic binding curve has a specific shape that carries information. It is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. This means a hyperbolic protein is most sensitive to ligand concentration changes around the $K_d$. Above the $K_d$, changing the concentration has progressively less effect on saturation.
 
 For oxygen delivery, the relevant question is: how much does saturation change between lung partial pressures (where the protein should load) and tissue partial pressures (where the protein should unload)? The answer depends entirely on the shape of the binding curve and where the $K_d$ sits relative to those physiological pressures.
 
