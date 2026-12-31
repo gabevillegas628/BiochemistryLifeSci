@@ -59,7 +59,9 @@ Notice that the units of $K_\text{d}$ are molar ($\text{M}$), much more intuitiv
 
 $$K_\text{d} = \frac{[\text{P}]K_\text{d}}{[\text{PL}]} \therefore [\text{P}]=[\text{PL}]$$
 
-In other words, if $[\text{L}]=K_\text{d}$, then the amount of free protein and the amount of protein in a PL complex are the same. The protein is 50% **saturated**, half of it is bound, half of it is unbound. This is the usefulness of $K_\text{d}$, it shows you how much $[\text{L}]$ is needed to half-saturate the protein. The smaller the value, the less ligand you need to saturate the protein, and so *the stronger the binding.* Indeed, ligands with small $K_\text{d}$ for a given protein are **strong binders** and vice versa. For example, one of the strongest binding events is between biotin and streptavidin, with a $K_\text{d} = 1\times10^{-8}\ \mu\text{M}$. Compare this to a typical antibody/antigen binding event, for example the D1.3 antibody we saw in Chapter 2, which has a $K_\text{d} = 0.02\ \mu\text{M}$. Notice the biotin/streptavidin interaction is about 2 *million* times stronger than the antibody interaction. We'll take a closer look at the mathematics of saturation below.
+In other words, if $[\text{L}]=K_\text{d}$, then the amount of free protein and the amount of protein in a PL complex are the same. The protein is 50% **saturated**, half of it is bound, half of it is unbound. This is the usefulness of $K_\text{d}$, it shows you how much $[\text{L}]$ is needed to half-saturate the protein. The smaller the value, the less ligand you need to saturate the protein, and so *the stronger the binding.* Indeed, ligands with small $K_\text{d}$ for a given protein are **strong binders** and vice versa. For example, one of the strongest binding events is between biotin and streptavidin, with a $K_\text{d} = 1\times10^{-8}\ \mu\text{M}$. Compare this to a typical antibody/antigen binding event, for example the D1.3 antibody we saw in Chapter 2, which has a $K_\text{d} = 0.02\ \mu\text{M}$. Notice the biotin/streptavidin interaction is about 2 *million* times stronger than the antibody interaction.
+
+Now look back at $K_\text{d} = \frac{k_\text{off}}{k_\text{on}}$. $K_\text{d}$ is really a tug of war between how fast the ligand lets go and how fast it grabs on. Grabbing on has a speed limit, because the two molecules have to bump into each other first, and they can only do that as fast as they can diffuse. Letting go has no such limit, it can be as slow as it wants. So when something binds *very* tightly, it's mostly because it's slow to leave. Remember this for later: **tight binding usually means slow release.** We'll take a closer look at the mathematics of saturation below.
 
 ### Fractional Saturation and the Binding Curve
 
@@ -69,25 +71,27 @@ Define the fractional saturation $\theta$ as the fraction of binding sites occup
 
 $$\theta = \frac{\text{Sites Occupied}}{\text{Total number of sites}} = \frac{[\text{PL}]}{[\text{P}] + [\text{PL}]}$$
 
-While this is objectively true, it's not very useful. How do we measure $[\text{PL}]$? If we could the job would be done, since this section in the textbook exists clearly that's not always an option. Let's see if we can get rid of things we *can't* measure and replace them with things we *can*. Take the $K_a$ definition above:
+While this is objectively true, it's not very useful. How do we measure $[\text{PL}]$? If we could, the job would be done. Since this section in the textbook exists, clearly that's not always an option. Let's see if we can get rid of things we *can't* measure and replace them with things we *can*. Take the $K_\text{a}$ definition above:
 
 $$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}$$
 
-and solve instead for $[\text{PL}]$ which gives us the following.
+and solve instead for $[\text{PL}]$, which gives us the following:
 
 $$[\text{PL}] = K_\text{a}[\text{P}][\text{L}]$$
 
-Substituting this definition of $[\text{PL}]$ into the equation for $\theta$ gives
+Substituting this definition of $[\text{PL}]$ into the equation for $\theta$ gives:
 
-$$\theta = \frac{K_a[\text{P}][\text{L}]}{[\text{P}] + (K_a[\text{P}][\text{L}])}$$
+$$\theta = \frac{K_\text{a}[\text{P}][\text{L}]}{[\text{P}] + (K_\text{a}[\text{P}][\text{L}])}$$
 
-That looks gnarly but if we factor out $K_a[\text{P}]$ from the right side we get this:
+That looks gnarly, but if we factor out $K_\text{a}[\text{P}]$ from the top and bottom, we get this:
 
-$$\theta = \frac{\cancel{K_a[\text{P}]}([\text{L}])}{\cancel{K_a[\text{P}]}(\frac{1}{K_a} + [\text{L}])}$$
+$$\theta = \frac{\cancel{K_\text{a}[\text{P}]}([\text{L}])}{\cancel{K_\text{a}[\text{P}]}(\frac{1}{K_\text{a}} + [\text{L}])}$$
 
 Which leaves something much simpler:
 
-$$\theta = \frac{[\text{L}]}{\frac{1}{K_\text{a}}+[\text{L}]}$$Now remember that $K_d = \frac{1}{K_a}$ which leaves us, mercifully, with a very simple equation:
+$$\theta = \frac{[\text{L}]}{\frac{1}{K_\text{a}}+[\text{L}]}$$
+
+Now remember that $K_\text{d} = \frac{1}{K_\text{a}}$, which leaves us, mercifully, with a very simple equation:
 
 $$\theta = \frac{[\text{L}]}{K_\text{d}+[\text{L}]}$$
 
@@ -96,11 +100,11 @@ $$\theta = \frac{[\text{L}]}{K_\text{d}+[\text{L}]}$$
 <figcaption><strong>Figure 3.2.</strong> Generic fractional saturation curve</figcaption>
 </figure>
 
-This is a hyperbola. When $[\text{L}] = K_\text{d}$, $\theta = 0.5$: half the sites are occupied like we identified above, but now we have a mathematical model to see how much of the enzyme is bound at *any* [L]. An important thing to keep in mind is that the [L] we're working with here is based on the equilibrium constant $K_\text{a}$, so the [L] we see in the fractional saturation equation is the free ligand concentration *at equilibrium* and **not** the amount of ligand added to the system. That requires a bit of extra math that is the subject of one of the problem set questions.
+This is a hyperbola (Fig 3.2). When $[\text{L}] = K_\text{d}$, $\theta = 0.5$: half the sites are occupied, like we identified above, but now we have a mathematical model to see how much of the protein is bound at *any* $[\text{L}]$. An important thing to keep in mind is that the $[\text{L}]$ we're working with here is based on the equilibrium constant $K_\text{a}$, so the $[\text{L}]$ we see in the fractional saturation equation is the free ligand concentration *at equilibrium* and **not** the amount of ligand added to the system. That requires a bit of extra math that is the subject of one of the problem set questions.
 
-Additionally, notice that the saturation curve is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. Around $[\text{L}]=K_\text{d}$ the curve is pseudo-linear allowing saturation to vary with changing ligand concentrations. Its not by coincidence, then, that the $K_\text{d}$ value of any given protein/ligand pair tend to be very close to the physiologically relevant concentration the ligand is found at in the cell.
+Additionally, notice that the saturation curve is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. Around $[\text{L}]=K_\text{d}$ the curve is pseudo-linear allowing saturation to vary with changing ligand concentrations. It's not a coincidence, then, that proteins whose job is to *respond* to changes in ligand concentration tend to have a $K_\text{d}$ close to the concentration of that ligand in the body. If the $K_\text{d}$ is way lower, the protein is basically always full. If it's way higher, the protein is basically always empty. Either way, it can't react when something changes. Not every protein has this job, though. Streptavidin just grabs biotin and doesn't let go.
 
-For oxygen delivery, the relevant question is: how much does saturation change between lung partial pressures (where the protein should load) and tissue partial pressures (where the protein should unload)? The answer depends entirely on the shape of the binding curve and where the $K_d$ sits relative to those physiological pressures.
+For oxygen delivery, the relevant question is: how much does saturation change between lung partial pressures (where the protein should load) and tissue partial pressures (where the protein should unload)? The answer depends entirely on the shape of the binding curve and where the $K_\text{d}$ sits relative to those physiological pressures.
 
 ---
 
