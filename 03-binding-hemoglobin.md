@@ -79,7 +79,7 @@ $$[\text{PL}] = K_\text{a}[\text{P}][\text{L}]$$
 
 Substituting this definition of $[\text{PL}]$ into the equation for $\theta$ gives
 
-$$\theta = \frac{K_a[\text{P}][\text{L}]}{[\text{P}] + K_a[\text{P}][\text{L}]}$$
+$$\theta = \frac{K_a[\text{P}][\text{L}]}{[\text{P}] + (K_a[\text{P}][\text{L}])}$$
 
 That looks gnarly but if we factor out $K_a[\text{P}]$ from the right side we get this:
 
@@ -96,9 +96,9 @@ $$\theta = \frac{[\text{L}]}{K_\text{d}+[\text{L}]}$$
 <figcaption><strong>Figure 3.2.</strong> Generic fractional saturation curve</figcaption>
 </figure>
 
-This is a hyperbola. When $[\text{L}] = K_\text{d}$, $\theta = 0.5$: half the sites are occupied like we identified above, but now we have a mathematical model to see how much of the enzyme is bound at *any* [L].
+This is a hyperbola. When $[\text{L}] = K_\text{d}$, $\theta = 0.5$: half the sites are occupied like we identified above, but now we have a mathematical model to see how much of the enzyme is bound at *any* [L]. An important thing to keep in mind is that the [L] we're working with here is based on the equilibrium constant $K_\text{a}$, so the [L] we see in the fractional saturation equation is the free ligand concentration *at equilibrium* and **not** the amount of ligand added to the system. That requires a bit of extra math that is the subject of one of the problem set questions.
 
-The hyperbolic binding curve has a specific shape that carries information. It is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. This means a hyperbolic protein is most sensitive to ligand concentration changes around the $K_d$. Above the $K_d$, changing the concentration has progressively less effect on saturation.
+Additionally, notice that the saturation curve is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. Around $[\text{L}]=K_\text{d}$ the curve is pseudo-linear allowing saturation to vary with changing ligand concentrations. Its not by coincidence, then, that the $K_\text{d}$ value of any given protein/ligand pair tend to be very close to the physiologically relevant concentration the ligand is found at in the cell.
 
 For oxygen delivery, the relevant question is: how much does saturation change between lung partial pressures (where the protein should load) and tissue partial pressures (where the protein should unload)? The answer depends entirely on the shape of the binding curve and where the $K_d$ sits relative to those physiological pressures.
 
