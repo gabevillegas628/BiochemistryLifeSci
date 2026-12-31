@@ -61,14 +61,6 @@ $$K_\text{d} = \frac{[\text{P}]K_\text{d}}{[\text{PL}]} \therefore [\text{P}]=[\
 
 In other words, if $[\text{L}]=K_\text{d}$, then the amount of free protein and the amount of protein in a PL complex are the same. The protein is 50% **saturated**, half of it is bound, half of it is unbound. This is the usefulness of $K_\text{d}$, it shows you how much $[\text{L}]$ is needed to half-saturate the protein. The smaller the value, the less ligand you need to saturate the protein, and so *the stronger the binding.* Indeed, ligands with small $K_\text{d}$ for a given protein are **strong binders** and vice versa. For example, one of the strongest binding events is between biotin and streptavidin, with a $K_\text{d} = 1\times10^{-8}\ \mu\text{M}$. Compare this to a typical antibody/antigen binding event, for example the D1.3 antibody we saw in Chapter 2, which has a $K_\text{d} = 0.02\ \mu\text{M}$. Notice the biotin/streptavidin interaction is about 2 *million* times stronger than the antibody interaction. We'll take a closer look at the mathematics of saturation below.
 
-### On-Rates, Off-Rates, and What They Mean
-
-It is worth being explicit about $k_{on}$ and $k_{off}$ separately, because each tells you something different.
-
-$k_{on}$ is limited by diffusion: two molecules have to encounter each other before they can bind. The diffusion-limited $k_{on}$ for most protein-ligand interactions is around $10^8$ to $10^9$ M$^{-1}$s$^{-1}$. Many interactions are somewhat slower than this because binding requires a specific geometric encounter (the ligand has to hit the binding site in the right orientation), but $k_{on}$ cannot exceed the diffusion limit regardless of how complementary the surfaces are. If you want a tighter interaction, you cannot make $k_{on}$ faster; you have to make $k_{off}$ slower. This means tight binding always means a slow off-rate. The price of high affinity is slow release.
-
-For oxygen delivery, slow release would be catastrophic. Hemoglobin needs to bind oxygen at the lungs and release it at the tissues, and it needs to complete this cycle billions of times over the 120-day lifespan of a red blood cell. The off-rate for oxygen from hemoglobin is tuned to be fast enough to release oxygen at physiological tissue partial pressures. The precise value of $K_d$, not just "tight" or "loose," is what allows the system to work.
-
 ### Fractional Saturation and the Binding Curve
 
 Rather than asking "is the protein bound or not," a more useful question is: at a given ligand concentration $[\text{L}]$, what fraction of protein molecules are occupied?
@@ -77,24 +69,34 @@ Define the fractional saturation $\theta$ as the fraction of binding sites occup
 
 $$\theta = \frac{\text{Sites Occupied}}{\text{Total number of sites}} = \frac{[\text{PL}]}{[\text{P}] + [\text{PL}]}$$
 
-While this is objectively true, it's not very useful, how do we measure $[\text{PL}]$ and if we could well our job would be done. Let us do some work now to make our lives easier in the lab. Take the $K_a$ definition above and solve instead for $[\text{PL}]$ which gives us the following:
+While this is objectively true, it's not very useful. How do we measure $[\text{PL}]$? If we could the job would be done, since this section in the textbook exists clearly that's not always an option. Let's see if we can get rid of things we *can't* measure and replace them with things we *can*. Take the $K_a$ definition above:
 
-$$[\text{PL}] = K_a[\text{P}][\text{L}]$$
+$$K_\text{a} = \frac{[\text{PL}]}{[\text{P}][\text{L}]}$$
 
-Substituting this definition of $[\text{PL}]$ into the equation for $\theta$ above gives
+and solve instead for $[\text{PL}]$ which gives us the following.
+
+$$[\text{PL}] = K_\text{a}[\text{P}][\text{L}]$$
+
+Substituting this definition of $[\text{PL}]$ into the equation for $\theta$ gives
 
 $$\theta = \frac{K_a[\text{P}][\text{L}]}{[\text{P}] + K_a[\text{P}][\text{L}]}$$
 
-Factoring out $K_a[\text{P}]$ produces the following
+That looks gnarly but if we factor out $K_a[\text{P}]$ from the right side we get this:
 
-$$\theta = \frac{\cancel{K_a[\text{P}]}[\text{L}]}{\cancel{K_a[\text{P}]}(\frac{1}{K_a} + [\text{L}])}$$
+$$\theta = \frac{\cancel{K_a[\text{P}]}([\text{L}])}{\cancel{K_a[\text{P}]}(\frac{1}{K_a} + [\text{L}])}$$
 
-Which finally yields:
+Which leaves something much simpler:
 
-$$\theta = \frac{[\text{L}]}{[\text{L}] + K_d}$$
-*Note: recall that $K_d = \frac{1}{K_a}$
+$$\theta = \frac{[\text{L}]}{\frac{1}{K_\text{a}}+[\text{L}]}$$Now remember that $K_d = \frac{1}{K_a}$ which leaves us, mercifully, with a very simple equation:
 
-This is a hyperbola. When $[\text{L}] = K_d$, $\theta = 0.5$: half the sites are occupied. This is the physical meaning of $K_d$ on the binding curve. When $[\text{L}] \ll K_d$, most sites are empty ($\theta \approx [\text{L}]/K_d$). When $[\text{L}] \gg K_d$, most sites are occupied ($\theta \approx 1$).
+$$\theta = \frac{[\text{L}]}{K_\text{d}+[\text{L}]}$$
+
+<figure class="fig-left">
+<img src="Assets/Ch03/desmos-graph-8-c58807.png" alt="" width="380">
+<figcaption><strong>Figure 3.2.</strong> Generic fractional saturation curve</figcaption>
+</figure>
+
+This is a hyperbola. When $[\text{L}] = K_\text{d}$, $\theta = 0.5$: half the sites are occupied like we identified above, but now we have a mathematical model to see how much of the enzyme is bound at *any* [L].
 
 The hyperbolic binding curve has a specific shape that carries information. It is steep at low $[\text{L}]$ and flat at high $[\text{L}]$. This means a hyperbolic protein is most sensitive to ligand concentration changes around the $K_d$. Below and above the $K_d$, changing the concentration has progressively less effect on saturation.
 
