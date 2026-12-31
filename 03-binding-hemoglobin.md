@@ -577,6 +577,19 @@ The drug voxelotor treats sickle cell disease by covalently modifying the N-term
 
 ---
 
+**Problem 8.**
+The D1.3 antibody fragment from Chapter 2 has one binding site for lysozyme, with $K_\text{d} = 0.02\ \mu\text{M}$. You mix the two together so that the *total* concentration of each one is $0.04\ \mu\text{M}$, then let the mixture reach equilibrium.
+
+(a) A classmate plugs $[\text{L}] = 0.04\ \mu\text{M}$ straight into the fractional saturation equation. What value of $\theta$ do they get, and what did they do wrong?
+
+(b) Every molecule is either free or in the complex, so $[\text{P}]_\text{total} = [\text{P}] + [\text{PL}]$ and $[\text{L}]_\text{total} = [\text{L}] + [\text{PL}]$. Let $x = [\text{PL}]$, use these to rewrite the $K_\text{d}$ equation with $x$ as the only unknown, and solve for $x$. You will get two answers. Which one is physically impossible, and why?
+
+(c) Use your answer from (b) to calculate the free ligand concentration and the true value of $\theta$. Check that this free $[\text{L}]$ gives you the same $\theta$ when you plug it into the fractional saturation equation. How far off was your classmate?
+
+(d) You repeat the experiment with the same total lysozyme ($0.04\ \mu\text{M}$) but only $0.0001\ \mu\text{M}$ antibody fragment. Your classmate's shortcut now gives almost exactly the right answer. Why?
+
+---
+
 ## References
 
 1. Berg JM, Tymoczko JL, Gatto GJ, Stryer L. *Biochemistry*, 9th ed. W.H. Freeman; 2019.
