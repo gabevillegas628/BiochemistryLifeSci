@@ -168,7 +168,7 @@ Here's how that compares to the real proteins:
 
 Even the best possible hyperbolic protein leaves the lungs only 69% full *and* comes back still 31% full. Hemoglobin delivers 65%, and no choice of $P_{50}$ will get a hyperbola anywhere near that which means we can't optimize our way out of this, we need to change the nature of the binding itself.
 
-The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a binding curve that is not hyperbolic but sigmoidal (S-shaped), with a steep rise in the physiological range. Myoglobin, the simpler oxygen-binding protein in muscle, will serve as the baseline case: it shows what a protein can do without cooperativity, and why that is insufficient for systemic oxygen delivery.
+The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a binding curve that is not hyperbolic but sigmoidal (S-shaped), with a steep rise in the physiological range (Fig 3.3). Myoglobin (which *is* hyperbolic), is the simpler oxygen-binding protein in muscle and shows what a protein can do without cooperativity, and why that is insufficient for systemic oxygen delivery.
 
 ---
 
@@ -176,7 +176,12 @@ The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a 
 
 ### Structure and the Heme Group
 
-Myoglobin is a monomeric protein of 153 amino acids. It is a single polypeptide chain folded into a compact globular structure made almost entirely of alpha helices. This all-helical architecture is called the **globin fold**, and it is found, with variation, in hemoglobin's subunits as well.
+<figure class="fig-right">
+<img src="Assets/Ch03/7300-c57b64.png" alt="" width="380">
+<figcaption><strong>Figure 3.4.</strong> Structure of myoglobin. Helices shown in pink (A-F) Heme shown in green, loops shown in teal. PDB: 1AQN</figcaption>
+</figure>
+
+Myoglobin is a monomeric protein of 153 amino acids. It is a single polypeptide chain folded into a compact globular structure made almost entirely of alpha helices. This all-helical architecture is called the **globin fold**, and it is found, with variation, in hemoglobin's subunits as well as we'll see.
 
 Buried inside myoglobin, tucked into a hydrophobic pocket formed by two helices, is the **heme group**. Heme is a porphyrin ring: four pyrrole rings (five-membered nitrogen-containing aromatic rings) connected by methine bridges (single-carbon links) in a flat, cyclic arrangement, with a central iron atom. In myoglobin and hemoglobin, the iron is in the ferrous state ($\text{Fe}^{2+}$). Iron can form up to six coordinate-covalent bonds, bonds where one atom donates both electrons to the shared pair: four of these bonds are occupied by the nitrogen atoms of the porphyrin rings, one by a histidine residue from the protein (the **proximal histidine**), and the sixth is the binding site for oxygen.
 
