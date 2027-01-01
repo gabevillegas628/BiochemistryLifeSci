@@ -217,11 +217,11 @@ This is an extremely low $P_{50}$. Even in hard-working tissue the $p\text{O}_2$
 
 ### The Sigmoidal Curve
 
-Hemoglobin's oxygen binding curve is sigmoidal (S-shaped) rather than hyperbolic as we saw in Fig 3.3. That shape is what let's hemoglobin (from now on referred to as HbA for Adult Hemoglobin) bind oxygen very well in the lungs but also release it effectively in tissues at $p\text{O}_2$ values of between 20-40 torr. Let's see how that shape comes about.
+Hemoglobin's oxygen binding curve is sigmoidal (S-shaped) rather than hyperbolic, as we saw in Fig 3.3. That shape is what lets hemoglobin (from now on referred to as HbA for adult hemoglobin) bind oxygen very well in the lungs but also release it effectively in tissues at $p\text{O}_2$ values between 20 and 40 torr. Let's see how that shape comes about.
 
 ### The Hill Equation
 
-Consider a variation of the hypothetical protein/ligand system we assumed in the beginning of this chapter. The variation is that one protein can bind *n* ligands. This is the case with hemoglobin since each of the subunits in the $\alpha_2\beta_2$ tetramer can bind one $\text{O}_2$ and so *n* would be 4.
+Consider a variation of the hypothetical protein/ligand system we assumed in the beginning of this chapter. The variation is that one protein can bind *n* ligands. This is the case with hemoglobin since each of the subunits in the $\alpha_2\beta_2$ tetramer can bind one $\text{O}_2$, and so *n* would be 4.
 
 $$\text{P} + n\text{L} \underset{k_{\text{off}}}{\overset{k_{\text{on}}}{\rightleftharpoons}} \text{PL}_n$$
 
@@ -229,15 +229,17 @@ This of course presumes the reaction is all-or-nothing: nothing happens until al
 
 $$\theta = \frac{(p\text{O}_2)^n}{K_\text{d} + (p\text{O}_2)^n}$$
 
-$P_{50}$ (Our $K_\text{d}$ understudy) is defined as the $p\text{O}_2$ at which $\theta = 0.5$. Substituting that gives us:
+$P_{50}$ (our $K_\text{d}$ understudy) is defined as the $p\text{O}_2$ at which $\theta = 0.5$. Substituting that gives us:
 
-$$0.5 = \frac{P_{50}^n}{K_d + P_{50}^n} \therefore K_d = P_{50}^n$$
+$$0.5 = \frac{P_{50}^n}{K_\text{d} + P_{50}^n} \therefore K_\text{d} = P_{50}^n$$
 
-So $K_d$ in the cooperative case equals $P_{50}^n$, giving us the **Hill equation**:
+So $K_\text{d}$ in the cooperative case equals $P_{50}^n$, giving us the **Hill equation**:
 
 $$\theta = \frac{p\text{O}_2^n}{p\text{O}_2^n + P_{50}^n}$$
 
-When $n > 1$, the curve is sigmoidal: the curve increases slowly at first, then rises sharply until it levels out again and plateus (Fig3.3 green curve). The *n* in this equation is the **Hill coefficient** $n$ and measures *not* the number of molecules that can bind but instead something called the **degree of cooperativity**. In English, the Hill coefficient describes how much one binding event affects the next binding event for a protein that can bind multiple of the same ligand. If *n*>1 we refer to it as positive cooperativity as is the case with hemoglobin that has a nominal hill coefficient of between 2.8 and 3.0. Mathematically the Hill coefficient could be less than 1, referred to as negative cooperativity, but this almost never happens so it's not worth getting into truthfully. Positive cooperativity means that binding one ligand makes binding the next one easier, hence *cooperativity*. The question is though, how would binding a ligand, make binding a whole new ligand easier? There must be some communication in the protein where binding site 1 is able to let binding site 2 have a higher affinity and so on. Let's see how that can happen for hemoglobin.
+When $n > 1$, the curve is sigmoidal: it increases slowly at first, then rises sharply until it levels out again and plateaus (Fig 3.3, green curve). The *n* in this equation is the **Hill coefficient** and measures *not* the number of molecules that can bind but instead something called the **degree of cooperativity**. In English, the Hill coefficient describes how much one binding event affects the next binding event for a protein that can bind multiple of the same ligand. If $n > 1$, we refer to it as positive cooperativity, as is the case with hemoglobin, which has a nominal Hill coefficient of between 2.8 and 3.0. Mathematically the Hill coefficient could be less than 1, referred to as negative cooperativity, but this almost never happens so it's not worth getting into, truthfully. Positive cooperativity means that binding one ligand makes binding the next one easier, hence *cooperativity*. The question is, though, how would binding a ligand make binding a whole new ligand easier? There must be some communication in the protein where binding site 1 is able to let binding site 2 have a higher affinity and so on. Let's see how that can happen for hemoglobin.
+
+---
 
 ## The Structural Basis of Cooperativity: T-State and R-State
 
