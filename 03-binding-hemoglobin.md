@@ -207,21 +207,9 @@ Myoglobin has one heme group and one oxygen binding site. Its behavior follows t
 
 $$\theta = \frac{p\text{O}_2}{P_{50} + p\text{O}_2}$$
 
-where $P_{50}$, remember, is the partial pressure at which half the myoglobin is saturated (the oxygen analog of $K_d$). For myoglobin, $P_{50} \approx 2\text{torr}$.
+where $P_{50}$, remember, is the partial pressure at which half the myoglobin is saturated (the oxygen analog of $K_\text{d}$). For myoglobin, $P_{50}$ is about 2 to 3 torr.
 
-This is an extremely low $P_{50}$, the $p\text{O}_2$ even in severely oxygen starved tissue is 5-20torr. This tells you what myoglobin is for: it's an oxygen reservoir in muscle that releases oxygen only when absolutely needed, not a systemic transporter. It loads oxygen from the blood in muscle capillaries and releases it to mitochondria when local $\text{O}_2$ levels falls *very* low during intense activity. Myoglobin's high affinity and hyperbolic curve are exactly right for this role.
-
-### Why Myoglobin Cannot Deliver Oxygen Systemically
-
-If we imagine replacing hemoglobin with myoglobin as the blood oxygen carrier, the failure is clear from the binding curve.
-
-At lung $p\text{O}_2$ (100 mmHg): myoglobin is ~97% saturated. Good: it loads.
-
-At resting tissue $p\text{O}_2$ (30 mmHg): myoglobin is still ~91% saturated. Terrible: it does not unload.
-
-The total oxygen delivered would be $97\% - 91\% = 6\%$ of carrying capacity per pass through the circulation. This is physiologically inadequate (worse than simple dissolution in plasma). A systemic oxygen transporter needs to unload a large fraction of its cargo in the tissue range. Myoglobin's curve is too flat there.
-
-What is needed is a protein that is hypersensitive to $p\text{O}_2$ changes in the range between 20 and 100 mmHg: loading steeply in the lungs and unloading steeply in the tissues. This requires a binding curve with a different shape than a hyperbola. It requires cooperativity.
+This is an extremely low $P_{50}$. Even in hard-working tissue the $p\text{O}_2$ is usually around 20 torr, where myoglobin is still about 90% full. Only *inside* a muscle cell that's working flat out does it drop to around 3 torr, and that's when myoglobin finally lets go. This tells you what myoglobin is for: it's an oxygen reservoir in muscle that releases oxygen only when absolutely needed, not a systemic transporter. It loads oxygen from the blood in muscle capillaries and releases it to mitochondria when local $\text{O}_2$ levels fall *very* low during intense activity. Myoglobin's high affinity and hyperbolic curve are exactly right for this role.
 
 ---
 
