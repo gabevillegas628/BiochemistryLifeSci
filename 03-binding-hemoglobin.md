@@ -118,14 +118,14 @@ Hemoglobin solves the solubility problem by concentrating oxygen in red blood ce
 
 ### The Physiological Requirement
 
-For hemoglobin to function as an oxygen transporter, it must satisfy two competing demands that a simple, fixed-affinity protein cannot simultaneously meet:
+For hemoglobin to function as an oxygen transporter, it needs to satisfy two competing demands that a simple, fixed-affinity protein cannot simultaneously meet:
 
 1. **Load efficiently in the lungs.** At the partial pressure of $\text{O}_2$ in the pulmonary alveoli (roughly 100 torr), hemoglobin should be nearly fully saturated.
 2. **Unload efficiently in the tissues.** At the partial pressure of $\text{O}_2$ in peripheral tissues (roughly 20 to 40 mmHg), hemoglobin should release a substantial fraction of its oxygen.
 
-A protein with a hyperbolic binding curve and a $K_d$ tuned to one of these pressures will necessarily fail at the other. If the $K_d$ is set to achieve high saturation at 100 mmHg, the curve is so flat in the tissue range that very little oxygen is released. If the $K_d$ is shifted to improve unloading at 20 to 40 mmHg, the protein is never fully loaded at 100 mmHg.
+A protein with a hyperbolic binding curve and a $K_\text{d}$ tuned to one of these pressures will necessarily fail at the other. If the $K_\text{d}$ is set to achieve high saturation at 100 mmHg, the curve is so flat in the tissue range that very little oxygen is released. If the $K_\text{d}$ is shifted to improve unloading at 20 to 40 mmHg, the protein is never fully loaded at 100 mmHg.
 
-So what's the best a hyperbolic protein could possibly do? Let's design a "super myoglobin" and find out. First, since oxygen is a gas, we'll measure it by its partial pressure ($p\text{O}_2$) instead of its concentration. That means $K_\text{d}$ becomes a pressure too, called $P_{50}$: the $p\text{O}_2$ at which half the sites are full. The fractional saturation equation is otherwise the same:
+So what's the best a hyperbolic protein could possibly do? Let's use the fractional saturation equation we came up with above but adapt it. First, since oxygen is a gas, we'll measure it by its partial pressure ($p\text{O}_2$) instead of its concentration. That means $K_\text{d}$ becomes a pressure too, called $P_{50}$: the $p\text{O}_2$ at which half the sites are full. The fractional saturation equation is otherwise the same:
 
 $$\theta = \frac{p\text{O}_2}{P_{50} + p\text{O}_2}$$
 
@@ -133,7 +133,7 @@ The amount of oxygen delivered is the saturation in the lungs (100 torr) minus t
 
 $$\text{Delivery} = \theta_{100} - \theta_{20} = \frac{100}{P_{50} + 100} - \frac{20}{P_{50} + 20}$$
 
-We get to pick any $P_{50}$ we want, so let's pick the one that delivers the most. To find the maximum, take the derivative with respect to $P_{50}$ and set it equal to 0:
+We get to pick any $P_{50}$ we want, so let's pick the one that delivers the most oxygen. To find the maximum, take the derivative with respect to $P_{50}$ and set it equal to 0:
 
 $$\frac{d(\text{Delivery})}{dP_{50}} = -\frac{100}{(P_{50} + 100)^2} + \frac{20}{(P_{50} + 20)^2} = 0$$
 
@@ -149,7 +149,7 @@ Solving for $P_{50}$ gives:
 
 $$P_{50} = \sqrt{100 \times 20} \approx 44.7 \text{ torr}$$
 
-Plug that back in to see how our super myoglobin does:
+Plug that back in to see how our hypothetical oxygen binder does:
 
 $$\text{Delivery} = \frac{100}{44.7 + 100} - \frac{20}{44.7 + 20} = 0.69 - 0.31 = 0.38$$
 
@@ -157,13 +157,13 @@ Here's how that compares to the real proteins:
 
 | Protein | $P_{50}$ (torr) | Lungs (100 torr) | Working tissue (20 torr) | Delivered |
 |---|---|---|---|---|
-| Real myoglobin | 2.5 | 98% | 89% | 9% |
-| Super myoglobin (best possible hyperbola) | 44.7 | 69% | 31% | **38%** |
+| Myoglobin | 2.5 | 98% | 89% | 9% |
+| Our hypothetical protein | 44.7 | 69% | 31% | **38%** |
 | Hemoglobin | 26 | 98% | 32% | **65%** |
 
-Even the best possible hyperbolic protein leaves the lungs only 69% full *and* comes back still 31% full. It fails at both ends. Hemoglobin delivers 65%, and no choice of $P_{50}$ will get a hyperbola anywhere near that. The problem isn't the affinity, it's the *shape of the curve*.
+Even the best possible hyperbolic protein leaves the lungs only 69% full *and* comes back still 31% full. Hemoglobin delivers 65%, and no choice of $P_{50}$ will get a hyperbola anywhere near that which means we can't optimize our way out of this, we need to change the nature of the binding itself.
 
-The solution, which evolution arrived at in hemoglobin, is cooperativity: a binding curve that is not hyperbolic but sigmoidal (S-shaped), with a steep rise in the physiological range. Myoglobin, the simpler oxygen-binding protein in muscle, will serve as the baseline case: it shows what a protein can do without cooperativity, and why that is insufficient for systemic oxygen delivery.
+The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a binding curve that is not hyperbolic but sigmoidal (S-shaped), with a steep rise in the physiological range. Myoglobin, the simpler oxygen-binding protein in muscle, will serve as the baseline case: it shows what a protein can do without cooperativity, and why that is insufficient for systemic oxygen delivery.
 
 ---
 
