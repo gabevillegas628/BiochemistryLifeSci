@@ -217,7 +217,7 @@ This is an extremely low $P_{50}$. Even in hard-working tissue the $p\text{O}_2$
 
 ### The Sigmoidal Curve
 
-Hemoglobin's oxygen binding curve is sigmoidal (S-shaped) rather than hyperbolic. It has a steep rise in the physiological range and a plateaus at high and low $p\text{O}_2$ values.
+Hemoglobin's oxygen binding curve is sigmoidal (S-shaped) rather than hyperbolic as we saw in Fig 3.3. That shape is what let's hemoglobin (from now on referred to as HbA for Adult Hemoglobin) bind oxygen very well in the lungs but also release it effectively in tissues at $p\text{O}_2$ values of between 20-40 torr. Let's see how that shape comes about.
 
 Compare the two proteins at physiological pressures:
 
@@ -231,33 +231,23 @@ The difference in unloading is dramatic. Hemoglobin delivers roughly 30 to 70% o
 
 ### The Hill Equation
 
-How did we arrive at the numbers above? Consider a variation of the hypothetical protein/ligand system we examined in the previous section.
+Consider a variation of the hypothetical protein/ligand system we assumed in the beginning of this chapter. The variation is that one protein can bind *n* ligands. This is the case with hemoglobin since each of the subunits in the $\alpha_2\beta_2$ tetramer can bind one $\text{O}_2$ and so *n* would be 4.
 
 $$\text{P} + n\text{L} \underset{k_{\text{off}}}{\overset{k_{\text{on}}}{\rightleftharpoons}} \text{PL}_n$$
 
-For Hemoglobin $n=4$ since each subunit of the $\alpha_2\beta_2$ hetertetramer contains an oxygen-binding Heme prosthetic group.
+This of course presumes the reaction is all-or-nothing (**stoichiometric)**: nothing happens until all $n$ ligands bind simultaneously. Real hemoglobin can bind anywhere between 0 and 4 oxygens, so $n$ will never truly equal 4 in practice. If we proceed with this oversimplification anyway, the $\theta$ derivation we already performed carries through with $[\text{L}]^n$ replacing $[\text{L}]$ (the full derivation is left as an exercise):
 
-This of course presumes the reaction is all-or-nothing: nothing happens until all $n$ ligands bind simultaneously. Real hemoglobin can be bound to anywhere between 0 and 4 oxygens, so $n$ will never truly equal 4 in practice. If we proceed with this oversimplification anyway, the $\theta$ derivation from the previous section carries through with $[\text{L}]^n$ replacing $[\text{L}]$ (the full derivation is left as an exercise):
+$$\theta = \frac{(p\text{O}_2)^n}{K_\text{d} + (p\text{O}_2)^n}$$
 
-$$\theta = \frac{(p\text{O}_2)^n}{K_d + (p\text{O}_2)^n}$$
+$P_{50}$ (Our $K_\text{d}$ understudy) is defined as the $p\text{O}_2$ at which $\theta = 0.5$. Substituting that gives us:
 
-Now, $P_{50}$ is defined as the $p\text{O}_2$ at which $\theta = 0.5$. Substituting:
+$$0.5 = \frac{P_{50}^n}{K_d + P_{50}^n} \therefore K_d = P_{50}^n$$
 
-$$0.5 = \frac{P_{50}^n}{K_d + P_{50}^n} \implies K_d = P_{50}^n$$
-
-So $K_d$ in the cooperative case equals $P_{50}^n$, not $P_{50}$. Substituting this back gives the **Hill equation**:
+So $K_d$ in the cooperative case equals $P_{50}^n$, giving us the **Hill equation**:
 
 $$\theta = \frac{p\text{O}_2^n}{p\text{O}_2^n + P_{50}^n}$$
 
-The $P_{50}^n$ in the denominator is not a separate assumption; it is what the equilibrium constant becomes when expressed in terms of the half-saturation point for a reaction involving $n$ ligands simultaneously. Both terms are raised to the same power $n$ as a direct consequence of the algebra.
-
-When $n = 1$, this reduces to the hyperbolic equation. When $n > 1$, the curve is sigmoidal: it rises more steeply and the transition between low and high saturation is more abrupt. The Hill coefficient $n$ measures the **degree of cooperativity**.
-
-For hemoglobin, the measured Hill coefficient is approximately 2.8 to 3.0. The theoretical maximum for a four-site protein with perfect cooperativity would be $n = 4$. For myoglobin (no cooperativity), $n = 1$. The value of 2.8 means hemoglobin's cooperativity is substantial but not perfect: the four sites behave as though roughly three of them are strongly coupled.
-
-What $n > 1$ means physically is that binding of one oxygen molecule increases the $\text{O}_2$ affinity of the remaining sites. The protein is not a set of four independent, identical binding sites. They communicate.
-
----
+When $n > 1$, the curve is sigmoidal: the slope increases slowly at first, then rises sharply until it levels out again and plateus. The *n* in this equation is the **Hill coefficient** $n$ and measures *not* the number of molecules that can bind but instead something called the **degree of cooperativity**. In English, the Hill coefficient describes how much one binding event affects the next binding event for a protein that can bind multiple of the same ligand. If *n* is positive we refer to it as positive cooperativity as is the case with hemoglobin that has a nominal hill coefficient of between 2.8 and 3.0. Mathematically the Hill coefficient could be negative, referred to as negative cooperativity, but this almost never happens so it's not worth getting into truthfully. Positive cooperativity means that binding one ligand makes binding the next one easier, hence *cooperativity*. The question is though, how would binding a ligand, make binding a whole new ligand easier? There must be some communication in the enzyme where binding site 1 is able to let binding site 2 have a higher affinity and so on. Let's see how that can happen for hemoglobin.
 
 ## The Structural Basis of Cooperativity: T-State and R-State
 
