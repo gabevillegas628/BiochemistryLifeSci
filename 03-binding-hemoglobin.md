@@ -163,7 +163,7 @@ Here's how that compares to the real proteins:
 
 <figure class="fig-left">
 <img src="Assets/Ch03/7298-37d1f6.png" alt="" width="380">
-<figcaption><strong>Figure 3.3.</strong> Oxygen binding curves for Myglobin (red), Hemoglobin (green) and a hypothetical non-cooperative protein (blue).</figcaption>
+<figcaption><strong>Figure 3.3.</strong> Oxygen binding curves for myoglobin (red), hemoglobin (green) and a hypothetical non-cooperative protein (blue).</figcaption>
 </figure>
 
 Even the best possible hyperbolic protein leaves the lungs only 69% full *and* comes back still 31% full. Hemoglobin delivers 65%, and no choice of $P_{50}$ will get a hyperbola anywhere near that which means we can't optimize our way out of this, we need to change the nature of the binding itself.
@@ -178,7 +178,7 @@ The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a 
 
 <figure class="fig-right">
 <img src="Assets/Ch03/7300-c57b64.png" alt="" width="380">
-<figcaption><strong>Figure 3.4.</strong> Structure of myoglobin. Helices shown in pink (A-F) Heme shown in green, loops shown in teal. PDB: 1AQN</figcaption>
+<figcaption><strong>Figure 3.4.</strong> Structure of myoglobin. Helices shown in pink (A-H). Heme shown in green, loops shown in teal. PDB: 1A6N</figcaption>
 </figure>
 
 Myoglobin is a monomeric protein of 153 amino acids. It is a single polypeptide chain folded into a compact globular structure made almost entirely of alpha helices. This all-helical architecture is called the **globin fold**, and it is found, with variation, in hemoglobin's subunits as well as we'll see.
@@ -187,17 +187,17 @@ Buried inside myoglobin, tucked into a hydrophobic pocket formed by two helices,
 
 <figure class="fig-left">
 <img src="Assets/Ch03/7314-7be1d1.svg" alt="" width="240">
-<figcaption><strong>Figure 3.5.</strong> The chemical structure of Heme B (Protoporphyrin IX).</figcaption>
+<figcaption><strong>Figure 3.5.</strong> The chemical structure of heme b (protoporphyrin IX with iron).</figcaption>
 </figure>
 
-Something very interesting but also wholly irrelevant to myoglobin occurrs when $\text{O}_2$ binds to the sixth coordinate-covalent site of the heme iron atom (this is what we in the biz call a setup since it will become incredibly relevant when we look at hemoglobin in greater detail). Because of oxygen's electronegativity, when it binds the heme the iron is effectively oxidized from  $\text{Fe}^{2+}$ to $\text{Fe}^{3+}$. This shrinks the ionic radius of the iron atom, allowing it to more comfortably fit inside the plane of the heme (Fig 3.6). The movement is small, less than 1 Angstrom, but that pull on the proximal His moves the F Hexlis to which it belongs. Hemoglobin follows the same pattern and this movement of the F Helix will have crucial implicataions there.
+Something very interesting but also wholly irrelevant to myoglobin occurs when $\text{O}_2$ binds to the sixth coordinate-covalent site of the heme iron atom (this is what we in the biz call a setup since it will become incredibly relevant when we look at hemoglobin in greater detail). Because of oxygen's electronegativity, when it binds the heme the iron is partially oxidized from $\text{Fe}^{2+}$ to $\text{Fe}^{3+}$. This shrinks the ionic radius of the iron atom, allowing it to more comfortably fit inside the plane of the heme (Fig 3.6). The movement is small, less than 1 Angstrom, but that pull on the proximal His moves the F helix to which it belongs. Hemoglobin follows the same pattern and this movement of the F helix will have crucial implications there.
 
 <figure class="fig-right">
 <img src="Assets/Ch03/7316-30044e.png" alt="" width="380">
-<figcaption><strong>Figure 3.6.</strong></figcaption>
+<figcaption><strong>Figure 3.6.</strong> O<sub>2</sub> binding pulls the iron into the heme plane. (A) Without O<sub>2</sub>, the iron sits about 0.5 Å below the plane. (B) With O<sub>2</sub> bound, the iron moves into the plane and pulls the proximal histidine and the F helix with it.</figcaption>
 </figure>
 
-On the other side of the heme, a second histidine residue (the **distal histidine**) is far enough away that it can't form a coordinate bond with the iron directly *but does* sits close enough to interact with oxygen once it binds. The distal histidine forms a hydrogen bond with bound $\text{O}_2$, stabilizing it in the binding pocket. This hydrogen bond serves two protective functions. First, it discriminates against carbon monoxide: CO binds free iron with roughly 25,000 times the affinity of $\text{O}_2$, but in the protein, the distal histidine interferes sterically with CO's preferred linear orientation, reducing CO's relative affinity at the heme to *"only"* about 25 to 50 times that of $\text{O}_2$ in myoglobin. Even with this geometric trick, CO still out-competes oxygen significantly, which is why CO poisoning is so dangerous. Second, the hydrogen bond helps prevent the spontaneous release of superoxide. As noted above, bound $\text{O}_2$ has partial $\text{Fe}^{3+}$–$\text{O}_2^{\bullet -}$ (superoxide, a reactive oxygen radical formed when oxygen gains an extra electron) character. If the superoxide were to dissociate and leave, the iron would be left as $\text{Fe}^{3+}$: methemoglobin, incapable of binding oxygen. The distal histidine stabilizes the iron-oxygen complex and suppresses this reaction, keeping the iron in a form that can release $\text{O}_2$ rather than $\text{O}_2^{\bullet -}$.
+On the other side of the heme, a second histidine residue (the **distal histidine**) is too far away to bond with the iron directly, *but* sits close enough to form a hydrogen bond with $\text{O}_2$ once it binds. This helps hold $\text{O}_2$ in place and does very little for CO. That matters because CO binds free heme thousands of times more tightly than $\text{O}_2$ does. Even with this help, CO still wins, which is why CO poisoning is so dangerous.
 
 The iron must remain ferrous ($\text{Fe}^{2+}$) to bind oxygen. If iron is oxidized to ferric ($\text{Fe}^{3+}$), it cannot bind $\text{O}_2$. This oxidized form is **methemoglobin** (metHb). Red blood cells contain an enzyme, methemoglobin reductase, that continuously reduces any metHb back to functional hemoglobin. Certain drugs and toxins can overwhelm this system, leading to methemoglobinemia: hemoglobin is present, but cannot carry oxygen.
 
