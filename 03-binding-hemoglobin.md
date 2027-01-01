@@ -219,16 +219,6 @@ This is an extremely low $P_{50}$. Even in hard-working tissue the $p\text{O}_2$
 
 Hemoglobin's oxygen binding curve is sigmoidal (S-shaped) rather than hyperbolic as we saw in Fig 3.3. That shape is what let's hemoglobin (from now on referred to as HbA for Adult Hemoglobin) bind oxygen very well in the lungs but also release it effectively in tissues at $p\text{O}_2$ values of between 20-40 torr. Let's see how that shape comes about.
 
-Compare the two proteins at physiological pressures:
-
-| Location | $p\text{O}_2$ (mmHg) | Myoglobin ($\theta$) | Hemoglobin ($\theta$) |
-|---|---|---|---|
-| Lungs | 100 | ~97% | ~98% |
-| Resting tissue | 30 | ~91% | ~65% |
-| Exercising tissue | 10 | ~77% | ~27% |
-
-The difference in unloading is dramatic. Hemoglobin delivers roughly 30 to 70% of its oxygen cargo per pass through resting or exercising tissues. Myoglobin would deliver less than 10% under the same conditions. The sigmoidal shape  is what makes systemic oxygen delivery work, though how specifically the sigmoidal shape and how to model it mathematically we'll examine, like right now actually.
-
 ### The Hill Equation
 
 Consider a variation of the hypothetical protein/ligand system we assumed in the beginning of this chapter. The variation is that one protein can bind *n* ligands. This is the case with hemoglobin since each of the subunits in the $\alpha_2\beta_2$ tetramer can bind one $\text{O}_2$ and so *n* would be 4.
