@@ -231,7 +231,7 @@ Compare the two proteins at physiological pressures:
 | Resting tissue | 30 | ~91% | ~65% |
 | Exercising tissue | 10 | ~77% | ~27% |
 
-The difference in unloading is dramatic. Hemoglobin delivers roughly 30 to 70% of its oxygen cargo per pass through resting or exercising tissues. Myoglobin would deliver less than 10% under the same conditions. The sigmoidal shape is not cosmetic; it is what makes systemic oxygen delivery work.
+The difference in unloading is dramatic. Hemoglobin delivers roughly 30 to 70% of its oxygen cargo per pass through resting or exercising tissues. Myoglobin would deliver less than 10% under the same conditions. The sigmoidal shape  is what makes systemic oxygen delivery work, though how specifically the sigmoidal shape and how to model it mathematically we'll examine, like right now actually.
 
 ### The Hill Equation
 
