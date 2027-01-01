@@ -161,12 +161,12 @@ Here's how that compares to the real proteins:
 | Our hypothetical protein | 44.7 | 69% | 31% | **38%** |
 | Hemoglobin | 26 | 98% | 32% | **65%** |
 
-Even the best possible hyperbolic protein leaves the lungs only 69% full *and* comes back still 31% full. Hemoglobin delivers 65%, and no choice of $P_{50}$ will get a hyperbola anywhere near that which means we can't optimize our way out of this, we need to change the nature of the binding itself.
-
 <figure class="fig-left">
 <img src="Assets/Ch03/7298-37d1f6.png" alt="" width="380">
 <figcaption><strong>Figure 3.3.</strong> Oxygen binding curves for Myglobin (red), Hemoglobin (green) and a hypothetical non-cooperative protein (blue).</figcaption>
 </figure>
+
+Even the best possible hyperbolic protein leaves the lungs only 69% full *and* comes back still 31% full. Hemoglobin delivers 65%, and no choice of $P_{50}$ will get a hyperbola anywhere near that which means we can't optimize our way out of this, we need to change the nature of the binding itself.
 
 The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a binding curve that is not hyperbolic but sigmoidal (S-shaped), with a steep rise in the physiological range. Myoglobin, the simpler oxygen-binding protein in muscle, will serve as the baseline case: it shows what a protein can do without cooperativity, and why that is insufficient for systemic oxygen delivery.
 
