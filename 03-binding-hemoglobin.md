@@ -225,7 +225,7 @@ Consider a variation of the hypothetical protein/ligand system we assumed in the
 
 $$\text{P} + n\text{L} \underset{k_{\text{off}}}{\overset{k_{\text{on}}}{\rightleftharpoons}} \text{PL}_n$$
 
-This of course presumes the reaction is all-or-nothing (**stoichiometric)**: nothing happens until all $n$ ligands bind simultaneously. Real hemoglobin can bind anywhere between 0 and 4 oxygens, so $n$ will never truly equal 4 in practice. If we proceed with this oversimplification anyway, the $\theta$ derivation we already performed carries through with $[\text{L}]^n$ replacing $[\text{L}]$ (the full derivation is left as an exercise):
+This of course presumes the reaction is all-or-nothing: nothing happens until all $n$ ligands bind simultaneously. Real hemoglobin can bind anywhere between 0 and 4 oxygens, so $n$ will never truly equal 4 in practice. If we proceed with this oversimplification anyway, the $\theta$ derivation we already performed carries through with $[\text{L}]^n$ replacing $[\text{L}]$ (the full derivation is left as an exercise):
 
 $$\theta = \frac{(p\text{O}_2)^n}{K_\text{d} + (p\text{O}_2)^n}$$
 
