@@ -207,11 +207,9 @@ Myoglobin has one heme group and one oxygen binding site. Its behavior follows t
 
 $$\theta = \frac{p\text{O}_2}{P_{50} + p\text{O}_2}$$
 
-where $P_{50}$ is the partial pressure at which half the myoglobin is saturated (the oxygen analog of $K_d$). For myoglobin, $P_{50} \approx 2$ to 3 mmHg.
+where $P_{50}$, remember, is the partial pressure at which half the myoglobin is saturated (the oxygen analog of $K_d$). For myoglobin, $P_{50} \approx 2\text{torr}$.
 
-This is an extremely low $P_{50}$: myoglobin has very high affinity for oxygen. At the partial pressure in lung capillaries (100 torr), myoglobin is essentially fully saturated (>97% and you should do the math to prove it to yourself and practice). At the partial pressure in resting muscle (20 to 40 mmHg), myoglobin is still over 85% saturated. At the partial pressure in exercising muscle (which can fall below 5 torr), myoglobin begins to release its oxygen.
-
-This tells you what myoglobin is for: it is an oxygen reservoir in muscle, not a systemic transporter. It loads oxygen from the blood in muscle capillaries and releases it to mitochondria when local $\text{O}_2$ tension falls very low during intense activity and so $p\text{O}_2$ drops below 8-9 mmHg. It is not designed to load at one location and unload at another on a systemic scale; it sits in place and buffers local oxygen supply. Myoglobin's high affinity and hyperbolic curve are exactly right for this role.
+This is an extremely low $P_{50}$, the $p\text{O}_2$ even in severely oxygen starved tissue is 5-20torr. This tells you what myoglobin is for: it's an oxygen reservoir in muscle that releases oxygen only when absolutely needed, not a systemic transporter. It loads oxygen from the blood in muscle capillaries and releases it to mitochondria when local $\text{O}_2$ levels falls *very* low during intense activity. Myoglobin's high affinity and hyperbolic curve are exactly right for this role.
 
 ### Why Myoglobin Cannot Deliver Oxygen Systemically
 
