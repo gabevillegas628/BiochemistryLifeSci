@@ -277,7 +277,7 @@ Hemoglobin is a heterotetramer: two alpha chains and two beta chains, assembled 
 Hemoglobin exists in two principal conformations, and the equilibrium between them is the molecular basis of cooperativity.
 
 <figure>
-<img src="Assets/Ch03/7313-47d2e3.webp" alt="">
+<img src="Assets/Ch03/7315-690948.webp" alt="">
 <figcaption><strong>Figure 3.5.</strong> Hemoglobin changes shape when it binds oxygen. (A) Deoxyhemoglobin in the T state (PDB: 2DN2). (B) Oxyhemoglobin in the R state (PDB: 2DN1). One αβ dimer rotates about 15° relative to the other, which brings the two β chains closer together and nearly closes the central pore. Note: The 2DN1 file contains only one αβ dimer, so the full tetramer was generated using the crystal's two-fold symmetry. Structures: Park et al., https://doi.org/10.1016/j.jmb.2006.05.036 (2006).</figcaption>
 </figure>
 
