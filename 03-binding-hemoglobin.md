@@ -183,7 +183,12 @@ The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a 
 
 Myoglobin is a monomeric protein of 153 amino acids. It is a single polypeptide chain folded into a compact globular structure made almost entirely of alpha helices. This all-helical architecture is called the **globin fold**, and it is found, with variation, in hemoglobin's subunits as well as we'll see.
 
-Buried inside myoglobin, tucked into a hydrophobic pocket formed by two helices, is the **heme group**. Heme is a porphyrin ring: four pyrrole rings (five-membered nitrogen-containing aromatic rings) connected by methine bridges (single-carbon links) in a flat, cyclic arrangement, with a central iron atom. In myoglobin and hemoglobin, the iron is in the ferrous state ($\text{Fe}^{2+}$). Iron can form up to six coordinate-covalent bonds, bonds where one atom donates both electrons to the shared pair: four of these bonds are occupied by the nitrogen atoms of the porphyrin rings, one by a histidine residue from the protein (the **proximal histidine**), and the sixth is the binding site for oxygen.
+Buried inside myoglobin, tucked into a hydrophobic pocket formed by two helices, is the **heme group**. Heme is a porphyrin ring: four pyrrole rings (five-membered nitrogen-containing aromatic rings) connected by methine bridges (single-carbon links) in a flat, cyclic arrangement, with a central iron atom (Fig 3.5). In myoglobin and hemoglobin, the iron is in the ferrous state ($\text{Fe}^{2+}$). Iron can form up to six coordinate-covalent bonds, bonds where one atom donates both electrons to the shared pair: four of these bonds are occupied by the nitrogen atoms of the porphyrin rings, one by a histidine residue from the protein (the **proximal histidine**), and the sixth is the binding site for oxygen.
+
+<figure class="fig-left">
+<img src="Assets/Ch03/7314-7be1d1.svg" alt="" width="240">
+<figcaption><strong>Figure 3.5.</strong> The chemical structure of Heme B (Protoporphyrin IX).</figcaption>
+</figure>
 
 Something remarkable occurs when $\text{O}_2$ binds to the sixth coordinate-covalent site of the heme iron atom. Because of oxygen's electronegativity, upon binding the $\text{Fe}^{2+}$ is effectively oxidized (partially at least) to $\text{Fe}^{3+}$. This shrinks the ionic radius of the iron atom, allowing it to more comfortably fit inside the plane of the heme. This movement of less than one Angstrom pulls on the proximal His occupying the 5th coordinate covalent site, moving the helix to which that His belongs. For myoglobin, this is rather pointless, but when we return to examining the cooperativity of hemoglobin binding oxygen, this small movement will be crucial.
 
