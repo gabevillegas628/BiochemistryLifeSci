@@ -181,7 +181,7 @@ The solution, which evolution arrived at in hemoglobin, is **cooperativity**: a 
 <figcaption><strong>Figure 3.4.</strong> Structure of myoglobin. Helices shown in pink (A-H). Heme shown in green, loops shown in teal. PDB: 1A6N</figcaption>
 </figure>
 
-Myoglobin is a monomeric protein of 153 amino acids. It is a single polypeptide chain folded into a compact globular structure made almost entirely of alpha helices. This all-helical architecture is called the **globin fold**, and it is found, with variation, in hemoglobin's subunits as well as we'll see.
+Myoglobin is a monomeric protein of 153 amino acids. It is a single polypeptide chain folded into a compact globular structure made almost entirely of alpha helices. This all-helical architecture is called the **globin fold**, and it is found, with variation, in hemoglobin's subunits as well as we'll see (Fig 3.4).
 
 Buried inside myoglobin, tucked into a hydrophobic pocket formed by two helices, is the **heme group**. Heme is a porphyrin ring: four pyrrole rings (five-membered nitrogen-containing aromatic rings) connected by methine bridges (single-carbon links) in a flat, cyclic arrangement, with a central iron atom (Fig 3.5). In myoglobin and hemoglobin, the iron is in the ferrous state ($\text{Fe}^{2+}$). Iron can form up to six coordinate-covalent bonds, bonds where one atom donates both electrons to the shared pair: four of these bonds are occupied by the nitrogen atoms of the porphyrin rings, one by a histidine residue from the protein (the **proximal histidine**), and the sixth is the binding site for oxygen.
 
@@ -199,7 +199,7 @@ Something very interesting but also wholly irrelevant to myoglobin occurs when $
 
 On the other side of the heme, a second histidine residue (the **distal histidine**) is too far away to bond with the iron directly, *but* sits close enough to form a hydrogen bond with $\text{O}_2$ once it binds. This helps hold $\text{O}_2$ in place and does very little for CO. That matters because CO binds free heme thousands of times more tightly than $\text{O}_2$ does. Even with this help, CO still wins, which is why CO poisoning is so dangerous.
 
-The iron must remain ferrous ($\text{Fe}^{2+}$) to bind oxygen. If iron is oxidized to ferric ($\text{Fe}^{3+}$), it cannot bind $\text{O}_2$. This oxidized form is **methemoglobin** (metHb). Red blood cells contain an enzyme, methemoglobin reductase, that continuously reduces any metHb back to functional hemoglobin. Certain drugs and toxins can overwhelm this system, leading to methemoglobinemia: hemoglobin is present, but cannot carry oxygen.
+The iron must remain ferrous ($\text{Fe}^{2+}$) to bind oxygen. If iron is oxidized to ferric ($\text{Fe}^{3+}$), it cannot bind $\text{O}_2$. This oxidized form is **methemoglobin** (metHb). The distal Histidine helps us out here as well since the hydrogen bond it forms with oxygen helps to prevent the release of O2- leaving behind Fe3+. If that were to happen though, red blood cells contain an enzyme, methemoglobin reductase, that continuously reduces any metHb back to functional hemoglobin. Certain drugs and toxins can overwhelm this system, leading to methemoglobinemia: hemoglobin is present, but cannot carry oxygen.
 
 ### The Myoglobin Binding Curve
 
